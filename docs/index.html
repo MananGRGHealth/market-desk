@@ -1,0 +1,1382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Market Desk">
+<meta name="theme-color" content="#EEF1F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1A2B" media="(prefers-color-scheme: dark)">
+<title>Market Desk</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F5; --surface:#FFFFFF; --sunk:#E3E8EF; --ink:#16233A; --muted:#5B6B82; --line:#D3DAE4;
+  --bull:#12805C; --bull-soft:#DDF1E8; --bear:#C2362F; --bear-soft:#F8E1DF; --flat:#7A869A;
+  --hot:#C77A12; --hot-soft:#FBEBD3;
+  --body:"Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fig:"Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1A2B; --surface:#15253B; --sunk:#1C2F49; --ink:#E6ECF4; --muted:#93A3BA; --line:#2A3E5A;
+    --bull:#3DC28E; --bull-soft:#173B37; --bear:#F06A5F; --bear-soft:#43242B; --flat:#8C99AD;
+    --hot:#F2B04A; --hot-soft:#3E3222; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1A2B; --surface:#15253B; --sunk:#1C2F49; --ink:#E6ECF4; --muted:#93A3BA; --line:#2A3E5A;
+  --bull:#3DC28E; --bull-soft:#173B37; --bear:#F06A5F; --bear-soft:#43242B; --flat:#8C99AD;
+  --hot:#F2B04A; --hot-soft:#3E3222; color-scheme: dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:16px 16px 48px}
+.num{font-family:var(--fig);font-variant-numeric:tabular-nums}
+.up{color:var(--bull)} .down{color:var(--bear)} .flat{color:var(--flat)}
+
+/* welcome */
+.hello{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translate(-50%,-140%);z-index:30;
+  background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:14px;font:700 20px/1.2 var(--fig);
+  box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s;white-space:nowrap}
+.hello.show{transform:translate(-50%,0)}
+.hello.hide{opacity:0}
+.hello small{display:block;font:500 13px/1.3 var(--body);opacity:.75;margin-top:2px}
+@media (prefers-reduced-motion: reduce){.hello{transition:opacity .3s}}
+
+/* tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(6,1fr);
+  background:var(--surface);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:10px;text-decoration:none;color:var(--muted);font-size:11.5px;font-weight:600;position:relative}
+.tabs a svg{width:22px;height:22px}
+.tabs a[aria-current="page"]{color:var(--ink);background:var(--sunk)}
+.tabs .badge{position:absolute;top:2px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--hot);color:#fff;font:700 11px/18px var(--fig);text-align:center}
+.wrap{padding-bottom:96px !important}
+@media(min-width:860px){
+  .tabs{position:sticky;top:env(safe-area-inset-top,0px);bottom:auto;border:1px solid var(--line);border-radius:12px;max-width:840px;margin:0 0 12px;padding:5px}
+  .tabs a{flex-direction:row;justify-content:center;gap:8px;font-size:14px}
+  .tabs a svg{width:18px;height:18px}
+  .tabs .badge{position:static}
+  .wrap{padding-bottom:48px !important}
+}
+.panel-title{font:700 24px/1.2 var(--fig);margin:4px 0 14px}
+
+/* caution banner */
+.caution{background:var(--hot-soft);border:1px solid var(--hot);border-radius:12px;padding:10px 14px;margin-bottom:12px;color:var(--ink)}
+.caution summary{display:flex;gap:10px;align-items:center;cursor:pointer;list-style:none}
+.caution summary::-webkit-details-marker{display:none}
+.caution .when{font-size:22px}
+.caution b{font-size:15px}
+.caution p{margin:8px 0 2px;font-size:14px;color:var(--muted)}
+.events{list-style:none;margin:0;padding:0}
+.events li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.events li:first-child{border-top:0}
+.events .d{align-self:start;font:700 15px/1.15 var(--fig);text-align:center;background:var(--sunk);border-radius:8px;padding:6px 4px}
+.events .d small{display:block;font:500 11.5px/1.2 var(--body);color:var(--muted)}
+.events .d.hi{background:var(--hot-soft);color:var(--hot)}
+.events p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+
+/* options */
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px}
+.wall div{border-radius:10px;padding:10px 12px}
+.wall .ceil{background:var(--bear-soft)} .wall .floor{background:var(--bull-soft)}
+.wall b{display:block;font:700 26px/1.1 var(--fig)}
+.wall .ceil b{color:var(--bear)} .wall .floor b{color:var(--bull)}
+.wall span{font-size:12.5px;color:var(--muted)}
+.ladder{font:500 13px/1 var(--fig);font-variant-numeric:tabular-nums}
+.lrow{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:6px;height:20px}
+.lrow .c,.lrow .p{height:12px;position:relative}
+.lrow .c i{position:absolute;right:0;top:0;bottom:0;background:var(--bear);opacity:.8;border-radius:3px 0 0 3px}
+.lrow .p i{position:absolute;left:0;top:0;bottom:0;background:var(--bull);opacity:.8;border-radius:0 3px 3px 0}
+.lrow .k{text-align:center;color:var(--muted)}
+.lrow.atm .k{color:var(--ink);font-weight:700;background:var(--hot-soft);border-radius:5px;padding:3px 0}
+.lrow.maxoi .k{color:var(--ink);font-weight:700}
+.lhead{display:grid;grid-template-columns:1fr 64px 1fr;font-size:12.5px;color:var(--muted);margin-bottom:4px}
+.lhead span:first-child{text-align:right} .lhead span:nth-child(2){text-align:center}
+.reads{margin:12px 0 0;padding-left:18px;font-size:14.5px}
+.reads li{margin:4px 0}
+.bu{width:100%;border-collapse:collapse;font-size:14px}
+.bu td{padding:8px 4px;border-top:1px solid var(--line);vertical-align:top}
+.bu tr:first-child td{border-top:0}
+.bu small{display:block;color:var(--muted);font-size:12.5px}
+.bu td.num small{white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.tag.lb{background:var(--bull-soft);color:var(--bull)} .tag.sb{background:var(--bear-soft);color:var(--bear)}
+.tag.sc,.tag.lu{background:var(--sunk);color:var(--muted)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.calc label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.calc input,.calc select{font:600 16px var(--fig);padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.calcout{margin-top:12px;background:var(--sunk);border-radius:10px;padding:12px}
+.calcout b{font:700 28px/1 var(--fig)}
+.gift{margin-top:8px;font-size:14px}
+.stack{display:grid;gap:16px}
+
+/* plain-English option read */
+.simple{background:var(--sunk);border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:15.5px;line-height:1.55}
+.simple b{font-weight:600}
+.mean{list-style:none;margin:0;padding:0}
+.mean li{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.mean li:first-child{border-top:0}
+.mean .v{font:700 20px/1.1 var(--fig);font-variant-numeric:tabular-nums}
+.mean .v small{display:block;font:500 12px/1.3 var(--body);color:var(--muted);margin-top:3px}
+.mean p{margin:0;font-size:14.5px;line-height:1.45}
+
+/* intraday + seller */
+.note-box{background:var(--sunk);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:14.5px}
+.note-box.warn{background:var(--hot-soft)}
+.lines{margin:10px 0 0;padding-left:18px;font-size:14.5px}
+.lines li{margin:4px 0}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px}
+.st.safe{background:var(--bull-soft);color:var(--bull)} .st.near{background:var(--hot-soft);color:var(--hot)} .st.breached{background:var(--bear-soft);color:var(--bear)}
+.sk{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.sk th{font-weight:500;color:var(--muted);font-size:12.5px;text-align:right;padding:4px}
+.sk th:first-child,.sk td:first-child{text-align:left}
+.sk td{padding:7px 4px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+.sk caption{text-align:left;font-weight:600;padding:8px 0 2px}
+.mystr input{font:600 16px var(--fig);padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:0;border-top:2px solid;vertical-align:middle;margin-right:4px}
+
+.sides{display:grid;gap:8px;margin-top:12px}
+.sides .note-box{margin-top:0}
+.edge{border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.edge.buy{background:var(--bull-soft)} .edge.sell{background:var(--bear-soft)} .edge.none{background:var(--sunk)}
+.edge h4{margin:0;font:700 22px/1.2 var(--fig)}
+.edge p{margin:6px 0 0;font-size:14.5px}
+.gl dt{font-weight:600;margin-top:10px}
+.gl dd{margin:2px 0 0;color:var(--muted);font-size:14.5px}
+
+/* sub-tabs */
+.subnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);margin:0 -16px 12px;padding:8px 16px;
+  display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.subnav::-webkit-scrollbar{display:none}
+.subnav:empty{display:none}
+.subnav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;color:var(--muted);background:var(--surface);border:1px solid var(--line);white-space:nowrap}
+.subnav a[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.idxsw{display:inline-flex;flex:none;background:var(--sunk);border-radius:999px;padding:3px}
+.idxsw button{border:0;background:transparent;padding:5px 11px;border-radius:999px;font-weight:600;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.idxsw button[aria-pressed="true"]{background:var(--surface);color:var(--ink)}
+.nextlink{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.nextlink a{flex:1;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;font-size:14px}
+.nextlink a small{display:block;color:var(--muted);font-size:12px}
+.nextlink a.nx{text-align:right}
+@media(min-width:860px){.subnav{margin:0 0 12px;padding:8px 0;border-bottom:0}}
+
+/* track record + journal */
+.big-pct{font:700 44px/1 var(--fig)}
+.verdict{border-radius:12px;padding:14px 16px;margin-bottom:12px;background:var(--sunk)}
+.verdict.good{background:var(--bull-soft)} .verdict.bad{background:var(--bear-soft)} .verdict.meh{background:var(--hot-soft)}
+.verdict p{margin:6px 0 0;font-size:14.5px}
+.cmp{display:grid;gap:8px;margin:10px 0}
+.cmp .row{display:grid;grid-template-columns:130px 1fr 44px;gap:8px;align-items:center;font-size:13.5px}
+.cmp .bar{height:12px;background:var(--sunk);border-radius:6px;overflow:hidden}
+.cmp .bar i{display:block;height:100%;background:var(--ink);opacity:.75}
+.cmp .row.me .bar i{background:var(--hot);opacity:1}
+.calls{list-style:none;margin:0;padding:0;font-size:14px}
+.calls li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.calls li:first-child{border-top:0}
+.calls small{color:var(--muted);display:block}
+.badge-link{display:inline-block;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.meter{height:16px;border-radius:8px;background:var(--sunk);overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;border-radius:8px}
+.stop{border-radius:12px;padding:16px;background:var(--bear);color:#fff;margin-bottom:12px}
+.stop h4{margin:0;font:700 22px/1.2 var(--fig)} .stop p{margin:6px 0 0}
+.jform{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.jform label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.jform .full{grid-column:1/-1}
+.jform input,.jform select,.jform textarea{font:600 16px var(--fig);padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.jform textarea{font:400 15px var(--body);min-height:60px}
+.seg2{display:flex;gap:6px}
+.seg2 button{flex:1;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:9px 6px;font-weight:600;cursor:pointer}
+.seg2 button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn{border:0;border-radius:10px;padding:12px 16px;font-weight:700;font-size:15.5px;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600}
+.btn.small{padding:6px 10px;font-size:13px}
+.trades{list-style:none;margin:0;padding:0}
+.trades li{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:start}
+.trades li:first-child{border-top:0}
+.trades .meta{margin:0}
+.dayhead{display:flex;justify-content:space-between;font-weight:700;padding:12px 0 2px;border-top:2px solid var(--line)}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kv div{background:var(--sunk);border-radius:9px;padding:10px}
+.kv b{display:block;font:700 20px/1.15 var(--fig)}
+.kv span{font-size:12.5px;color:var(--muted)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td,.tbl th{padding:7px 4px;border-top:1px solid var(--line);text-align:right}
+.tbl th{font-weight:500;color:var(--muted);font-size:12.5px;border-top:0}
+.tbl td:first-child,.tbl th:first-child{text-align:left}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:14px;flex-wrap:wrap}
+.status{order:4}
+.top .iconbtn{order:3}
+.top .idxsw{order:2;margin-left:auto}
+.top .idxsw:empty{display:none}
+@media(max-width:560px){.status{flex-basis:100%}}
+.top .iconbtn{font-size:18px;line-height:1;padding:7px 11px}
+.brand{font:700 20px/1 var(--fig);letter-spacing:.01em}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--flat)}
+.dot.open{background:var(--bull);box-shadow:0 0 0 4px var(--bull-soft)}
+.dot.pre{background:var(--hot)}
+.iconbtn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+
+/* hero: the candle desk */
+.desk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.seg{display:inline-flex;background:var(--sunk);border-radius:9px;padding:3px;margin-bottom:12px}
+.seg button{border:0;background:transparent;padding:6px 14px;border-radius:7px;font-weight:600;font-size:14px;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink)}
+.quote{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.quote .px{font:700 clamp(36px,9vw,56px)/1 var(--fig)}
+.quote .chg{font:600 20px/1 var(--fig)}
+.sub{color:var(--muted);font-size:14px;margin-top:6px}
+.deskgrid{display:grid;gap:18px;margin-top:14px}
+@media(min-width:860px){.deskgrid{grid-template-columns:1.35fr 1fr;align-items:start}}
+.chart{width:100%;overflow-x:auto}
+.chart svg{display:block;width:100%;height:auto;min-width:300px;max-height:420px}
+.lean{border-left:4px solid var(--flat);padding:2px 0 2px 14px}
+.lean.bullish{border-color:var(--bull)} .lean.bearish{border-color:var(--bear)}
+.lean h2{margin:0;font:700 30px/1.1 var(--fig)}
+.lean .tag{font-size:14px;color:var(--muted);margin-top:4px}
+.lean p{margin:10px 0 0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.fact{background:var(--sunk);border-radius:9px;padding:9px 10px}
+.fact b{display:block;font:600 18px/1.2 var(--fig)}
+.fact span{font-size:12.5px;color:var(--muted)}
+details.why{margin-top:12px;font-size:14.5px}
+details.why summary{cursor:pointer;color:var(--muted)}
+details.why ul{margin:8px 0 0;padding-left:18px}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--sunk);color:var(--muted)}
+.pill.bullish{background:var(--bull-soft);color:var(--bull)} .pill.bearish{background:var(--bear-soft);color:var(--bear)}
+.pill.high{background:var(--hot-soft);color:var(--hot)}
+
+/* sections */
+.cols{display:grid;gap:16px}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+section.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+section.card h3{margin:0 0 4px;font:700 19px/1.2 var(--fig)}
+section.card .lede{margin:0 0 12px;color:var(--muted);font-size:14px}
+.brief{font-size:16.5px;line-height:1.6;max-width:70ch;margin:0}
+.meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* news */
+.news{list-style:none;margin:0;padding:0}
+.news li{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:10px 1fr;gap:12px}
+.news li:first-child{border-top:0}
+.bar{border-radius:3px;background:var(--flat)}
+.bar.high{background:var(--hot)} .bar.medium{background:var(--muted);opacity:.55} .bar.low{background:var(--line)}
+.news a{text-decoration:none;font-weight:600;line-height:1.35}
+.news a:hover{text-decoration:underline}
+.news .why{font-size:14px;color:var(--muted);margin-top:3px}
+.news .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;align-items:center;font-size:12.5px;color:var(--muted)}
+.chips{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:4px 12px;font-size:13.5px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* fii dii */
+.flows{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.flow{background:var(--sunk);border-radius:9px;padding:10px}
+.flow b{display:block;font:700 22px/1.1 var(--fig)}
+.flow span{font-size:12.5px;color:var(--muted)}
+.oi{margin-top:14px}
+.oirow{display:grid;grid-template-columns:52px 1fr 48px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.oibar{height:12px;border-radius:6px;background:var(--bear-soft);overflow:hidden;position:relative}
+.oibar i{position:absolute;inset:0 auto 0 0;background:var(--bull)}
+.oibar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* drivers */
+.drivers{list-style:none;margin:0;padding:0}
+.drivers li{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:baseline}
+.drivers li:first-child{border-top:0}
+.drivers small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35}
+
+.empty{padding:40px 16px;text-align:center;color:var(--muted)}
+footer{margin-top:24px;font-size:12.5px;color:var(--muted);line-height:1.6}
+footer details{margin-top:6px}
+@media (prefers-reduced-motion: no-preference){
+  .desk.loaded .lean{animation:in .5s ease-out both}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<div class="hello" id="hello" role="status" aria-live="polite">Salaam Saab 👋<small id="helloSub"></small></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Market Desk</div>
+    <span class="idxsw" id="idxsw" role="group" aria-label="Index"></span>
+    <button class="iconbtn" id="refresh" type="button" aria-label="Refresh data">↻</button>
+    <div class="status"><span class="dot" id="dot"></span><span id="statusText">Loading…</span></div>
+  </header>
+
+  <nav class="tabs" aria-label="Sections">
+    <a href="#chart" data-tab="chart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3v18M12 6v12M18 4v14"/><rect x="4" y="7" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="5" rx="1"/><rect x="16" y="6" width="4" height="8" rx="1"/></svg>Chart</a>
+    <a href="#options" data-tab="options"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18"/><path d="M11 6H5M11 10H3M11 14H6M11 18H8"/><path d="M13 6h4M13 10h7M13 14h5M13 18h2"/></svg>Options</a>
+    <a href="#news" data-tab="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>News<span class="badge" id="newsBadge" hidden></span></a>
+    <a href="#flows" data-tab="flows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>FII/DII</a>
+    <a href="#journal" data-tab="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Journal</a>
+    <a href="#learn" data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg>Learn</a>
+  </nav>
+
+  <div class="subnav" id="subnav"></div>
+  <main id="app"><div class="empty">Loading the latest data…</div></main>
+
+  <footer>
+    <div>For information only, not investment advice. Candle reads are probabilities from price patterns, not predictions. News ratings are AI-generated and can be wrong; check the source before acting.</div>
+    <details id="diag"><summary>Data sources and problems</summary><div id="diagBody"></div></details>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var DATA = null, activeIdx = "nifty", newsFilter = "high";
+
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function n0(x){return x==null?"–":Number(x).toLocaleString("en-IN",{maximumFractionDigits:0})}
+  function n2(x){return x==null?"–":Number(x).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2})}
+  function pct(x){return x==null?"–":(x>0?"+":"")+Number(x).toFixed(2)+"%"}
+  function cls(x){return x==null||x===0?"flat":(x>0?"up":"down")}
+  function safeUrl(u){return /^https:\/\//i.test(u||"")?u:null}
+  function ago(iso){
+    if(!iso) return "";
+    var m=Math.round((Date.now()-new Date(iso).getTime())/60000);
+    if(m<1) return "just now"; if(m<60) return m+" min ago";
+    var h=Math.round(m/60); if(h<24) return h+" h ago"; return Math.round(h/24)+" d ago";
+  }
+  function timeIST(iso){
+    try{return new Date(iso).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",hour:"numeric",minute:"2-digit",day:"numeric",month:"short"})}catch(e){return iso}
+  }
+
+  /* ---------- candle chart with pivot ladder ---------- */
+  function candleSVG(ix){
+    var cs = (ix.candles||[]).slice(-20), L = ix.levels||{};
+    if(!cs.length) return "";
+    var W=420,H=300,padL=6,padR=92,padT=14,padB=24;
+    var lv=[["R2",L.R2],["R1",L.R1],["P",L.P],["S1",L.S1],["S2",L.S2]].filter(function(a){return a[1]!=null});
+    var hi=-Infinity,lo=Infinity;
+    cs.forEach(function(c){hi=Math.max(hi,c.h);lo=Math.min(lo,c.l)});
+    lv.forEach(function(a){hi=Math.max(hi,a[1]);lo=Math.min(lo,a[1])});
+    var span=(hi-lo)||1; hi+=span*.04; lo-=span*.04; span=hi-lo;
+    var y=function(v){return padT+(hi-v)/span*(H-padT-padB)};
+    var n=cs.length, step=(W-padL-padR)/n, bw=Math.max(3,step*.6);
+    var out=['<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Last '+n+' daily candles with pivot levels">'];
+    // label positions, pushed apart so they never overlap
+    var labs=lv.map(function(a){return {k:a[0],v:a[1],y:y(a[1])}}).sort(function(a,b){return a.y-b.y});
+    var gap=15;
+    for(var i=1;i<labs.length;i++){ if(labs[i].y-labs[i-1].y<gap) labs[i].y=labs[i-1].y+gap }
+    var over=labs.length?labs[labs.length-1].y-(H-padB):0;
+    if(over>0) labs.forEach(function(l){l.y-=over});
+    for(i=labs.length-2;i>=0;i--){ if(labs[i+1].y-labs[i].y<gap) labs[i].y=labs[i+1].y-gap }
+    labs.forEach(function(l){
+      var yy=y(l.v), col=l.k[0]==="R"?"var(--bear)":(l.k[0]==="S"?"var(--bull)":"var(--muted)");
+      var xEnd=W-padR+4;
+      out.push('<line x1="'+padL+'" x2="'+xEnd+'" y1="'+yy+'" y2="'+yy+'" stroke="'+col+'" stroke-width="1" stroke-dasharray="'+(l.k==="P"?"2 3":"5 4")+'" opacity=".75"/>');
+      out.push('<path d="M'+xEnd+' '+yy+' L'+(xEnd+6)+' '+l.y+'" stroke="'+col+'" fill="none" opacity=".75"/>');
+      out.push('<text x="'+(xEnd+9)+'" y="'+(l.y+4.5)+'" font-family="Barlow Semi Condensed, sans-serif" font-size="13.5" fill="'+col+'" font-weight="600">'+l.k+' '+n0(l.v)+'</text>');
+    });
+    cs.forEach(function(c,i){
+      var x=padL+i*step+step/2, up=c.c>=c.o, col=up?"var(--bull)":"var(--bear)", last=i===n-1;
+      var top=y(Math.max(c.o,c.c)), bot=y(Math.min(c.o,c.c)), h=Math.max(1.5,bot-top);
+      if(last) out.push('<rect x="'+(x-step/2)+'" y="'+padT+'" width="'+step+'" height="'+(H-padT-padB)+'" fill="var(--hot)" opacity=".12" rx="3"/>');
+      out.push('<line x1="'+x+'" x2="'+x+'" y1="'+y(c.h)+'" y2="'+y(c.l)+'" stroke="'+col+'" stroke-width="'+(last?2:1.2)+'"/>');
+      out.push('<rect x="'+(x-bw/2)+'" y="'+top+'" width="'+bw+'" height="'+h+'" rx="1" fill="'+(up?"var(--surface)":col)+'" stroke="'+col+'" stroke-width="'+(last?2:1.2)+'"/>');
+      if(last) out.push('<text x="'+x+'" y="'+(H-7)+'" text-anchor="end" font-family="Barlow, sans-serif" font-size="12" fill="var(--muted)">Last close</text>');
+    });
+    out.push('</svg>');
+    return out.join("");
+  }
+
+  function deskHTML(){
+    var ixs=DATA.indices||{}, keys=Object.keys(ixs);
+    if(!keys.length) return '<section class="desk"><div class="empty">Index data isn’t available yet.</div></section>';
+    if(!ixs[activeIdx]) activeIdx=keys[0];
+    var ix=ixs[activeIdx], nx=ix.next||{}, c=ix.candle||{}, L=ix.levels||{};
+    var chartMode=SUB==="daily"?"daily":"intra";
+    var seg='';
+    if(chartMode==="intra"){
+      var it=(DATA.intraday||{})[activeIdx];
+      return '<section class="desk">'+seg+
+        '<div class="quote"><span class="px num">'+n2(it?it.price:ix.price)+'</span>'+(it?'<span class="chg num '+cls(it.change)+'">'+(it.change>0?"+":"")+n2(it.change)+' ('+pct(it.change_pct)+')</span>':'')+'</div>'+
+        giftHTML()+intradayPanel(activeIdx)+'</section>';
+    }
+    var leanWord = nx.bias==="bullish"?"Likely to go up":nx.bias==="bearish"?"Likely to go down":"No clear direction";
+    var strength = nx.strength&&nx.strength!=="none" ? " · "+nx.strength+" signal" : "";
+    return '<section class="desk" aria-labelledby="deskTitle">'+seg+
+      '<div class="quote"><span class="px num" id="deskTitle">'+n2(ix.price)+'</span>'+
+      '<span class="chg num '+cls(ix.change)+'">'+(ix.change>0?"+":"")+n2(ix.change)+' ('+pct(ix.change_pct)+')</span>'+
+      (ix.stale?'<span class="pill">stale</span>':'')+'</div>'+
+      giftHTML()+'<div class="sub">'+(ix.live_candle_forming?"Live. Today’s candle is still forming; the read below uses the last closed candle ("+esc(c.date)+").":"Closing candle of "+esc(c.date)+".")+'</div>'+
+      '<div class="deskgrid"><div class="chart">'+candleSVG(ix)+'</div>'+
+      '<div><div class="lean '+esc(nx.bias)+'"><h2 class="'+(nx.bias==="bullish"?"up":nx.bias==="bearish"?"down":"")+'">'+leanWord+'</h2>'+
+        '<div class="tag">My read for the next day (next candle)'+esc(strength)+'</div>'+
+        '<p>'+esc(nx.plan)+'</p></div>'+
+        '<div class="facts">'+
+          '<div class="fact"><b>'+esc(c.pattern)+'</b><span>Last day’s candle shape</span></div>'+
+          '<div class="fact"><b class="'+(ix.trend==="bullish"?"up":ix.trend==="bearish"?"down":"")+'">'+esc(cap(ix.trend))+'</b><span>Bigger direction (trend)</span></div>'+
+          '<div class="fact"><b class="num">'+(ix.rsi==null?"–":ix.rsi)+'</b><span>Speed meter (RSI). Above 70 too fast up, below 30 too fast down</span></div>'+
+          '<div class="fact"><b class="num">'+(c.close_location_pct==null?"–":c.close_location_pct+"%")+'</b><span>Where it closed in the day. 100% = at the top</span></div>'+
+          '<div class="fact"><b class="num">'+n0(ix.atr)+'</b><span>Normal daily move in points (ATR)</span></div>'+
+          '<div class="fact"><b class="num">'+n0(L.swing_low_20d)+'–'+n0(L.swing_high_20d)+'</b><span>Lowest to highest in 20 days</span></div>'+
+        '</div>'+
+        '<details class="why"><summary>Why I think this</summary><ul>'+(nx.reasons||[]).map(function(r){return '<li>'+esc(r)+'</li>'}).join("")+
+          (ix.regime?'<li>Price is '+esc(ix.regime)+'.</li>':'')+'</ul></details>'+
+        sidesHTML(nx.buyer, nx.seller)+
+        (ix.backtest&&ix.backtest.direction_pct!=null?'<a class="badge-link" href="#chart-track">How often is this right? Past year: '+ix.backtest.direction_pct+' out of 100 ›</a>':'')+
+      '</div></div></section>';
+  }
+  function cap(s){s=String(s||"");return s.charAt(0).toUpperCase()+s.slice(1)}
+
+  function newsItem(nw){
+    var u=safeUrl(nw.link);
+    var title=u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(nw.title)+'</a>':'<span>'+esc(nw.title)+'</span>';
+    var dirPill = nw.direction&&nw.direction!=="neutral" ? '<span class="pill '+esc(nw.direction)+'">'+esc(cap(nw.direction))+' for Nifty</span>' : "";
+    var imp = nw.impact==="high"?'<span class="pill high">High impact</span>':"";
+    var sec=(nw.sectors||[]).map(function(s){return esc(s)}).join(", ");
+    return '<li><span class="bar '+esc(nw.impact)+'" aria-hidden="true"></span><div>'+title+
+      (nw.why?'<div class="why">'+esc(nw.why)+'</div>':'')+
+      '<div class="tags">'+imp+dirPill+(sec?'<span>'+sec+'</span>':'')+'<span>'+esc(nw.source)+' · '+esc(ago(nw.published||nw.first_seen))+'</span></div></div></li>';
+  }
+
+  function newsHTML(mode){
+    newsFilter = mode==="all" ? "all" : "high";
+    var all=DATA.news||[];
+    var counts={high:0,medium:0,low:0};
+    all.forEach(function(n){if(counts[n.impact]!=null)counts[n.impact]++});
+    var list=all.filter(function(n){
+      if(newsFilter==="high") return n.impact==="high";
+      if(newsFilter==="medium") return n.impact==="high"||n.impact==="medium";
+      return true;
+    });
+    var chips=mode==="all"?'':'<div class="chips" role="group" aria-label="Filter news">'+
+      [["high","Market movers ("+counts.high+")"],["medium","High + medium ("+(counts.high+counts.medium)+")"],["all","Everything ("+all.length+")"]].map(function(a){
+        return '<button type="button" data-filter="'+a[0]+'" aria-pressed="'+(newsFilter===a[0])+'">'+a[1]+'</button>'}).join("")+'</div>';
+    chips='';
+    var body=list.length?'<ul class="news">'+list.slice(0,60).map(newsItem).join("")+'</ul>':
+      '<div class="empty">No '+(newsFilter==="high"?"high-impact ":"")+'news in the last 48 hours. Switch the filter to see more.</div>';
+    return '<section class="card" aria-labelledby="newsT"><h3 id="newsT">News that can move Indian markets</h3>'+
+      '<p class="lede">How much each story can move Nifty and Bank Nifty. Gold bar = big impact. Each one says in simple words why it matters.'+(DATA.ai_enabled?"":" AI rating is off, so these use simple keyword matching. Add an Anthropic API key to turn it on.")+'</p>'+chips+body+'</section>';
+  }
+
+  function flowsHTML(){
+    var f=DATA.fii_dii||{}, hist=f.cash_history||[], last=hist[hist.length-1], oi=f.participant_oi, mtd=f.mtd||{};
+    var h='<section class="card" aria-labelledby="fiiT"><h3 id="fiiT">What big investors are doing (FII and DII)</h3><p class="lede">FIIs are foreign investors. DIIs are Indian funds like mutual funds and LIC.</p>';
+    if(last){
+      h+='<p class="lede">Cash market, ₹ crore, '+esc(last.date)+'</p><div class="flows">'+
+        '<div class="flow"><b class="num '+cls(last.fii_net)+'">'+(last.fii_net>0?"+":"")+n0(last.fii_net)+'</b><span>FIIs bought (+) or sold (−) today</span></div>'+
+        '<div class="flow"><b class="num '+cls(last.dii_net)+'">'+(last.dii_net>0?"+":"")+n0(last.dii_net)+'</b><span>DIIs bought (+) or sold (−) today</span></div>'+
+        (mtd.days?'<div class="flow"><b class="num '+cls(mtd.fii)+'">'+(mtd.fii>0?"+":"")+n0(mtd.fii)+'</b><span>FII this month ('+mtd.days+' days tracked)</span></div>'+
+        '<div class="flow"><b class="num '+cls(mtd.dii)+'">'+(mtd.dii>0?"+":"")+n0(mtd.dii)+'</b><span>DII this month</span></div>':'')+
+        '</div>'+flowBars(hist.slice(-10));
+    } else {
+      h+='<p class="lede">Cash flow data hasn’t loaded yet. NSE publishes it around 6–7 pm IST.</p>';
+    }
+    if(oi&&oi.today){
+      var rows=[["FII","fii"],["Pro","pro"],["Client","client"],["DII","dii"]];
+      h+='<div class="oi"><p class="lede" style="margin-bottom:4px">Their bets on the index going up (long) versus down (short) in index futures ('+esc(oi.date)+'). Green = betting up. Past the middle line means more up-bets than down-bets.</p>'+
+        rows.map(function(r){var v=oi.today[r[1]]||{},p=v.idx_fut_long_pct;
+          return '<div class="oirow"><span>'+r[0]+'</span><div class="oibar" role="img" aria-label="'+r[0]+' '+(p==null?"unknown":p+"% long")+'"><i style="width:'+(p==null?50:p)+'%"></i></div><span class="num '+(p==null?"":p>=50?"up":"down")+'">'+(p==null?"–":Math.round(p)+"%")+'</span></div>'}).join("");
+      if(f.fii_stance) h+='<p style="margin:10px 0 0">'+esc(f.fii_stance)+'</p>';
+      var fo=oi.today.fii||{};
+      if(fo.idx_opt_net_bias!=null) h+='<p class="note">Their index option bets lean '+(fo.idx_opt_net_bias>0?"towards up (bullish)":"towards down (bearish)")+' ('+n0(Math.abs(fo.idx_opt_net_bias))+' contracts net, from calls bought minus sold against puts bought minus sold).</p>';
+      h+='</div>';
+    }
+    h+='<p class="note">'+esc(f.note||"")+'</p></section>';
+    return h;
+  }
+
+  function flowBars(rows){
+    if(rows.length<2) return "";
+    var W=360,H=130,pad=10,mx=1;
+    rows.forEach(function(r){mx=Math.max(mx,Math.abs(r.fii_net||0),Math.abs(r.dii_net||0))});
+    var mid=H/2, gw=(W-pad*2)/rows.length, bw=Math.min(14,gw/3);
+    var s='<div class="chart"><svg viewBox="0 0 '+W+' '+(H+18)+'" role="img" aria-label="FII and DII net flows, last '+rows.length+' sessions">';
+    s+='<line x1="'+pad+'" x2="'+(W-pad)+'" y1="'+mid+'" y2="'+mid+'" stroke="var(--line)"/>';
+    rows.forEach(function(r,i){
+      var x=pad+i*gw+gw/2;
+      [["fii_net",-bw-1,"var(--ink)"],["dii_net",1,"var(--hot)"]].forEach(function(k){
+        var v=r[k[0]]||0, h=Math.abs(v)/mx*(mid-8);
+        s+='<rect x="'+(x+k[1])+'" y="'+(v>=0?mid-h:mid)+'" width="'+bw+'" height="'+Math.max(1,h)+'" fill="'+k[2]+'" rx="1.5"/>';
+      });
+      var d=String(r.date||"").split("-")[0];
+      s+='<text x="'+x+'" y="'+(H+12)+'" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="Barlow, sans-serif">'+esc(d)+'</text>';
+    });
+    s+='</svg></div><div class="note" style="margin-top:2px"><span style="display:inline-block;width:10px;height:10px;background:var(--ink);border-radius:2px"></span> FII &nbsp; <span style="display:inline-block;width:10px;height:10px;background:var(--hot);border-radius:2px"></span> DII &nbsp; Bars above the line mean they bought more than they sold.</div>';
+    return s;
+  }
+
+  function driversHTML(){
+    var ds=DATA.drivers||[];
+    // For these, a rise is bad news for Indian equities, so colour it red
+    var badUp={"^INDIAVIX":1,"BZ=F":1,"INR=X":1,"DX-Y.NYB":1,"^TNX":1};
+    function dc(d,x){ if(x==null||x===0) return "flat"; var good=badUp[d.symbol]?x<0:x>0; return good?"up":"down" }
+    if(!ds.length) return "";
+    return '<section class="card" aria-labelledby="drvT"><h3 id="drvT">World markets that move India</h3><p class="lede">What foreign investors check before trading India. Day change, then week change. Red means the move is bad for Indian stocks.</p><ul class="drivers">'+
+      ds.map(function(d){return '<li><div>'+esc(d.name)+'<small>'+esc(d.why)+'</small></div><span class="num">'+n2(d.price)+'</span><span class="num '+cls(d.change_pct)+'">'+pct(d.change_pct)+'<small class="'+cls(d.week_pct)+'">'+pct(d.week_pct)+'</small></span></li>'}).join("")+'</ul></section>';
+  }
+
+  function dayLabel(days){return days===0?"Today":days===1?"Tomorrow":"in "+days+" days"}
+  function fmtDate(iso,time){
+    try{var d=new Date(iso+"T00:00:00");var s=d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});return s+(time?", "+time+" IST":"")}catch(e){return iso}
+  }
+
+  function cautionHTML(){
+    var ev=(DATA.events||[]).filter(function(e){return e.impact==="high"&&e.days<=7});
+    if(!ev.length) return "";
+    var e=ev[0];
+    var num=e.days===0?"Today":e.days===1?"1":String(e.days);
+    var unit=e.days===0?"":e.days===1?"day":"days";
+    var when=e.days===0?"today":e.days===1?"tomorrow":"in "+e.days+" days";
+    return '<details class="caution" role="note"><summary><span class="when">⏳</span><span><b>'+esc(e.name)+' '+esc(when)+'</b><br><span class="meta">'+esc(fmtDate(e.date,e.time))+' · tap to see why it matters</span></span></summary>'+
+      '<p>'+esc(e.caution)+' Smart traders trade smaller, protect their positions (hedge), or simply wait until it’s over.'+(ev.length>1?' <a href="#news-events">'+(ev.length-1)+' more coming up</a>':'')+'</p></details>';
+  }
+
+  function eventsHTML(){
+    var ev=DATA.events||[];
+    if(!ev.length) return "";
+    return '<section class="card" aria-labelledby="evT"><h3 id="evT">Coming up</h3><p class="lede">Scheduled events that can move the market. You get a Telegram caution 3 days before, the day before, and on the day for high-impact ones.</p><ul class="events">'+
+      ev.slice(0,12).map(function(e){
+        var d=new Date(e.date+"T00:00:00");
+        return '<li><div class="d'+(e.impact==="high"?" hi":"")+'">'+esc(d.toLocaleDateString("en-IN",{day:"numeric",month:"short"}))+'<small>'+esc(dayLabel(e.days))+'</small></div><div><b>'+esc(e.name)+'</b>'+(e.time?' <span class="meta">'+esc(e.time)+' IST</span>':'')+
+          (e.note?'<p>'+esc(e.note)+'</p>':'')+(e.source==="news"?'<p><i>Date spotted in the news. Double-check it.</i></p>':'')+'</div></li>';
+      }).join("")+'</ul></section>';
+  }
+
+  function giftHTML(){
+    var g=DATA.gift_nifty; if(!g||activeIdx!=="nifty") return "";
+    return '<div class="gift">GIFT Nifty about <b class="num">'+n0(g.level)+'</b>, pointing to a <b class="'+cls(g.gap)+'">'+(g.gap>0?"gap-up":"gap-down")+' of '+n0(Math.abs(g.gap))+' pts</b> ('+pct(g.gap_pct)+'). <span class="meta">From '+esc(g.source)+', '+esc(ago(g.published))+'.</span></div>';
+  }
+
+  function optionPlain(o, label){
+    var r0=(o.resistance||[])[0], s0=(o.support||[])[0], spot=o.spot;
+    var expTxt = o.expiry_date ? fmtDate(o.expiry_date) : o.expiry;
+    var by = "by expiry ("+expTxt+")";
+    var lines=[], sum=[];
+    if(r0&&s0){
+      var band=r0.k-s0.k, pos=band>0?(spot-s0.k)/band:0.5;
+      var where = pos<0 ? "below the floor, which is a weak sign (sellers are winning)"
+        : pos>1 ? "above the ceiling, which is a strong sign"
+        : pos<0.33 ? "closer to the floor"
+        : pos>0.67 ? "closer to the ceiling"
+        : "in the middle of that zone";
+      sum.push(label+" is at <b>"+n0(spot)+"</b>. The big players who sell options (option writers) are betting it stays between <b>"+n0(s0.k)+"</b> and <b>"+n0(r0.k)+"</b> "+by+". Right now it’s "+where+".");
+      var nearC=Math.abs(spot-r0.k)/spot<0.003, nearF=Math.abs(spot-s0.k)/spot<0.003;
+      lines.push([n0(r0.k),"Ceiling (call wall)", nearC
+        ? "Price is touching the ceiling now. If it breaks above, the people who sold calls panic and buy back, and price can shoot up fast (short covering)."
+        : "Lots of people sold calls (CE) here, betting "+label+" won’t close above it "+by+". They will fight to defend it, so rises often slow down near this number."]);
+      lines.push([n0(s0.k),"Floor (put wall)", nearF
+        ? "Price is touching the floor now. If it breaks below, the people who sold puts panic and exit, and price can drop fast."
+        : "Lots of people sold puts (PE) here, betting "+label+" won’t close below it "+by+". They will defend it, so falls often stop near this number."]);
+    }
+    var p=o.pcr;
+    if(p!=null){
+      var pt = p>=1.3 ? "Many more puts sold than calls. Most traders feel the market won’t fall much. But when everyone feels this safe, a surprise dip often comes."
+        : p>=1 ? "A few more puts sold than calls. Traders feel slightly positive."
+        : p>=0.7 ? "A few more calls sold than puts. Traders feel slightly worried about upside."
+        : "Many more calls sold than puts. Most traders expect a fall. But when everyone is this negative, sharp bounces often start."
+      lines.push([String(p),"PCR (put-call ratio)",pt]);
+      sum.push(p>=1?"Overall, option traders feel slightly positive.":"Overall, option traders feel cautious.");
+    }
+    if(o.straddle){
+      var rg=o.expected_range||[];
+      lines.push(["±"+n0(o.straddle),"Expected move (straddle)","Add the price of the at-the-money call and put (ATM straddle) and you get how far the market expects "+label+" to move "+by+": about "+n0(o.straddle)+" points either way, so "+n0(rg[0])+" to "+n0(rg[1])+". Outside that would be a surprise."]);
+    }
+    if(o.max_pain!=null){
+      var d=spot-o.max_pain;
+      lines.push([n0(o.max_pain),"Max pain","The price where the most option buyers would lose money at expiry. Price sometimes drifts toward it in the last day or two, but don’t trade on this alone. It’s now "+n0(Math.abs(d))+" points "+(d>=0?"above":"below")+" it."]);
+    }
+    if(o.atm_iv!=null){
+      var v=DATA.vix, it;
+      if(v&&v.percentile_1y!=null){
+        it = v.percentile_1y>=70 ? "Options are expensive right now (high IV). Good for sellers. Buyers overpay, and prices usually drop after the big event (IV crush)."
+          : v.percentile_1y<=30 ? "Options are cheap right now (low IV). Good for buyers. Sellers earn less, and a sudden shock can hurt them."
+          : "Options are normally priced right now (normal IV)."
+      } else it="This shows how pricey options are. Higher means more expensive.";
+      lines.push([o.atm_iv+"%","Option price level (IV)",it]);
+    }
+    if(o.days_to_expiry!=null && o.days_to_expiry<=1){
+      sum.push("Expiry is "+(o.days_to_expiry===0?"today":"tomorrow")+": options lose value very fast now (time decay), and price can whip around the big strikes.");
+    }
+    var ev=(DATA.events||[]).filter(function(e){return e.impact==="high"&&o.days_to_expiry!=null&&e.days<=o.days_to_expiry&&e.type!=="expiry"});
+    if(ev.length){
+      sum.push("<b>Careful:</b> "+esc(ev[0].name)+" ("+esc(fmtDate(ev[0].date))+") comes before this expiry. Big news can break these levels easily.");
+    }
+    return {summary:sum.join(" "), lines:lines};
+  }
+
+
+  /* ---------- sold strikes kept on this phone ---------- */
+  var MY_KEY="md-mystrikes";
+  function myStrikes(){
+    try{return localStorage.getItem(MY_KEY)||""}catch(e){return ""}
+  }
+  function parseMy(text, idx){
+    var out=[], re=/(?:(banknifty|nifty)\s*)?(\d{4,6})\s*(ce|pe)/gi, m;
+    while((m=re.exec(text||""))){
+      var ix=(m[1]||"nifty").toLowerCase();
+      if(ix===idx) out.push({k:+m[2],side:m[3].toLowerCase()});
+    }
+    return out;
+  }
+  function strikeStatus(spot,k,side){
+    if(side==="ce"){ if(spot>=k) return "breached"; return (k-spot)/spot*100<=0.6?"near":"safe" }
+    if(spot<=k) return "breached"; return (spot-k)/spot*100<=0.6?"near":"safe";
+  }
+
+  function sidesHTML(buyer, seller){
+    if(!buyer&&!seller) return "";
+    var warn=function(t){return /dangerous|trap|chasing|Bad day|watch them closely|risky/i.test(t||"")};
+    return '<div class="sides">'+
+      (buyer?'<div class="note-box'+(warn(buyer)?" warn":"")+'"><b>If you buy options:</b> '+esc(buyer)+'</div>':'')+
+      (seller?'<div class="note-box'+(warn(seller)?" warn":"")+'"><b>If you sell options:</b> '+esc(seller)+'</div>':'')+
+      '</div>';
+  }
+
+  /* ---------- intraday chart ---------- */
+    function intradaySVG(it, opt, mine){
+    var bars=it.bars||[]; if(bars.length<2) return "";
+    var W=420,H=300,padL=6,padR=92,padT=12,padB=22;
+    var hi=-Infinity,lo=Infinity;
+    bars.forEach(function(b){hi=Math.max(hi,b.h);lo=Math.min(lo,b.l)});
+    var lv=[["Prev close",it.prev_close,"var(--muted)","2 3"]];
+    if(opt&&opt.resistance&&opt.resistance[0]) lv.push(["Call wall",opt.resistance[0].k,"var(--bear)","6 3"]);
+    if(opt&&opt.support&&opt.support[0]) lv.push(["Put wall",opt.support[0].k,"var(--bull)","6 3"]);
+    mine.forEach(function(m){lv.push(["My "+m.k+" "+m.side.toUpperCase(),m.k,"var(--hot)","none"])});
+    // only include levels reasonably close to today's range
+    var span0=Math.max(hi-lo,1);
+    lv=lv.filter(function(l){return l[1]!=null&&l[1]>lo-span0*1.2&&l[1]<hi+span0*1.2});
+    lv.forEach(function(l){hi=Math.max(hi,l[1]);lo=Math.min(lo,l[1])});
+    var span=(hi-lo)||1; hi+=span*.05; lo-=span*.05; span=hi-lo;
+    var y=function(v){return padT+(hi-v)/span*(H-padT-padB)};
+    var n=Math.max(bars.length,75), step=(W-padL-padR)/n, bw=Math.max(1.6,step*.62);
+    var o=['<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Five-minute candles for today">'];
+    // opening range band
+    if(it.or_high!=null) o.push('<rect x="'+padL+'" y="'+y(it.or_high)+'" width="'+(W-padL-padR)+'" height="'+Math.max(1,y(it.or_low)-y(it.or_high))+'" fill="var(--hot)" opacity=".10"/>');
+    // levels with non-overlapping labels
+    var labs=lv.map(function(l){return {n:l[0],v:l[1],c:l[2],d:l[3],y:y(l[1])}}).sort(function(a,b){return a.y-b.y});
+    for(var i=1;i<labs.length;i++) if(labs[i].y-labs[i-1].y<14) labs[i].y=labs[i-1].y+14;
+    labs.forEach(function(l){
+      var x2=W-padR+4, yy=y(l.v);
+      o.push('<line x1="'+padL+'" x2="'+x2+'" y1="'+yy+'" y2="'+yy+'" stroke="'+l.c+'" stroke-width="'+(l.d==="none"?1.6:1)+'"'+(l.d==="none"?"":' stroke-dasharray="'+l.d+'"')+' opacity=".85"/>');
+      o.push('<text x="'+(x2+5)+'" y="'+(l.y+4)+'" font-family="Barlow Semi Condensed, sans-serif" font-size="12" font-weight="600" fill="'+l.c+'">'+esc(l.n)+'</text>');
+    });
+    // EMA line
+    var pts=bars.map(function(b,i){return b.e==null?null:(padL+i*step+step/2).toFixed(1)+","+y(b.e).toFixed(1)}).filter(Boolean);
+    if(pts.length>1) o.push('<polyline points="'+pts.join(" ")+'" fill="none" stroke="var(--ink)" stroke-width="1.3" opacity=".55"/>');
+    bars.forEach(function(b,i){
+      var x=padL+i*step+step/2, up=b.c>=b.o, col=up?"var(--bull)":"var(--bear)";
+      var t=y(Math.max(b.o,b.c)), bt=y(Math.min(b.o,b.c));
+      o.push('<line x1="'+x+'" x2="'+x+'" y1="'+y(b.h)+'" y2="'+y(b.l)+'" stroke="'+col+'"/>');
+      o.push('<rect x="'+(x-bw/2)+'" y="'+t+'" width="'+bw+'" height="'+Math.max(1,bt-t)+'" fill="'+col+'"/>');
+    });
+    [["9:15",0],["11:00",21],["13:00",45],["15:00",69]].forEach(function(a){
+      if(a[1]<n) o.push('<text x="'+(padL+a[1]*step)+'" y="'+(H-6)+'" font-size="11" fill="var(--muted)" font-family="Barlow, sans-serif">'+a[0]+'</text>');
+    });
+    o.push('</svg>');
+    return o.join("");
+  }
+
+  function intradayPanel(key){
+    var it=(DATA.intraday||{})[key];
+    if(!it) return '<div class="empty">Intraday data isn’t available yet. It fills in once the market opens.</div>';
+    var opt=(DATA.options||{})[key], mine=parseMy(myStrikes(),key);
+    var word=it.bias==="bullish"?"Going up today":it.bias==="bearish"?"Going down today":"No direction today";
+    var live=DATA.market_status==="open";
+    return '<div class="sub" style="margin-top:0">'+(live?"Today, 5-minute candles, last bar "+esc(it.last_bar)+". Updates about every 10 minutes.":"Last session ("+esc(it.session)+"), 5-minute candles.")+'</div>'+
+      '<div class="deskgrid"><div class="chart">'+intradaySVG(it,opt,mine)+
+      '<div class="legend"><span><i style="border-color:var(--ink);opacity:.55"></i>Short-term average (21 EMA)</span><span><i style="border-color:var(--hot);border-top-width:8px;opacity:.3"></i>First 15 minutes (opening range)</span><span><i style="border-color:var(--bear);border-top-style:dashed"></i>Call wall (ceiling)</span><span><i style="border-color:var(--bull);border-top-style:dashed"></i>Put wall (floor)</span>'+(mine.length?'<span><i style="border-color:var(--hot)"></i>Your strikes</span>':'')+'</div></div>'+
+      '<div><div class="lean '+esc(it.bias==="sideways"?"":it.bias)+'"><h2 class="'+(it.bias==="bullish"?"up":it.bias==="bearish"?"down":"")+'">'+word+'</h2>'+
+      '<div class="tag">Today’s low to high '+n0(it.day_low)+' – '+n0(it.day_high)+' · RSI '+(it.rsi==null?"–":it.rsi)+'</div></div>'+
+      '<ul class="lines">'+(it.lines||[]).map(function(l){return '<li>'+esc(l)+'</li>'}).join("")+'</ul>'+
+      sidesHTML(it.buyer_note, it.seller_note)+
+      '</div></div>';
+  }
+
+  /* ---------- who has the edge: buyers or sellers ---------- */
+  function edgeHTML(key){
+    var o=(DATA.options||{})[key]; if(!o) return "";
+    var ix=(DATA.indices||{})[key]||{}, it=(DATA.intraday||{})[key], v=DATA.vix, label=key==="banknifty"?"Bank Nifty":"Nifty";
+    var buy=0, sell=0, why=[];
+    if(o.atm_iv&&ix.hv20){
+      var r=o.atm_iv/ix.hv20;
+      if(r>=1.15){sell++;why.push("S|Options cost more than the market’s real movement justifies (IV above actual volatility). Sellers are overpaid.")}
+      else if(r<=0.9){buy++;why.push("B|Options cost less than the market’s real movement (IV below actual volatility). Buyers are getting a discount.")}
+    }
+    var hs=(o.pcr_today||[]).filter(function(x){return x.straddle});
+    if(hs.length>=2){
+      var ch=(hs[hs.length-1].straddle-hs[0].straddle)/hs[0].straddle*100;
+      if(ch<=-5){sell++;why.push("S|Option prices have been shrinking all day (time decay). That money goes to sellers.")}
+      else if(ch>=5){buy++;why.push("B|Option prices have been rising today. The market expects bigger moves, which helps buyers.")}
+    }
+    if(it&&DATA.market_status==="open"){
+      if(it.bias==="sideways"){sell++;why.push("S|The market has no direction today. Sideways days are the sellers’ best friend.")}
+      else if(Math.abs(it.score)>=3){buy++;why.push("B|The market is moving clearly in one direction today. Buyers need exactly this.")}
+    } else if(ix.next){
+      if(ix.next.bias==="neutral"){sell++;why.push("S|The daily chart shows no clear direction. Ranges suit sellers.")}
+      else if(ix.next.strength==="moderate"){buy++;why.push("B|The daily chart shows a fairly clear direction. That suits buyers.")}
+    }
+    if(v&&v.percentile_1y!=null){
+      if(v.percentile_1y>=70){sell++;why.push("S|Fear (VIX) is high, so options are expensive. Better to be the one selling them.")}
+      else if(v.percentile_1y<=25){buy++;why.push("B|Fear (VIX) is low, so options are cheap. Better to be the one buying them.")}
+    }
+    if(o.days_to_expiry!=null&&o.days_to_expiry<=1){sell++;why.push("S|Expiry is very close, so bought options lose value fast (time decay).")}
+    var ev=(DATA.events||[]).filter(function(e){return e.impact==="high"&&e.type!=="expiry"&&o.days_to_expiry!=null&&e.days<=o.days_to_expiry});
+    var evNote = ev.length ? "<p><b>But careful:</b> "+esc(ev[0].name)+" comes before this expiry. Big news can hurt sellers badly with a sudden jump, and buyers can lose too when option prices collapse right after the news (IV crush). Trade smaller.</p>" : "";
+    var cls_="none", head="No clear edge today", sub="Neither side has a real advantage. The best trade may be no trade, or a small one.";
+    if(sell-buy>=2){cls_="sell";head="Sellers have the edge today";sub="Conditions favour people who sell options and collect the premium."}
+    else if(buy-sell>=2){cls_="buy";head="Buyers have the edge today";sub="Conditions favour people who buy options and ride a move."}
+    else if(sell>buy){sub="Slightly better for sellers, but it’s close. Keep size small."}
+    else if(buy>sell){sub="Slightly better for buyers, but it’s close. Keep size small."}
+    return '<section class="card"><div class="edge '+cls_+'"><h4>'+head+'</h4><p>'+esc(sub)+'</p></div>'+
+      (why.length?'<ul class="mean">'+why.map(function(w){var side=w.slice(0,1),txt=w.slice(2);
+        return '<li><div class="v"><span class="st '+(side==="B"?"safe":"near")+'">'+(side==="B"?"Helps buyers":"Helps sellers")+'</span></div><p>'+esc(txt)+'</p></li>'}).join("")+'</ul>':'')+evNote+'</section>';
+  }
+
+  /* ---------- buyer card ---------- */
+  function buyerHTML(key){
+    var o=(DATA.options||{})[key]; if(!o) return "";
+    var label=key==="banknifty"?"Bank Nifty":"Nifty";
+    var row=(o.ladder||[]).filter(function(r){return r.k===o.atm})[0];
+    var h='<section class="card"><h3>If you buy options</h3><p class="lede">What has to happen for a bought option to make money.</p><ul class="mean">';
+    if(row&&row.ce_ltp&&row.pe_ltp){
+      var ceB=o.atm+row.ce_ltp, peB=o.atm-row.pe_ltp;
+      h+='<li><div class="v up">'+n0(ceB)+'<small>Breakeven for '+n0(o.atm)+' CE at ₹'+n2(row.ce_ltp)+'</small></div><p>If you buy this call (CE), '+label+' must be above '+n0(ceB)+' at expiry just to get your money back (breakeven). '+(ceB>o.spot?'That’s '+n0(ceB-o.spot)+' points above today’s price.':'It’s already above that, so this call is in profit if bought earlier.')+'</p></li>';
+      h+='<li><div class="v down">'+n0(peB)+'<small>Breakeven for '+n0(o.atm)+' PE at ₹'+n2(row.pe_ltp)+'</small></div><p>If you buy this put (PE), '+label+' must be below '+n0(peB)+' at expiry to break even. '+(peB<o.spot?'That’s '+n0(o.spot-peB)+' points below today’s price.':'It’s already below that, so this put is in profit if bought earlier.')+'</p></li>';
+    }
+    if(o.days_to_expiry!=null){
+      var d=o.days_to_expiry, t = d<=1 ? "Expiry is "+(d===0?"today":"tomorrow")+". Bought options are melting fast (time decay). Only buy for a quick move, and get out the same day."
+        : d<=3 ? d+" days left. Time decay speeds up from here. You need the move to come soon."
+        : d+" days left. Time decay is slow for now, so you have some room to wait for the move.";
+      h+='<li><div class="v">'+d+'<small>Days to expiry</small></div><p>'+esc(t)+'</p></li>';
+    }
+    var far=((o.seller_strikes||{}).ce||[]).slice(-1)[0];
+    if(far){
+      h+='<li><div class="v">₹'+n2(far.ltp)+'<small>'+n0(far.k)+' CE, a “cheap” option</small></div><p>Cheap far-away options look tempting, but this one expires worthless about '+Math.round(far.p_otm)+' times out of 100. Most beginners lose money here.</p></li>';
+    }
+    h+='</ul><p class="note">Golden rule for buyers: always decide your exit (stop-loss) before you enter, and never average a losing option.</p></section>';
+    return h;
+  }
+
+  /* ---------- seller card ---------- */
+  function sellerHTML(key){
+    var o=(DATA.options||{})[key]; if(!o) return "";
+    var ix=(DATA.indices||{})[key]||{}, label=key==="banknifty"?"Bank Nifty":"Nifty";
+    var h='<section class="card"><h3>If you sell options</h3><p class="lede">Is it worth selling today, and which prices are safer to sell.</p>';
+    if(o.atm_iv&&ix.hv20){
+      var ratio=o.atm_iv/ix.hv20, t;
+      if(ratio>=1.15) t="Options are priced for bigger moves than "+label+" is actually making. You’re being paid extra for the risk. That’s the seller’s edge.";
+      else if(ratio<=0.9) t=label+" is moving more than option prices assume. You’re being paid too little for the risk right now.";
+      else t="Option prices roughly match how much "+label+" actually moves. No special edge either way.";
+      h+='<ul class="mean"><li><div class="v">'+o.atm_iv+'% <span style="color:var(--muted);font-weight:500">vs</span> '+ix.hv20+'%<small>Option price level (IV) vs actual movement (20-day volatility)</small></div><p>'+esc(t)+'</p></li>';
+    } else h+='<ul class="mean">';
+    var hs=(o.pcr_today||[]).filter(function(x){return x.straddle});
+    if(hs.length>=2){
+      var a=hs[0].straddle, b=hs[hs.length-1].straddle, ch=(b-a)/a*100;
+      var tt = ch<=-5 ? "Option prices have shrunk today. Time is eating the premium, and that money is going to sellers (theta decay)."
+        : ch>=5 ? "Option prices have grown today. The market is getting nervous, which hurts sellers."
+        : "Option prices are about the same as this morning.";
+      h+='<li><div class="v">'+n0(a)+' → '+n0(b)+'<small>ATM straddle price today ('+esc(hs[0].t)+' to '+esc(hs[hs.length-1].t)+')</small></div><p>'+esc(tt)+'</p></li>';
+    }
+    h+='</ul>';
+    var ss=o.seller_strikes||{};
+    function rows(arr,side){
+      return (arr||[]).map(function(x){return '<tr><td>'+n0(x.k)+' '+side+'</td><td>₹'+n2(x.ltp)+'</td><td>'+n0(x.dist)+'</td><td><b>'+Math.round(x.p_otm)+' / 100</b></td></tr>'}).join("");
+    }
+    if((ss.ce||[]).length||(ss.pe||[]).length){
+      h+='<p style="margin:12px 0 4px;font-size:14.5px">Prices outside the expected move, and how often an option there ends worthless (that’s when the seller keeps all the money):</p>'+
+        '<div style="overflow-x:auto"><table class="sk"><thead><tr><th>Strike</th><th>You collect</th><th>Points away</th><th>Ends worthless</th></tr></thead><tbody>'+
+        '<tr><td colspan="4" style="text-align:left;color:var(--bear);font-weight:600;border-top:0">Calls (CE) above the market</td></tr>'+rows(ss.ce,"CE")+
+        '<tr><td colspan="4" style="text-align:left;color:var(--bull);font-weight:600">Puts (PE) below the market</td></tr>'+rows(ss.pe,"PE")+
+        '</tbody></table></div><p class="note">“Ends worthless” is an estimate from today’s option prices, not a promise. The safer the strike, the less you collect. One big surprise can wipe out many small wins, so always use a stop-loss or a hedge. This isn’t a recommendation.</p>';
+    }
+    var spot=o.spot, mine=parseMy(myStrikes(),key);
+    h+='<div class="mystr" style="margin-top:14px"><label class="lede" for="myStr" style="display:block;margin-bottom:6px">Your sold strikes (saved on this phone only), e.g. <span class="num">21500 CE, 21000 PE</span> or <span class="num">BANKNIFTY 52000 CE</span></label><input id="myStr" value="'+esc(myStrikes())+'" autocomplete="off"></div>';
+    if(mine.length){
+      h+='<table class="sk" style="margin-top:8px"><tbody>'+mine.map(function(m){
+        var st=strikeStatus(spot,m.k,m.side), d=Math.abs(m.k-spot);
+        var lbl=st==="breached"?"Crossed (in the money)":st==="near"?"Getting close":"Safe for now";
+        return '<tr><td>'+n0(m.k)+' '+m.side.toUpperCase()+'</td><td>'+(st==="breached"?"crossed by ":"")+n0(d)+' pts</td><td><span class="st '+st+'">'+lbl+'</span></td></tr>'}).join("")+'</tbody></table>';
+    }
+    h+='<p class="note">To get a Telegram warning when price comes near your sold strikes, add a GitHub secret named <b>MY_STRIKES</b>, e.g. <span class="num">NIFTY 21500 CE, NIFTY 21000 PE</span>. Nobody else can see it.</p>';
+    h+='</section>';
+    return h;
+  }
+
+  /* ---------- glossary ---------- */
+  function glossaryHTML(){
+    var g=[
+      ["CE (call option)","A bet that the price will go up. Buyers of calls want the market to rise."],
+      ["PE (put option)","A bet that the price will go down. Buyers of puts want the market to fall."],
+      ["Strike","The price level an option is linked to, like 21,500."],
+      ["Premium","The price of the option. Buyers pay it; sellers collect it."],
+      ["Option writer / seller","Someone who sells options and collects the premium. They win if the price stays away from their strike."],
+      ["ATM / OTM / ITM","At the money: strike closest to today’s price. Out of the money: a strike the price hasn’t reached. In the money: a strike the price has already crossed."],
+      ["Open interest (OI)","How many option or futures bets are still open at a price. A big number means a lot of money is riding on it."],
+      ["PCR (put-call ratio)","Puts open divided by calls open. Above 1 means more puts, usually a positive mood. Below 1 means more calls, usually cautious."],
+      ["Max pain","The price where option buyers as a group would lose the most at expiry."],
+      ["IV (implied volatility)","How expensive options are, based on how much movement people expect. High IV = costly options."],
+      ["IV crush","Option prices falling sharply right after a big event, even if the market moved. Hurts buyers."],
+      ["Theta (time decay)","Options lose a little value every day just from time passing. Bad for buyers, good for sellers. It speeds up near expiry."],
+      ["Straddle / strangle","Buying or selling both a call and a put together. A straddle uses the same strike; a strangle uses two different strikes."],
+      ["Expiry","The last day an option is valid. Nifty options expire every week; Bank Nifty once a month."],
+      ["India VIX","The market’s fear meter. Higher means people expect bigger swings."],
+      ["Support / resistance","A floor where falls tend to stop, and a ceiling where rises tend to stop."],
+      ["Breakeven","The price the market must reach for a bought option to just get your money back."],
+      ["Stop-loss","A price you decide in advance where you exit to stop a loss from growing."],
+      ["Hedge","A second trade that protects you if the first one goes wrong."],
+      ["Short covering","When people who bet on a fall rush to close those bets, pushing the price up quickly."]
+    ];
+    return '<section class="card"><h3>Jargon explained</h3><p class="lede">The trading words you’ll see in this app, in plain English.</p><dl class="gl">'+
+      g.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd>'}).join("")+'</dl></section>';
+  }
+
+
+  /* =================== TRACK RECORD =================== */
+  function pctBar(label,v,me){
+    return '<div class="row'+(me?" me":"")+'"><span>'+esc(label)+'</span><div class="bar"><i style="width:'+(v==null?0:v)+'%"></i></div><b class="num">'+(v==null?"–":v+"%")+'</b></div>';
+  }
+  function trackHTML(){
+    var ix=(DATA.indices||{})[activeIdx]||{}, bt=ix.backtest, tr=DATA.track||{}, name=ix.name||"Nifty";
+    var h='<div class="stack">';
+    if(bt&&bt.direction_pct!=null){
+      var p=bt.direction_pct, cls_="meh", head, body;
+      if(p>=58){cls_="good";head="Better than a coin flip";body="Useful as one input. Still not good enough to trade on alone; combine it with the option data and your own rules."}
+      else if(p>=52){cls_="meh";head="Only slightly better than a coin flip";body="Treat it as a hint, not a signal. Never size up a trade just because of this call."}
+      else {cls_="bad";head="No better than a coin flip";body="Don’t trade on this call. The levels (support, resistance) and option data are more useful than the up/down call itself."}
+      var strong=bt.by_bias.strong||{}, neu=bt.by_bias.neutral||{};
+      h+='<section class="card"><h3>How often is the next-day call right?</h3><p class="lede">I replayed my exact rules on '+name+' for every day from '+esc(bt.from)+' to '+esc(bt.to)+' ('+bt.days+' days) and checked what happened the next day.</p>'+
+        '<div class="verdict '+cls_+'"><span class="big-pct">'+p+'<span style="font-size:20px"> / 100</span></span><h3 style="margin:6px 0 0">'+head+'</h3><p>When I said “likely up” or “likely down”, I was right '+p+' times out of 100 ('+bt.direction_calls+' calls). '+esc(body)+'</p></div>'+
+        '<div class="cmp">'+pctBar("My up/down calls",p,true)+pctBar("Tossing a coin",50)+pctBar("Always saying “up”",bt.up_days_pct)+(strong.calls?pctBar("My strong calls only",strong.pct,true):"")+'</div>'+
+        '<ul class="mean">'+
+          (strong.calls?'<li><div class="v">'+strong.pct+'%<small>Strong calls ('+strong.calls+')</small></div><p>When the signal was strong (several reasons agreed), I was right '+strong.pct+' times out of 100. '+(strong.pct>=p+5?"Strong calls are noticeably more reliable, so pay more attention to them.":"Strong calls aren’t much more reliable than normal ones.")+'</p></li>':'')+
+          (neu.calls?'<li><div class="v">'+neu.pct+'%<small>“No clear direction” ('+neu.calls+')</small></div><p>When I said no clear direction, the next day stayed between support and resistance '+neu.pct+' times out of 100. '+(neu.pct>=60?"Those days usually suited option sellers.":"Ranges broke quite often, so don’t assume a quiet day.")+'</p></li>':'')+
+        '</ul><p class="note">Past results don’t guarantee future ones. Markets change, and a rule that worked last year can stop working.</p></section>';
+    } else {
+      h+='<section class="card"><h3>Track record</h3><p class="lede">The one-year test runs on the next update.</p></section>';
+    }
+    // live record
+    var names={daily:["Next-day call","Did tomorrow move the way I said?"],intraday:["Intraday call (10:30)","From 10:30, did the market close in the direction I said?"],edge:["Buyers vs sellers verdict","When I said sellers, was it a quiet day? When I said buyers, was it a big-move day?"]};
+    h+='<section class="card"><h3>Live record since the app started</h3><p class="lede">Every call is saved when it’s made and marked right or wrong once the result is known. Nothing is edited later.</p><ul class="mean">';
+    ["daily","intraday","edge"].forEach(function(k){
+      var x=tr[k]||{calls:0};
+      var txt = x.calls<20 ? (x.calls? "Only "+x.calls+" calls so far. Wait for at least 20 before trusting this number." : "No results yet. The first ones appear after the next session closes.")
+        : "Right "+x.right+" of "+x.calls+" times. Last 20 calls: "+x.last20_pct+"%.";
+      h+='<li><div class="v">'+(x.pct==null?"–":x.pct+"%")+'<small>'+esc(names[k][0])+'</small></div><p>'+esc(names[k][1])+' '+esc(txt)+'</p></li>';
+    });
+    h+='</ul></section>';
+    var rec=(tr.recent||[]).filter(function(x){return x.idx===activeIdx}).slice(0,15);
+    if(rec.length){
+      h+='<section class="card"><h3>Recent calls</h3><ul class="calls">'+rec.map(function(x){
+        var said = x.type==="edge" ? (x.verdict==="sellers"?"Sellers have the edge":x.verdict==="buyers"?"Buyers have the edge":"No clear edge")
+          : (x.bias==="bullish"?"Likely up":x.bias==="bearish"?"Likely down":x.bias==="sideways"?"No direction":"No clear direction");
+        var what = x.type==="edge" ? (x.day_type? "Day was "+x.day_type+" ("+x.range_pct+"% of a normal day’s move)":"")
+          : (x.outcome_close!=null? "Closed at "+n0(x.outcome_close):"");
+        var icon = x.result===true?"✅":x.result===false?"❌":"➖";
+        var kind = x.type==="daily"?"Next day":x.type==="intraday"?"Intraday":"Edge";
+        return '<li><span>'+icon+'</span><div><b>'+esc(said)+'</b> <span class="meta">'+esc(kind)+' · '+esc(x.made_on)+'</span><small>'+esc(what)+'</small></div></li>';
+      }).join("")+'</ul></section>';
+    }
+    return h+'</div>';
+  }
+
+  /* =================== JOURNAL (stored only on this phone) =================== */
+  var J_KEY="md-journal";
+  function jLoad(){
+    var d={settings:{limit:10000,maxTrades:5,charges:60},trades:[]};
+    try{var s=JSON.parse(localStorage.getItem(J_KEY)||"null"); if(s){d.settings=Object.assign(d.settings,s.settings||{});d.trades=s.trades||[]}}catch(e){}
+    return d;
+  }
+  function jSave(d){try{localStorage.setItem(J_KEY,JSON.stringify(d));return true}catch(e){return false}}
+  function todayIST(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"})}
+  function tPnl(t){
+    if(t.exit===""||t.exit==null) return null;
+    var q=(+t.lots||0)*(+t.lotSize||0), dir=t.side==="buy"?1:-1;
+    return (+t.exit - +t.entry)*q*dir - (+t.charges||0);
+  }
+  function rupee(x){return (x<0?"−₹":"₹")+n0(Math.abs(x))}
+  function tLabel(t){return (t.idx==="banknifty"?"Bank Nifty":"Nifty")+" "+(t.kind==="FUT"?"Future":n0(t.strike)+" "+t.kind)}
+  var jDraft=null;
+
+  function journalHTML(view){
+    var d=jLoad();
+    if(view==="add") return jAddHTML(d);
+    if(view==="trades") return jTradesHTML(d);
+    if(view==="stats") return jStatsHTML(d);
+    return jTodayHTML(d);
+  }
+
+  function dayInfo(d,date){
+    var ts=d.trades.filter(function(t){return t.date===date});
+    var closed=ts.filter(function(t){return tPnl(t)!=null});
+    var pnl=closed.reduce(function(a,t){return a+tPnl(t)},0);
+    // losing streak at the end of the day's closed trades
+    var streak=0; closed.slice().sort(function(a,b){return (a.time||"")<(b.time||"")?-1:1}).forEach(function(t){streak = tPnl(t)<0 ? streak+1 : 0});
+    return {trades:ts, closed:closed, open:ts.filter(function(t){return tPnl(t)==null}), pnl:pnl, streak:streak};
+  }
+
+  function jTodayHTML(d){
+    var S=d.settings, td=todayIST(), info=dayInfo(d,td), lim=+S.limit||0, used=lim? Math.max(0,-info.pnl)/lim*100 : 0;
+    var h='<div class="stack" id="journal">';
+    if(lim && -info.pnl>=lim){
+      h+='<div class="stop" role="alert"><h4>Stop trading for today.</h4><p>You’ve hit your daily loss limit of '+rupee(lim)+'. This is the rule you set when you were calm. Close the app, step away, and come back tomorrow. The market will still be there.</p></div>';
+    } else if(info.streak>=2){
+      h+='<div class="verdict meh"><h3 style="margin:0">'+info.streak+' losses in a row</h3><p>This is when revenge trading starts. Take a 30-minute break before the next trade, and don’t increase your size to win it back.</p></div>';
+    }
+    var col = used>=100?"var(--bear)":used>=60?"var(--hot)":"var(--bull)";
+    h+='<section class="card"><h3>Today</h3><div class="kv">'+
+      '<div><b class="num '+cls(info.pnl)+'">'+rupee(info.pnl)+'</b><span>Today’s profit or loss (closed trades, after charges)</span></div>'+
+      '<div><b class="num">'+info.trades.length+(S.maxTrades?' / '+S.maxTrades:'')+'</b><span>Trades today'+(S.maxTrades?' (your max)':'')+'</span></div></div>'+
+      (lim?'<div style="margin-top:12px"><div class="meter" role="img" aria-label="Loss limit used '+Math.round(used)+'%"><i style="width:'+Math.min(100,used)+'%;background:'+col+'"></i></div><div class="meta">'+(info.pnl<0?'Lost '+rupee(-info.pnl)+' of your '+rupee(lim)+' daily limit ('+Math.round(used)+'%).':'No loss today. Daily loss limit: '+rupee(lim)+'.')+(used>=60&&used<100?' You’re close. Only take your best setup, or stop.':'')+'</div></div>':'')+
+      (S.maxTrades&&info.trades.length>=S.maxTrades?'<p class="note" style="color:var(--hot)"><b>You’ve reached your trade limit for today.</b> More trades usually means more mistakes, not more profit.</p>':'')+
+      '<div style="margin-top:12px"><a class="btn" style="display:inline-block;text-decoration:none" href="#journal-add">+ Add a trade</a></div></section>';
+    if(info.open.length){
+      h+='<section class="card"><h3>Open trades</h3><p class="lede">Enter the exit price when you close one.</p><ul class="trades">'+info.open.map(function(t){
+        return '<li><div><b>'+(t.side==="buy"?"Bought ":"Sold ")+esc(tLabel(t))+'</b><p class="meta">'+t.lots+' lot'+(t.lots>1?"s":"")+' at ₹'+n2(t.entry)+' · '+esc(t.setup||"")+'</p></div>'+
+          '<div style="display:flex;gap:6px"><input inputmode="decimal" placeholder="Exit" data-exit="'+t.id+'" style="width:84px;font:600 15px var(--fig);padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)"><button class="btn small" type="button" data-close="'+t.id+'">Close</button></div></li>'}).join("")+'</ul></section>';
+    }
+    if(info.closed.length){
+      h+='<section class="card"><h3>Closed today</h3><ul class="trades">'+info.closed.map(function(t){var p=tPnl(t);
+        return '<li><div><b>'+(t.side==="buy"?"Bought ":"Sold ")+esc(tLabel(t))+'</b><p class="meta">₹'+n2(t.entry)+' → ₹'+n2(t.exit)+' · '+t.lots+' lot'+(t.lots>1?"s":"")+'</p></div><b class="num '+cls(p)+'">'+rupee(p)+'</b></li>'}).join("")+'</ul></section>';
+    }
+    h+='<section class="card"><h3>Your rules</h3><p class="lede">Set these when you’re calm, before the market opens. Saved only on this phone.</p><div class="jform">'+
+      '<label>Daily loss limit (₹)<input inputmode="numeric" id="s_limit" value="'+esc(S.limit)+'"></label>'+
+      '<label>Max trades per day<input inputmode="numeric" id="s_max" value="'+esc(S.maxTrades)+'"></label>'+
+      '<label class="full">Charges per trade (₹, brokerage + taxes, estimate)<input inputmode="numeric" id="s_chg" value="'+esc(S.charges)+'"></label>'+
+      '</div><div style="margin-top:10px"><button class="btn ghost" type="button" id="s_save">Save rules</button> <span class="meta" id="s_msg"></span></div></section>';
+    return h+'</div>';
+  }
+
+  function jAddHTML(d){
+    var S=d.settings, lots=DATA&&DATA.lot_sizes||{}, f=jDraft||{idx:activeIdx,kind:"CE",side:"sell",lots:1,lotSize:lots[activeIdx]||"",setup:"Range selling"};
+    var info=dayInfo(d,todayIST()), lim=+S.limit||0;
+    var blocked = lim && -info.pnl>=lim;
+    var setups=["Breakout","Range selling","Trend following","Event / news","Expiry day","Reversal","Hedge","Other"];
+    function seg(name,opts,val){return '<div class="seg2" data-field="'+name+'">'+opts.map(function(o){return '<button type="button" data-val="'+o[0]+'" aria-pressed="'+(String(val)===o[0])+'">'+o[1]+'</button>'}).join("")+'</div>'}
+    var h='<div class="stack" id="journal">';
+    if(blocked) h+='<div class="stop" role="alert"><h4>You’ve hit today’s loss limit.</h4><p>Logging a trade you already took is fine. Starting a new one isn’t. Your rule says stop for today.</p></div>';
+    h+='<section class="card"><h3>Add a trade</h3><p class="lede">Takes 20 seconds. Leave the exit price empty if the trade is still open.</p><div class="jform">'+
+      '<label class="full">Index'+seg("idx",[["nifty","Nifty"],["banknifty","Bank Nifty"]],f.idx)+'</label>'+
+      '<label class="full">I…'+seg("side",[["buy","Bought"],["sell","Sold"]],f.side)+'</label>'+
+      '<label class="full">What'+seg("kind",[["CE","Call (CE)"],["PE","Put (PE)"],["FUT","Future"]],f.kind)+'</label>'+
+      '<label>Strike<input inputmode="numeric" id="j_strike" value="'+esc(f.strike||"")+'"'+(f.kind==="FUT"?" disabled":"")+'></label>'+
+      '<label>Lots<input inputmode="numeric" id="j_lots" value="'+esc(f.lots||1)+'"></label>'+
+      '<label>Entry price (₹)<input inputmode="decimal" id="j_entry" value="'+esc(f.entry||"")+'"></label>'+
+      '<label>Exit price (₹)<input inputmode="decimal" id="j_exit" value="'+esc(f.exit||"")+'" placeholder="Empty if open"></label>'+
+      '<label>Lot size<input inputmode="numeric" id="j_lotsize" value="'+esc(f.lotSize||"")+'"></label>'+
+      '<label>Charges (₹)<input inputmode="numeric" id="j_chg" value="'+esc(f.charges!=null?f.charges:S.charges)+'"></label>'+
+      '<label>Date<input type="date" id="j_date" value="'+esc(f.date||todayIST())+'"></label>'+
+      '<label>Setup<select id="j_setup">'+setups.map(function(x){return '<option'+(x===f.setup?" selected":"")+'>'+x+'</option>'}).join("")+'</select></label>'+
+      '<label class="full">Note: why did you take it? How did you feel?<textarea id="j_note">'+esc(f.note||"")+'</textarea></label>'+
+      (blocked?'<label class="full" style="flex-direction:row;align-items:center;gap:8px;color:var(--ink)"><input type="checkbox" id="j_ack" style="width:auto"> This is a trade I already took, not a new one.</label>':'')+
+      '</div><div id="j_preview" class="calcout"></div><div style="margin-top:12px"><button class="btn" type="button" id="j_save">Save trade</button> <span class="meta" id="j_msg"></span></div></section>';
+    return h+'</div>';
+  }
+  function jReadForm(){
+    var g=function(id){var el=document.getElementById(id);return el?el.value.trim():""};
+    var f=Object.assign({},jDraft||{idx:activeIdx,kind:"CE",side:"sell",setup:"Range selling"});
+    document.querySelectorAll("#journal .seg2").forEach(function(sg){var b=sg.querySelector('[aria-pressed="true"]');if(b)f[sg.dataset.field]=b.dataset.val});
+    f.strike=g("j_strike"); f.lots=g("j_lots"); f.entry=g("j_entry"); f.exit=g("j_exit"); f.lotSize=g("j_lotsize"); f.charges=g("j_chg"); f.date=g("j_date"); f.note=g("j_note");
+    var sel=document.getElementById("j_setup"); if(sel) f.setup=sel.value;
+    return f;
+  }
+  function jPreview(){
+    var el=document.getElementById("j_preview"); if(!el) return;
+    var f=jReadForm(); jDraft=f;
+    var p=tPnl({entry:f.entry,exit:f.exit,lots:f.lots,lotSize:f.lotSize,side:f.side,charges:f.charges});
+    if(!(+f.entry>0)||!(+f.lots>0)||!(+f.lotSize>0)){el.innerHTML='Fill in entry price, lots and lot size.';return}
+    el.innerHTML = p==null ? 'Open trade. Quantity '+((+f.lots)*(+f.lotSize))+'. Premium '+(f.side==="buy"?"paid":"collected")+' ₹'+n0((+f.entry)*(+f.lots)*(+f.lotSize))+'.'
+      : '<b class="num '+cls(p)+'">'+rupee(p)+'</b><div class="meta">After ₹'+n0(+f.charges||0)+' charges.</div>';
+  }
+
+  function jTradesHTML(d){
+    var h='<div class="stack" id="journal"><section class="card"><h3>All trades</h3><p class="lede">Saved only on this phone. If you clear your browser data they’re gone, so download a backup now and then.</p>'+
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px"><button class="btn ghost small" type="button" id="j_export">Download backup (CSV)</button><label class="btn ghost small" style="cursor:pointer">Restore from backup<input type="file" id="j_import" accept=".csv,text/csv" hidden></label><span class="meta" id="j_imsg"></span></div>';
+    if(!d.trades.length) return h+'<div class="empty">No trades yet. <a href="#journal-add">Add your first trade</a>.</div></section></div>';
+    var byDay={}; d.trades.forEach(function(t){(byDay[t.date]=byDay[t.date]||[]).push(t)});
+    Object.keys(byDay).sort().reverse().forEach(function(day){
+      var ts=byDay[day], tot=ts.reduce(function(a,t){var p=tPnl(t);return a+(p||0)},0);
+      h+='<div class="dayhead"><span>'+esc(fmtDate(day))+'</span><span class="num '+cls(tot)+'">'+rupee(tot)+'</span></div><ul class="trades">'+ts.map(function(t){var p=tPnl(t);
+        return '<li><div><b>'+(t.side==="buy"?"Bought ":"Sold ")+esc(tLabel(t))+'</b><p class="meta">'+t.lots+' lot'+(t.lots>1?"s":"")+' · ₹'+n2(t.entry)+(p!=null?' → ₹'+n2(t.exit):' · open')+' · '+esc(t.setup||"")+'</p>'+(t.note?'<p class="meta" style="font-style:italic">'+esc(t.note)+'</p>':'')+'</div>'+
+          '<div style="text-align:right"><b class="num '+cls(p||0)+'">'+(p==null?"Open":rupee(p))+'</b><br><button class="btn ghost small" type="button" data-del="'+t.id+'" style="margin-top:4px">Delete</button></div></li>'}).join("")+'</ul>';
+    });
+    return h+'</section></div>';
+  }
+
+  function jStatsHTML(d){
+    var closed=d.trades.filter(function(t){return tPnl(t)!=null}).sort(function(a,b){return (a.date+(a.time||""))<(b.date+(b.time||""))?-1:1});
+    var h='<div class="stack" id="journal">';
+    if(closed.length<3) return h+'<section class="card"><h3>My stats</h3><div class="empty">Log at least 3 closed trades to see your stats. After 30 trades they really start to mean something.</div></section></div>';
+    var P=closed.map(tPnl), wins=P.filter(function(x){return x>0}), losses=P.filter(function(x){return x<=0});
+    var total=P.reduce(function(a,b){return a+b},0), wr=Math.round(wins.length/P.length*100);
+    var aw=wins.length?wins.reduce(function(a,b){return a+b},0)/wins.length:0, al=losses.length?-losses.reduce(function(a,b){return a+b},0)/losses.length:0;
+    var ratio=al?aw/al:null, gw=wins.reduce(function(a,b){return a+b},0), gl=-losses.reduce(function(a,b){return a+b},0), pf=gl?gw/gl:null;
+    var days={}; closed.forEach(function(t){days[t.date]=(days[t.date]||0)+tPnl(t)});
+    var dk=Object.keys(days), best=dk.reduce(function(a,k){return days[k]>days[a]?k:a},dk[0]), worst=dk.reduce(function(a,k){return days[k]<days[a]?k:a},dk[0]);
+    var limitDays=dk.filter(function(k){return d.settings.limit&&-days[k]>=+d.settings.limit}).length;
+    var chg=closed.reduce(function(a,t){return a+(+t.charges||0)},0);
+    // headline insight
+    var be = ratio? Math.round(100/(1+ratio)) : null;
+    var insight = ratio==null ? "" : wr>=be ? "Your wins are big enough for your win rate. Keep doing what works and cut what doesn’t (see below)."
+      : "To break even with wins this size, you need to win at least "+be+"% of trades. You’re at "+wr+"%. Either let winners run longer or cut losers sooner.";
+    h+='<section class="card"><h3>My stats</h3><p class="lede">'+closed.length+' closed trades over '+dk.length+' trading days.'+(closed.length<30?' Under 30 trades, these numbers can still swing a lot.':'')+'</p><div class="kv">'+
+      '<div><b class="num '+cls(total)+'">'+rupee(total)+'</b><span>Total profit or loss</span></div>'+
+      '<div><b class="num">'+wr+'%</b><span>Win rate: trades that made money</span></div>'+
+      '<div><b class="num up">'+rupee(aw)+'</b><span>Average win</span></div>'+
+      '<div><b class="num down">'+rupee(-al)+'</b><span>Average loss</span></div>'+
+      '<div><b class="num">'+(ratio==null?"–":ratio.toFixed(2))+'</b><span>Reward-to-risk: your average win divided by your average loss. Above 1 means wins are bigger than losses</span></div>'+
+      '<div><b class="num">'+(pf==null?"–":pf.toFixed(2))+'</b><span>Profit factor: total won divided by total lost. Above 1.5 is healthy</span></div>'+
+      '<div><b class="num">'+rupee(chg)+'</b><span>Paid in charges</span></div>'+
+      '<div><b class="num">'+limitDays+'</b><span>Days you hit your loss limit</span></div>'+
+      '</div>'+(insight?'<div class="note-box">'+esc(insight)+'</div>':'')+'</section>';
+    // equity curve
+    var cum=0, pts=closed.map(function(t){cum+=tPnl(t);return cum}), mn=Math.min(0,Math.min.apply(null,pts)), mx=Math.max(0,Math.max.apply(null,pts)), W=360,H=140,pd=8;
+    var y=function(v){return pd+(mx-v)/((mx-mn)||1)*(H-2*pd)}, x=function(i){return pd+i/(Math.max(1,pts.length-1))*(W-2*pd)};
+    h+='<section class="card"><h3>Your money over time (equity curve)</h3><p class="lede">Running total after every closed trade. You want a line that climbs steadily, not big jumps and crashes.</p><div class="chart"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Running profit and loss"><line x1="'+pd+'" x2="'+(W-pd)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="var(--line)"/><polyline fill="none" stroke="'+(total>=0?"var(--bull)":"var(--bear)")+'" stroke-width="2.2" points="'+pts.map(function(v,i){return x(i).toFixed(1)+","+y(v).toFixed(1)}).join(" ")+'"/></svg></div>'+
+      '<div class="kv" style="margin-top:8px"><div><b class="num up">'+rupee(days[best])+'</b><span>Best day ('+esc(fmtDate(best))+')</span></div><div><b class="num down">'+rupee(days[worst])+'</b><span>Worst day ('+esc(fmtDate(worst))+')</span></div></div></section>';
+    // breakdowns
+    function group(fn){var g={};closed.forEach(function(t){var k=fn(t);(g[k]=g[k]||[]).push(tPnl(t))});
+      return Object.keys(g).map(function(k){var a=g[k],s=a.reduce(function(x,y){return x+y},0);return {k:k,n:a.length,sum:s,wr:Math.round(a.filter(function(v){return v>0}).length/a.length*100)}}).sort(function(a,b){return b.sum-a.sum})}
+    function table(title,lede,rows){return '<section class="card"><h3>'+title+'</h3><p class="lede">'+lede+'</p><table class="tbl"><thead><tr><th></th><th>Trades</th><th>Win rate</th><th>Total</th></tr></thead><tbody>'+
+      rows.map(function(r){return '<tr><td>'+esc(r.k)+'</td><td>'+r.n+'</td><td>'+r.wr+'%</td><td class="num '+cls(r.sum)+'">'+rupee(r.sum)+'</td></tr>'}).join("")+'</tbody></table>'}
+    var bySetup=group(function(t){return t.setup||"Other"});
+    var tips=[];
+    var worstS=bySetup[bySetup.length-1], bestS=bySetup[0];
+    if(bestS&&bestS.sum>0&&bestS.n>=3) tips.push("Your best setup is “"+bestS.k+"” ("+rupee(bestS.sum)+" over "+bestS.n+" trades). Do more of this.");
+    if(worstS&&worstS.sum<0&&worstS.n>=3) tips.push("“"+worstS.k+"” trades have cost you "+rupee(-worstS.sum)+" over "+worstS.n+" trades. Consider dropping this setup.");
+    var wd=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    var byDay=group(function(t){return wd[new Date(t.date+"T12:00:00").getDay()]});
+    var wday=byDay[byDay.length-1]; if(wday&&wday.sum<0&&wday.n>=3) tips.push("You lose the most on "+wday.k+"s ("+rupee(-wday.sum)+"). Trade smaller that day, or skip it.");
+    var bySide=group(function(t){return t.side==="buy"?"Buying options":"Selling options"});
+    if(bySide.length===2) tips.push(bySide[0].sum>0 ? "You make more by "+bySide[0].k.toLowerCase()+" than by "+bySide[1].k.toLowerCase()+"." : "Both buying and selling are losing money. "+bySide[0].k+" is losing less ("+rupee(-bySide[0].sum)+" vs "+rupee(-bySide[1].sum)+"). Trade smaller until you find what works.");
+    if(tips.length) h+='<section class="card"><h3>What your trades are telling you</h3><ul class="lines" style="margin-top:0">'+tips.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></section>';
+    h+=table("By setup","Which kinds of trades make or lose you money.",bySetup)+'</section>';
+    h+=table("Buying vs selling","",bySide)+'</section>';
+    h+=table("Calls vs puts","",group(function(t){return t.kind==="FUT"?"Futures":t.kind==="CE"?"Calls (CE)":"Puts (PE)"}))+'</section>';
+    h+=table("By day of the week","",byDay)+'</section>';
+    return h+'</div>';
+  }
+
+  function jCSV(d){
+    var cols=["id","date","time","idx","side","kind","strike","lots","lotSize","entry","exit","charges","setup","note"];
+    var q=function(v){v=String(v==null?"":v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+    return cols.join(",")+"\n"+d.trades.map(function(t){return cols.map(function(c){return q(t[c])}).join(",")}).join("\n");
+  }
+  function jParseCSV(text){
+    var rows=[],row=[],cur="",inq=false;
+    for(var i=0;i<text.length;i++){var ch=text[i];
+      if(inq){ if(ch==='"'){ if(text[i+1]==='"'){cur+='"';i++} else inq=false } else cur+=ch }
+      else if(ch==='"') inq=true; else if(ch===","){row.push(cur);cur=""} else if(ch==="\n"){row.push(cur);rows.push(row);row=[];cur=""} else if(ch!=="\r") cur+=ch;
+    }
+    if(cur||row.length){row.push(cur);rows.push(row)}
+    var head=rows.shift()||[];
+    return rows.filter(function(r){return r.length>=head.length-1}).map(function(r){var o={};head.forEach(function(h,i){o[h]=r[i]});return o});
+  }
+
+  var optIdx="nifty";
+  function optionsHTML(view){
+    var all=DATA.options||{}, keys=Object.keys(all);
+    optIdx=activeIdx;
+    var h='<div class="stack">';
+    if(view==="calc"){ return h+calcHTML()+'</div>'; }
+    if(!keys.length){
+      h+='<section class="card"><h3>Option chain</h3><p class="lede">Option chain data hasn’t loaded. NSE may be blocking the update server; check “Data sources and problems” at the bottom.</p></section>';
+    } else {
+      if(!all[optIdx]) optIdx=keys[0];
+      var o=all[optIdx], names={nifty:"Nifty 50",banknifty:"Bank Nifty"};
+      var seg='';
+      var r0=(o.resistance||[])[0], s0=(o.support||[])[0];
+      var plain=optionPlain(o, names[optIdx]||optIdx);
+      if(view==="overview") h+='<section class="card">'+seg+'<h3>Where the big option sellers stand</h3><p class="lede">Expiry '+esc(o.expiry)+(o.days_to_expiry!=null?' ('+esc(dayLabel(o.days_to_expiry))+')':'')+(o.stale?' · <b>stale data</b>':'')+'</p>'+
+        '<div class="simple">'+plain.summary+'</div>'+
+        '<ul class="mean">'+plain.lines.map(function(l){
+          var vc=l[1].indexOf("Ceiling")===0?" down":l[1].indexOf("Floor")===0?" up":"";
+          return '<li><div class="v'+vc+'">'+esc(l[0])+'<small>'+esc(l[1])+'</small></div><p>'+esc(l[2])+'</p></li>';
+        }).join("")+'</ul></section>';
+      if(view==="overview") h+=edgeHTML(optIdx);
+      if(view==="buyers") h+=buyerHTML(optIdx);
+      if(view==="sellers") h+=sellerHTML(optIdx);
+      // OI ladder
+      var lad=o.ladder||[], mx=1, topC=r0?r0.k:null, topP=s0?s0.k:null;
+      lad.forEach(function(r){mx=Math.max(mx,r.ce,r.pe)});
+      if(view==="oi") h+='<section class="card"><h3>Open bets at each price (open interest)</h3><p class="lede">Red bars: calls sold at that price (people betting it won’t go above). Green bars: puts sold (betting it won’t go below). Longer bar = stronger wall. The highlighted price is closest to today’s price (at the money).</p>'+
+        '<div class="ladder"><div class="lhead"><span>Call OI</span><span>Strike</span><span>Put OI</span></div>'+
+        lad.map(function(r){
+          var cl="lrow"+(r.k===o.atm?" atm":"")+((r.k===topC||r.k===topP)?" maxoi":"");
+          return '<div class="'+cl+'"><div class="c"><i style="width:'+(r.ce/mx*100).toFixed(1)+'%"></i></div><div class="k">'+n0(r.k)+'</div><div class="p"><i style="width:'+(r.pe/mx*100).toFixed(1)+'%"></i></div></div>';
+        }).join("")+'</div></section>';
+    }
+    // VIX
+    var v=DATA.vix;
+    if(v&&view==="overview"){
+      h+='<section class="card"><h3>Fear meter (India VIX)</h3><p class="lede">How nervous the market is, compared with the past year.</p>'+
+        '<div class="facts" style="margin-top:0"><div class="fact"><b class="num">'+n2(v.vix)+'</b><span>India VIX now</span></div><div class="fact"><b class="num">'+v.percentile_1y+'%</b><span>Fear is higher than on this % of days in the past year</span></div><div class="fact"><b class="num">'+n2(v.low_1y)+'–'+n2(v.high_1y)+'</b><span>Lowest to highest in a year</span></div></div>'+
+        '<p style="margin:12px 0 0">'+esc(v.read)+'</p></section>';
+    }
+    // Buildup
+    var bu=DATA.buildup||[];
+    if(bu.length&&view==="oi"){
+      var tc={"Long buildup":"lb","Short buildup":"sb","Short covering":"sc","Long unwinding":"lu"};
+      h+='<section class="card"><h3>Who’s entering and who’s leaving (OI buildup)</h3><p class="lede">Price move plus the change in open bets (open interest) in this month’s futures. It tells you if new money is coming in or old bets are just closing.</p><table class="bu"><tbody>'+
+        bu.map(function(b){return '<tr><td>'+esc(b.name)+'<small>'+esc(b.meaning)+'</small></td><td class="num '+cls(b.pchg)+'" style="text-align:right">'+pct(b.pchg)+'<small>OI '+pct(b.oi_pchg)+'</small></td><td style="text-align:right"><span class="tag '+(tc[b.tag]||"sc")+'">'+esc(b.tag)+'</span></td></tr>'}).join("")+
+        '</tbody></table></section>';
+    }
+    h+='</div>';
+    return h;
+  }
+
+  /* position size calculator (inputs remembered on this phone) */
+  var CALC_KEY="md-calc";
+  function calcState(){
+    var d={capital:200000,risk:1,entry:"",stop:"",idx:"nifty"};
+    try{var s=JSON.parse(localStorage.getItem(CALC_KEY)||"{}");for(var k in s)d[k]=s[k]}catch(e){}
+    return d;
+  }
+  function calcHTML(){
+    var c=calcState(), lots=DATA.lot_sizes||{};
+    return '<section class="card" id="calc"><h3>Position size</h3><p class="lede">How many lots you can trade without risking too much. Put in your entry price (premium) and the price where you’ll exit if you’re wrong (stop-loss). For sold options, the stop-loss is above your entry.</p>'+
+      '<div class="calc">'+
+      '<label>Capital (₹)<input inputmode="decimal" id="c_capital" value="'+esc(c.capital)+'"></label>'+
+      '<label>Risk per trade (%)<input inputmode="decimal" id="c_risk" value="'+esc(c.risk)+'"></label>'+
+      '<label>Entry premium<input inputmode="decimal" id="c_entry" value="'+esc(c.entry)+'"></label>'+
+      '<label>Stop-loss premium<input inputmode="decimal" id="c_stop" value="'+esc(c.stop)+'"></label>'+
+      '<label>Contract<select id="c_idx"><option value="nifty"'+(c.idx==="nifty"?" selected":"")+'>Nifty (lot '+(lots.nifty||"?")+')</option><option value="banknifty"'+(c.idx==="banknifty"?" selected":"")+'>Bank Nifty (lot '+(lots.banknifty||"?")+')</option></select></label>'+
+      '<label>Lot size<input inputmode="numeric" id="c_lot" value="'+esc(c.lot||lots[c.idx]||"")+'"></label>'+
+      '</div><div class="calcout" id="calcOut" aria-live="polite"></div></section>';
+  }
+  function calcRun(){
+    var g=function(id){var el=document.getElementById(id);return el?el.value:""};
+    if(!document.getElementById("calcOut")) return;
+    var st={capital:g("c_capital"),risk:g("c_risk"),entry:g("c_entry"),stop:g("c_stop"),idx:g("c_idx"),lot:g("c_lot")};
+    try{localStorage.setItem(CALC_KEY,JSON.stringify(st))}catch(e){}
+    var cap=+st.capital, rk=+st.risk, en=+st.entry, sp=+st.stop, lot=+st.lot;
+    var out=document.getElementById("calcOut");
+    if(!(cap>0&&rk>0&&en>0&&sp>=0&&lot>0)){out.innerHTML='Fill in all fields to see the lot count.';return}
+    var perUnit=Math.abs(en-sp);
+    if(perUnit===0){out.innerHTML='Entry and stop-loss can’t be the same.';return}
+    var budget=cap*rk/100, perLot=perUnit*lot, n=Math.floor(budget/perLot);
+    out.innerHTML= n>=1
+      ? '<b class="num">'+n+' lot'+(n>1?"s":"")+'</b><div class="meta">Risk ₹'+n0(n*perLot)+' of your ₹'+n0(budget)+' budget. Premium outlay ₹'+n0(n*lot*en)+'.</div>'
+      : '<b class="num">0 lots</b><div class="meta">One lot risks ₹'+n0(perLot)+', more than your ₹'+n0(budget)+' budget. Use a tighter stop or skip the trade.</div>';
+  }
+
+  /* ---------- navigation: 5 tabs, each with sub-tabs. Links look like #options-sellers ---------- */
+  var NAV={
+    chart:{title:"Chart",subs:[["today","Today (live)"],["daily","Daily"],["read","Today’s read"],["track","Track record"]],idx:true},
+    options:{title:"Options",subs:[["overview","Overview"],["buyers","For buyers"],["sellers","For sellers"],["oi","OI chart"],["calc","Lot calculator"]],idx:true},
+    news:{title:"News",subs:[["movers","Big news"],["all","All news"],["events","Coming up"]]},
+    flows:{title:"FII/DII",subs:[["fii","FII and DII"],["world","World markets"]]},
+    journal:{title:"Journal",subs:[["today","Today"],["add","Add trade"],["trades","All trades"],["stats","My stats"]]},
+    learn:{title:"Learn",subs:[["words","Jargon explained"],["howto","How to use this app"]]}
+  };
+  var SUB="", lastSub={};
+  function currentRoute(){
+    var h=(location.hash||"").slice(1).toLowerCase(), parts=h.split("-"), tab=parts[0], sub=parts.slice(1).join("-");
+    if(!NAV[tab]) tab="chart";
+    var subs=NAV[tab].subs.map(function(x){return x[0]});
+    if(subs.indexOf(sub)<0){
+      sub = lastSub[tab] || subs[0];
+      if(tab==="chart"&&!lastSub.chart&&DATA&&DATA.market_status!=="open") sub="daily";
+    }
+    lastSub[tab]=sub;
+    return {tab:tab,sub:sub};
+  }
+  function subnavHTML(r){
+    var n=NAV[r.tab], h=n.subs.map(function(x){
+      return '<a href="#'+r.tab+'-'+x[0]+'"'+(x[0]===r.sub?' aria-current="page"':'')+'>'+esc(x[1])+'</a>'}).join("");
+    var sw=document.getElementById("idxsw");
+    if(n.idx&&DATA&&DATA.indices){
+      var names={nifty:"Nifty",banknifty:"Bank Nifty"};
+      sw.innerHTML=Object.keys(DATA.indices).map(function(k){
+        return '<button type="button" data-idx="'+k+'" aria-pressed="'+(k===activeIdx)+'">'+(names[k]||esc(k))+'</button>'}).join("");
+    } else sw.innerHTML="";
+    return h;
+  }
+  function nextLinksHTML(r){
+    var subs=NAV[r.tab].subs, i=subs.map(function(x){return x[0]}).indexOf(r.sub), out="";
+    var prev=subs[i-1], next=subs[i+1];
+    if(!prev&&!next) return "";
+    return '<nav class="nextlink" aria-label="More in '+esc(NAV[r.tab].title)+'">'+
+      (prev?'<a href="#'+r.tab+'-'+prev[0]+'"><small>Back</small>‹ '+esc(prev[1])+'</a>':'<span style="flex:1"></span>')+
+      (next?'<a class="nx" href="#'+r.tab+'-'+next[0]+'"><small>Next</small>'+esc(next[1])+' ›</a>':'<span style="flex:1"></span>')+'</nav>';
+  }
+  function howtoHTML(){
+    var steps=[
+      ["Chart","Start here. “Today (live)” shows what the market is doing right now, and whether it suits option buyers or sellers. “Daily” gives my view for the next day. “Today’s read” is a short summary in plain words."],
+      ["Options","“Overview” shows where the big option sellers have placed their bets, and who has the edge today. Then open “For buyers” or “For sellers” depending on how you trade. “OI chart” shows the bets at every price. “Lot calculator” tells you how many lots you can safely trade."],
+      ["News","“Big news” shows only stories that can move the market. “Coming up” lists events like RBI decisions and expiry days, so you’re never caught by surprise."],
+      ["FII/DII","What foreign investors and Indian funds bought or sold, and their bets on the market’s direction. “World markets” shows oil, the dollar and US markets."],
+      ["Switching Nifty / Bank Nifty","Use the Nifty / Bank Nifty switch at the top of the screen on the Chart and Options tabs."],
+      ["Alerts","Telegram sends you big news, cautions before events, and warnings when price nears your sold strikes, so you don’t have to keep checking."],
+      ["Journal","Log each trade in a few taps. “Today” shows your profit or loss against your daily loss limit and tells you to stop when you hit it. “My stats” shows which setups and days make or lose you money. Everything stays on your phone."],
+      ["Track record","Under Chart › Track record you can see how often my calls have actually been right, tested over the past year and tracked live."],
+      ["Bookmark any page","Every tab and sub-tab has its own link. Bookmark the one you check most, like Options › For sellers."]
+    ];
+    return '<section class="card"><h3>How to use this app</h3><dl class="gl">'+steps.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd>'}).join("")+'</dl></section>';
+  }
+
+  function render(){
+    var app=document.getElementById("app");
+    var tab=currentRoute().tab;
+    document.querySelectorAll(".tabs a").forEach(function(a){
+      if(a.dataset.tab===tab) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+    });
+    if(!DATA&&tab!=="journal"){return}
+    if(DATA){
+    document.getElementById("statusText").textContent=(DATA.market_status_label||"")+" · updated "+timeIST(DATA.updated_at)+" ("+ago(DATA.updated_at)+")";
+    var dot=document.getElementById("dot"); dot.className="dot "+(DATA.market_status||"");
+    var hi=(DATA.news||[]).filter(function(n){return n.impact==="high"}).length;
+    var badge=document.getElementById("newsBadge"); badge.hidden=!hi; badge.textContent=hi>99?"99+":String(hi);
+    }
+
+    var r=currentRoute(); SUB=r.sub;
+    var sn=document.getElementById("subnav"); sn.innerHTML=subnavHTML(r);
+    var act=sn.querySelector('[aria-current="page"]'); if(act){ sn.scrollLeft = act.offsetLeft - (sn.clientWidth-act.offsetWidth)/2; }
+    var html="", first=NAV[r.tab].subs[0][0]===r.sub;
+    var caution = (first||r.sub==="daily") ? cautionHTML() : "";
+    if(r.tab==="chart"){
+      if(r.sub==="read"){
+        html = DATA.brief ? '<section class="card" aria-labelledby="brT"><h3 id="brT">Today’s read</h3><p class="brief">'+esc(DATA.brief)+'</p><div class="meta">Written by Claude from the dashboard data, '+esc(ago(DATA.brief_at))+'.</div></section>'
+          : '<div class="empty">The written summary appears once the Anthropic API key is added.</div>';
+      } else if(r.sub==="track"){
+        html = trackHTML();
+      } else html = caution + deskHTML();
+    } else if(r.tab==="options"){
+      html = caution + optionsHTML(r.sub);
+    } else if(r.tab==="news"){
+      html = r.sub==="events" ? (eventsHTML()||'<div class="empty">No events in the next few weeks.</div>') : caution + newsHTML(r.sub);
+    } else if(r.tab==="flows"){
+      html = r.sub==="world" ? driversHTML() : caution + flowsHTML();
+    } else if(r.tab==="journal"){
+      html = journalHTML(r.sub);
+    } else {
+      html = r.sub==="howto" ? howtoHTML() : glossaryHTML();
+    }
+    html += nextLinksHTML(r);
+    app.innerHTML = html;
+    if(r.tab==="options"&&r.sub==="calc") calcRun();
+    if(r.tab==="journal"&&r.sub==="add") jPreview();
+    requestAnimationFrame(function(){var d=app.querySelector(".desk");if(d)d.classList.add("loaded")});
+    if(!DATA) return;
+    var errs=DATA.errors||[];
+    document.getElementById("diagBody").innerHTML='<p>Prices: Yahoo Finance daily candles. FII/DII: NSE reports. News: ET, Moneycontrol, Mint, Business Standard, Google News. Alerts '+(DATA.alerts_enabled?"on":"off (add Telegram secrets)")+'.</p>'+
+      (errs.length?'<p>Problems on the last update:</p><ul>'+errs.map(function(e){return '<li>'+esc(e)+'</li>'}).join("")+'</ul>':'<p>No problems on the last update.</p>');
+  }
+
+  function load(){
+    fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){
+      if(!r.ok) throw new Error(r.status); return r.json();
+    }).then(function(d){DATA=d;var a=document.activeElement;if(a&&a.closest&&(a.closest("#calc")||a.closest("#journal")||a.id==="myStr"))return;render()}).catch(function(){
+      if(!DATA&&currentRoute().tab==="journal"){render();return}
+      if(!DATA){
+        document.getElementById("app").innerHTML='<div class="empty"><p><b>No data yet.</b></p><p>Open the repo’s Actions tab, choose “Update market desk” and run it once. The page fills in about two minutes later.</p></div>';
+        document.getElementById("statusText").textContent="Waiting for first update";
+      }
+    });
+  }
+
+  document.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.dataset.idx){activeIdx=b.dataset.idx;render()}
+    else if(b.dataset.filter){newsFilter=b.dataset.filter;render()}
+    else if(b.id==="refresh"){load()}
+  });
+  document.addEventListener("click",function(e){
+    var t=e.target.closest&&e.target.closest("button"); if(!t||!t.closest("#journal")) return;
+    var d=jLoad();
+    if(t.parentElement&&t.parentElement.classList.contains("seg2")){
+      t.parentElement.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",String(b===t))});
+      var f=jReadForm(); jDraft=f;
+      if(t.parentElement.dataset.field==="idx"){var l=(DATA.lot_sizes||{})[t.dataset.val]; if(l){document.getElementById("j_lotsize").value=l; jDraft.lotSize=l}}
+      if(t.parentElement.dataset.field==="kind"){var st=document.getElementById("j_strike"); st.disabled=t.dataset.val==="FUT"}
+      jPreview(); return;
+    }
+    if(t.id==="j_save"){
+      var f=jReadForm(), msg=document.getElementById("j_msg");
+      var info=dayInfo(d,todayIST()), lim=+d.settings.limit||0;
+      if(lim&&-info.pnl>=lim&&f.date===todayIST()){var ack=document.getElementById("j_ack"); if(!ack||!ack.checked){msg.textContent="Tick the box to confirm this is a trade you already took.";return}}
+      if(!(+f.entry>0)||!(+f.lots>0)||!(+f.lotSize>0)||(f.kind!=="FUT"&&!(+f.strike>0))){msg.textContent="Fill in strike, lots, lot size and entry price.";return}
+      var now=new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit"});
+      d.trades.push({id:String(Date.now()),date:f.date||todayIST(),time:now,idx:f.idx,side:f.side,kind:f.kind,strike:f.kind==="FUT"?"":+f.strike,
+        lots:+f.lots,lotSize:+f.lotSize,entry:+f.entry,exit:f.exit===""?"":+f.exit,charges:+f.charges||0,setup:f.setup,note:f.note});
+      if(!jSave(d)){msg.textContent="Couldn’t save. Your browser may be blocking storage.";return}
+      jDraft={idx:f.idx,kind:f.kind,side:f.side,lots:f.lots,lotSize:f.lotSize,setup:f.setup};
+      location.hash="journal-today"; return;
+    }
+    if(t.id==="s_save"){
+      d.settings.limit=+document.getElementById("s_limit").value||0;
+      d.settings.maxTrades=+document.getElementById("s_max").value||0;
+      d.settings.charges=+document.getElementById("s_chg").value||0;
+      jSave(d); render(); var m=document.getElementById("s_msg"); if(m) m.textContent="Saved."; return;
+    }
+    if(t.dataset.close){
+      var inp=document.querySelector('[data-exit="'+t.dataset.close+'"]'), v=inp&&inp.value.trim();
+      if(!(+v>=0)||v===""){inp&&inp.focus();return}
+      d.trades.forEach(function(x){if(x.id===t.dataset.close)x.exit=+v}); jSave(d); render(); return;
+    }
+    if(t.dataset.del){
+      if(!confirm("Delete this trade? This can’t be undone.")) return;
+      d.trades=d.trades.filter(function(x){return x.id!==t.dataset.del}); jSave(d); render(); return;
+    }
+    if(t.id==="j_export"){
+      var blob=new Blob([jCSV(d)],{type:"text/csv"}), a=document.createElement("a");
+      a.href=URL.createObjectURL(blob); a.download="market-desk-journal-"+todayIST()+".csv"; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){URL.revokeObjectURL(a.href)},2000); return;
+    }
+  });
+  document.addEventListener("change",function(e){
+    if(e.target.id==="j_import"&&e.target.files&&e.target.files[0]){
+      var fr=new FileReader(); fr.onload=function(){
+        try{var rows=jParseCSV(String(fr.result)), d=jLoad(), have={};d.trades.forEach(function(t){have[t.id]=1});
+          var n=0; rows.forEach(function(r){ if(!r.id||have[r.id]) return;
+            ["strike","lots","lotSize","entry","charges"].forEach(function(k){r[k]=r[k]===""?"":+r[k]}); r.exit=r.exit===""?"":+r.exit; d.trades.push(r); n++});
+          jSave(d); render(); var m=document.getElementById("j_imsg"); if(m) m.textContent="Restored "+n+" trade"+(n===1?"":"s")+".";
+        }catch(x){var m2=document.getElementById("j_imsg"); if(m2) m2.textContent="That file couldn’t be read."}
+      }; fr.readAsText(e.target.files[0]);
+    }
+    if(e.target.id==="myStr"){try{localStorage.setItem(MY_KEY,e.target.value)}catch(x){} render()}
+  });
+  document.addEventListener("input",function(e){
+    if(e.target.closest&&e.target.closest("#journal")&&/^j_/.test(e.target.id||"")) jPreview();
+    if(e.target.closest&&e.target.closest("#calc")){
+      if(e.target.id==="c_idx"){var l=(DATA&&DATA.lot_sizes||{})[e.target.value];if(l)document.getElementById("c_lot").value=l}
+      calcRun();
+    }
+  });
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest(".tabs a"); if(!a) return;
+    var t=a.dataset.tab; if(lastSub[t]&&location.hash.slice(1).split("-")[0]!==t){e.preventDefault();location.hash=t+"-"+lastSub[t]}
+  });
+  window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)load()});
+  // Greeting each time the dashboard is opened
+  (function(){
+    var el=document.getElementById("hello"), sub=document.getElementById("helloSub");
+    try{
+      var h=Number(new Date().toLocaleString("en-US",{timeZone:"Asia/Kolkata",hour:"numeric",hour12:false}))%24;
+      sub.textContent = h<12?"Good morning. Here’s your market desk.":h<17?"Good afternoon. Here’s your market desk.":"Good evening. Here’s your market desk.";
+    }catch(e){}
+    function close(){el.classList.add("hide");setTimeout(function(){el.remove()},350)}
+    setTimeout(function(){el.classList.add("show")},150);
+    setTimeout(close,3500);
+    el.addEventListener("click",close);
+  })();
+
+  load();
+  setInterval(load,5*60*1000);
+})();
+</script>
+</body>
+</html>
