@@ -1129,7 +1129,7 @@ footer details{margin-top:6px}
     var bu=DATA.buildup||[];
     if(bu.length&&view==="oi"){
       var tc={"Long buildup":"lb","Short buildup":"sb","Short covering":"sc","Long unwinding":"lu"};
-      h+='<section class="card"><h3>Who’s entering and who’s leaving (OI buildup)</h3><p class="lede">Price move plus the change in open bets (open interest) in this month’s futures. It tells you if new money is coming in or old bets are just closing.</p><table class="bu"><tbody>'+
+      h+='<section class="card"><h3>Who’s entering and who’s leaving (OI buildup)</h3><p class="lede">Price move plus the change in open bets (open interest) in this month’s futures'+(bu[0]&&bu[0].as_of?', at the close on '+esc(fmtDate(bu[0].as_of)):'')+'. It tells you if new money is coming in or old bets are just closing.</p><table class="bu"><tbody>'+
         bu.map(function(b){return '<tr><td>'+esc(b.name)+'<small>'+esc(b.meaning)+'</small></td><td class="num '+cls(b.pchg)+'" style="text-align:right">'+pct(b.pchg)+'<small>OI '+pct(b.oi_pchg)+'</small></td><td style="text-align:right"><span class="tag '+(tc[b.tag]||"sc")+'">'+esc(b.tag)+'</span></td></tr>'}).join("")+
         '</tbody></table></section>';
     }
@@ -1249,7 +1249,7 @@ footer details{margin-top:6px}
     if(r.tab==="chart"){
       if(r.sub==="read"){
         html = DATA.brief ? '<section class="card" aria-labelledby="brT"><h3 id="brT">Today’s read</h3><p class="brief">'+esc(DATA.brief)+'</p><div class="meta">Written by Claude from the dashboard data, '+esc(ago(DATA.brief_at))+'.</div></section>'
-          : '<div class="empty">The written summary appears once the Anthropic API key is added.</div>';
+          : '<div class="empty">'+(DATA.ai_enabled ? 'Your Anthropic key is working, but today’s written summary hasn’t come through yet. It refreshes on the next update. If it stays empty, check “Data sources and problems” at the bottom of the page.' : 'The written summary appears once the Anthropic API key is added as a GitHub secret named ANTHROPIC_API_KEY.')+'</div>';
       } else if(r.sub==="track"){
         html = trackHTML();
       } else html = caution + deskHTML();
