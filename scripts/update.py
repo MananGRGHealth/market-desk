@@ -1018,20 +1018,25 @@ def main():
     # News
     raw, errs = fetch_news()
     errors += errs
+    cutoff = (t - dt.timedelta(hours=48)).isoformat()
+    # Ignore stories older than 48 hours (some feeds carry old items); they'd be dropped anyway
+    raw = [it for it in raw if not it.get("published") or it["published"] >= cutoff]
     rated = state.get("rated", {})
     new_items = [it for it in raw if it["id"] not in rated]
     ratings = classify_news(new_items, errors)
     for it in new_items:
         rated[it["id"]] = {**it, **ratings.get(it["id"], {}), "first_seen": t.isoformat()}
     # keep 48h
-    cutoff = (t - dt.timedelta(hours=48)).isoformat()
     rated = {k: v for k, v in rated.items() if (v.get("published") or v.get("first_seen") or "") >= cutoff}
     order = {"high": 0, "medium": 1, "low": 2, "none": 3}
     news = sorted(rated.values(), key=lambda n: (order.get(n.get("impact"), 3),
                                                   -(dt.datetime.fromisoformat(n.get("published") or n["first_seen"]).timestamp())))
     news = [n for n in news if n.get("impact") != "none"][:120]
     state["rated"] = rated
-    fno.remember_auto_events(state, [rated[it["id"]] for it in new_items], t)
+    try:
+        fno.remember_auto_events(state, [rated[it["id"]] for it in new_items if it["id"] in rated], t)
+    except Exception as ex:
+        errors.append(f"Events from news: {ex}")
 
     # Indices
     indices = {}
@@ -1061,20 +1066,37 @@ def main():
     s = nse_session()
 
     # Options, futures buildup, lot sizes (market data from NSE)
-    options = fno.fetch_options(s, t, state, errors)
-    buildup = fno.fetch_buildup(s, errors)
+    try:
+        options = fno.fetch_options(s, t, state, errors)
+    except Exception as ex:
+        errors.append(f"Options: {ex}")
+        options = {}
+    try:
+        buildup = fno.fetch_buildup(s, errors)
+    except Exception as ex:
+        errors.append(f"Futures buildup: {ex}")
+        buildup = []
     if buildup:
         state["buildup_last"] = buildup
     else:
         buildup = state.get("buildup_last", [])
     lots = fno.fetch_lot_sizes(s, state, errors)
 
+
     # GIFT Nifty (read from pre-market news)
     nclose = (indices.get("nifty") or {}).get("candle", {}).get("close")
-    gift = fno.gift_nifty_from_news(raw, nclose, t) if status != "open" else None
+    try:
+        gift = fno.gift_nifty_from_news(raw, nclose, t) if status != "open" else None
+    except Exception as ex:
+        errors.append(f"GIFT Nifty: {ex}")
+        gift = None
 
     # Events and cautions
-    events = fno.finalise_events(fno.add_expiry_events(fno.load_events(ROOT, state, t), options), t)
+    try:
+        events = fno.finalise_events(fno.add_expiry_events(fno.load_events(ROOT, state, t), options), t)
+    except Exception as ex:
+        errors.append(f"Events: {ex}")
+        events = []
 
     # FII / DII
     cash_hist = state.get("cash_history", [])
@@ -1160,7 +1182,10 @@ def main():
     data["brief"] = state.get("brief")
     data["brief_at"] = state.get("brief_at")
 
-    send_alerts(data, state, new_ids, t)
+    try:
+        send_alerts(data, state, new_ids, t)
+    except Exception as ex:
+        errors.append(f"Telegram alerts: {ex}")
     state["initialised"] = True
 
     save_json(DATA_PATH, data)
