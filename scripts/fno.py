@@ -240,34 +240,69 @@ BUILDUP_MEANING = {
 }
 
 
-def fetch_buildup(s, errors):
+def _col(df, *names):
+    low = {c.lower().replace(" ", ""): c for c in df.columns}
+    for n in names:
+        c = low.get(n.lower().replace(" ", ""))
+        if c:
+            return c
+    raise KeyError(names[0])
+
+
+def fetch_buildup(s, errors, t_ist=None):
+    """End-of-day futures OI buildup from NSE's official F&O bhavcopy (latest trading day)."""
+    import zipfile
+    d = (t_ist or dt.datetime.now(IST)).date()
+    raw, day = None, None
+    for _ in range(10):
+        if d.weekday() < 5:
+            url = f"https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{d.strftime('%Y%m%d')}_F_0000.csv.zip"
+            try:
+                r = s.get(url, timeout=30)
+                if r.status_code == 200 and r.content[:2] == b"PK":
+                    raw, day = r.content, d
+                    break
+            except Exception:
+                pass
+        d -= dt.timedelta(days=1)
+    if raw is None:
+        errors.append("NSE futures buildup: bhavcopy not found for the last 10 days")
+        return []
+    try:
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            name = next(n for n in z.namelist() if n.lower().endswith(".csv"))
+            df = pd.read_csv(z.open(name))
+        df.columns = [str(c).strip() for c in df.columns]
+        c_typ = _col(df, "FinInstrmTp")
+        c_sym = _col(df, "TckrSymb")
+        c_exp = _col(df, "XpryDt", "FininstrmActlXpryDt")
+        c_cls = _col(df, "ClsPric", "SttlmPric")
+        c_prv = _col(df, "PrvsClsgPric")
+        c_oi = _col(df, "OpnIntrst")
+        c_doi = _col(df, "ChngInOpnIntrst")
+        fut = df[df[c_typ].astype(str).str.strip().str.upper().isin(["IDF", "STF"])].copy()
+        fut[c_sym] = fut[c_sym].astype(str).str.strip().str.upper()
+        fut["_exp"] = pd.to_datetime(fut[c_exp], errors="coerce")
+    except Exception as ex:
+        errors.append(f"NSE futures buildup: couldn't read bhavcopy ({ex})")
+        return []
     out = []
     for sym, name, is_index in BUILDUP_SYMBOLS:
-        try:
-            d = _get_json(s, f"https://www.nseindia.com/api/quote-derivative?symbol={sym}")
-            futs = []
-            for st in d.get("stocks", []):
-                md = st.get("metadata", {})
-                if "Futures" not in str(md.get("instrumentType", "")):
-                    continue
-                ti = (st.get("marketDeptOrderBook") or {}).get("tradeInfo") or {}
-                futs.append({
-                    "exp": parse_nse_date(md.get("expiryDate")),
-                    "ltp": f(md.get("lastPrice")), "pchg": f(md.get("pChange")),
-                    "oi": f(ti.get("openInterest")), "oi_chg": f(ti.get("changeinOpenInterest")),
-                    "oi_pchg": f(ti.get("pchangeinOpenInterest")),
-                })
-            futs = [x for x in futs if x["exp"]]
-            if not futs:
-                continue
-            near = sorted(futs, key=lambda x: x["exp"])[0]
-            tag = classify_buildup(near["pchg"], near["oi_chg"])
-            out.append({"symbol": sym, "name": name, "index": is_index, "ltp": near["ltp"],
-                        "pchg": round(near["pchg"], 2), "oi_pchg": round(near["oi_pchg"], 2),
-                        "expiry": near["exp"].isoformat(), "tag": tag, "meaning": BUILDUP_MEANING.get(tag, "")})
-            time.sleep(0.6)
-        except Exception as ex:
-            errors.append(f"NSE futures {sym}: {ex}")
+        rows = fut[fut[c_sym] == sym].dropna(subset=["_exp"]).sort_values("_exp")
+        if rows.empty:
+            continue
+        r = rows.iloc[0]
+        cls, prv, oi, doi = f(r[c_cls]), f(r[c_prv]), f(r[c_oi]), f(r[c_doi])
+        pchg = (cls - prv) / prv * 100 if prv else 0.0
+        base = oi - doi
+        oi_pchg = doi / base * 100 if base else 0.0
+        tag = classify_buildup(pchg, doi)
+        out.append({"symbol": sym, "name": name, "index": is_index, "ltp": cls,
+                    "pchg": round(pchg, 2), "oi_pchg": round(oi_pchg, 2),
+                    "expiry": r["_exp"].date().isoformat(), "tag": tag,
+                    "meaning": BUILDUP_MEANING.get(tag, ""), "as_of": day.isoformat()})
+    if not out:
+        errors.append("NSE futures buildup: no matching futures in bhavcopy")
     return out
 
 
@@ -305,9 +340,9 @@ def vix_context(history_fn):
     c = df["Close"]
     now = float(c.iloc[-1])
     pctile = float((c < now).mean() * 100)
-    if pctile >= 80:
+    if pctile >= 70:
         read = "Fear is high compared with the past year. Options are expensive: good money for sellers, but swings are bigger. Buyers pay a lot."
-    elif pctile <= 20:
+    elif pctile <= 25:
         read = "Fear is low compared with the past year. Options are cheap: good for buyers, but sellers earn less and a sudden shock can hurt them."
     else:
         read = "Fear is at a normal level for the past year. Options are fairly priced."

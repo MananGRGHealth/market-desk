@@ -234,13 +234,49 @@ def call_claude(system, user, max_tokens=4000):
     )
     r.raise_for_status()
     data = r.json()
+    LAST_CLAUDE["stop_reason"] = data.get("stop_reason")
     return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
+
+
+LAST_CLAUDE = {}
 
 
 def parse_json_reply(text):
     text = re.sub(r"\x60{3}(?:json)?", "", text).strip()
     start = min([i for i in (text.find("["), text.find("{")) if i >= 0], default=0)
-    return json.loads(text[start:])
+    try:
+        return json.loads(text[start:])
+    except Exception:
+        # Salvage: pull out each complete {...} object one by one (handles cut-off or slightly broken replies)
+        out, depth, obj_start, in_str, esc = [], 0, None, False, False
+        for i, ch in enumerate(text):
+            if in_str:
+                if esc:
+                    esc = False
+                elif ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_str = False
+                continue
+            if ch == '"':
+                in_str = True
+            elif ch == "{":
+                if depth == 0:
+                    obj_start = i
+                depth += 1
+            elif ch == "}" and depth:
+                depth -= 1
+                if depth == 0 and obj_start is not None:
+                    try:
+                        o = json.loads(text[obj_start:i + 1])
+                        if isinstance(o, dict) and o.get("id"):
+                            out.append(o)
+                    except Exception:
+                        pass
+                    obj_start = None
+        if not out:
+            raise
+        return out
 
 
 def classify_news(new_items, errors):
@@ -249,13 +285,20 @@ def classify_news(new_items, errors):
     if not new_items:
         return ratings
     if ANTHROPIC_KEY:
-        for i in range(0, len(new_items), 40):
-            batch = new_items[i:i + 40]
+        def rate(batch):
             payload = f"Today is {now_ist().date().isoformat()} (IST).\n" + "\n".join(
                 f'{it["id"]} | {it["source"]} | {it["title"]} | {it["summary"][:160]}' for it in batch
             )
+            return parse_json_reply(call_claude(CLASSIFY_SYSTEM, payload, max_tokens=6000))
+
+        batches = [new_items[i:i + 15] for i in range(0, len(new_items), 15)][:12]
+        for batch in batches:
             try:
-                arr = parse_json_reply(call_claude(CLASSIFY_SYSTEM, payload))
+                try:
+                    arr = rate(batch)
+                except Exception:
+                    half = len(batch) // 2 or 1
+                    arr = rate(batch[:half]) + (rate(batch[half:]) if batch[half:] else [])
                 for r in arr:
                     if isinstance(r, dict) and r.get("id"):
                         ratings[r["id"]] = {
@@ -267,7 +310,7 @@ def classify_news(new_items, errors):
                             "rated_by": "claude",
                         }
             except Exception as ex:
-                errors.append(f"Claude news rating: {ex}")
+                errors.append(f"Claude news rating: {ex} (stop: {LAST_CLAUDE.get('stop_reason')})")
     for it in new_items:
         if it["id"] not in ratings:
             ratings[it["id"]] = {
@@ -823,7 +866,10 @@ def make_brief(data, errors):
             "top_news": [{k: n.get(k) for k in ("title", "impact", "direction", "why")}
                          for n in data["news"] if n["impact"] in ("high", "medium")][:10],
         }
-        return call_claude(BRIEF_SYSTEM, json.dumps(slim, default=str), max_tokens=500).strip()
+        txt = call_claude(BRIEF_SYSTEM, json.dumps(slim, default=str), max_tokens=1500).strip()
+        if not txt:
+            errors.append(f"Claude brief: empty reply (stop: {LAST_CLAUDE.get('stop_reason')})")
+        return txt or None
     except Exception as ex:
         errors.append(f"Claude brief: {ex}")
         return None
@@ -1023,9 +1069,14 @@ def main():
     raw = [it for it in raw if not it.get("published") or it["published"] >= cutoff]
     rated = state.get("rated", {})
     new_items = [it for it in raw if it["id"] not in rated]
-    ratings = classify_news(new_items, errors)
+    retry = [it for it in raw if ANTHROPIC_KEY and it["id"] in rated
+             and rated[it["id"]].get("rated_by") == "keywords" and rated[it["id"]].get("tries", 0) < 2]
+    ratings = classify_news(new_items + retry, errors)
     for it in new_items:
-        rated[it["id"]] = {**it, **ratings.get(it["id"], {}), "first_seen": t.isoformat()}
+        rated[it["id"]] = {**it, **ratings.get(it["id"], {}), "first_seen": t.isoformat(), "tries": 1}
+    for it in retry:
+        old = rated[it["id"]]
+        rated[it["id"]] = {**old, **ratings.get(it["id"], {}), "tries": old.get("tries", 0) + 1}
     # keep 48h
     rated = {k: v for k, v in rated.items() if (v.get("published") or v.get("first_seen") or "") >= cutoff}
     order = {"high": 0, "medium": 1, "low": 2, "none": 3}
@@ -1072,7 +1123,7 @@ def main():
         errors.append(f"Options: {ex}")
         options = {}
     try:
-        buildup = fno.fetch_buildup(s, errors)
+        buildup = fno.fetch_buildup(s, errors, t)
     except Exception as ex:
         errors.append(f"Futures buildup: {ex}")
         buildup = []
