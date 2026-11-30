@@ -9,6 +9,8 @@
 <meta name="theme-color" content="#EEF1F5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1A2B" media="(prefers-color-scheme: dark)">
 <title>Market Desk</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1085,6 +1087,69 @@ footer details{margin-top:6px}
     return rows.filter(function(r){return r.length>=head.length-1}).map(function(r){var o={};head.forEach(function(h,i){o[h]=r[i]});return o});
   }
 
+
+  /* =================== PHONE ALERTS (web push) =================== */
+  var PUSH_KEY="md-push";
+  function pushStore(){try{return JSON.parse(localStorage.getItem(PUSH_KEY)||"null")}catch(e){return null}}
+  function b64u(buf){var b=new Uint8Array(buf),s="";for(var i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+  function unb64u(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var r=atob(s),o=new Uint8Array(r.length);for(var i=0;i<r.length;i++)o[i]=r.charCodeAt(i);return o}
+  function pushEnv(){
+    var ua=navigator.userAgent||"", ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+    var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+    var supported=("serviceWorker" in navigator)&&("PushManager" in window)&&("Notification" in window);
+    return {ios:ios,standalone:standalone,supported:supported,perm:("Notification" in window)?Notification.permission:"unsupported"};
+  }
+  function alertsHTML(){
+    var env=pushEnv(), st=pushStore(), h='<div class="stack" id="pushbox">';
+    h+='<section class="card"><h3>Alerts on this phone</h3><p class="lede">Get big news, event cautions, warnings near your sold strikes, and the morning and evening summaries as notifications, like any other app. Tap one to open the right page.</p>';
+    if(env.ios&&!env.standalone){
+      h+='<div class="verdict meh"><h3 style="margin:0">First, add this page to your Home Screen</h3><p>On iPhone, Apple only allows notifications from apps on your Home Screen (iOS 16.4 or later).</p></div><ol class="lines"><li>Tap the <b>Share</b> button at the bottom of Safari (the square with an arrow).</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Close Safari and open <b>Market Desk</b> from the new icon.</li><li>Come back to Learn › Phone alerts and tap “Turn on alerts”.</li></ol></section></div>';
+      return h;
+    }
+    if(!env.supported){
+      return h+'<div class="verdict bad"><h3 style="margin:0">This browser can’t show notifications</h3><p>Use Chrome on Android, or on iPhone add this page to your Home Screen and open it from there.</p></div></section></div>';
+    }
+    if(env.perm==="denied"){
+      h+='<div class="verdict bad"><h3 style="margin:0">Notifications are blocked</h3><p>You said no earlier. Turn them back on in your phone’s settings for this app'+(env.ios?' (Settings › Notifications › Market Desk)':' (Chrome › Settings › Site settings › Notifications)')+', then come back here.</p></div>';
+    }
+    if(st&&st.config&&env.perm==="granted"){
+      h+='<div class="verdict good"><h3 style="margin:0">Alerts are set up on this phone</h3><p>'+(DATA&&DATA.push_enabled?'GitHub has your code, so alerts are being sent. ':'One step left: copy the code below into GitHub (steps underneath).')+'</p></div>';
+    } else if(env.perm!=="denied"){
+      h+='<button class="btn" type="button" id="pushOn">Turn on alerts</button> <span class="meta" id="pushMsg"></span>';
+    }
+    h+='</section>';
+    if(st&&st.config){
+      h+='<section class="card"><h3>Your alert code</h3><p class="lede">This code lets the update job send alerts to this phone. Keep it private: only paste it into GitHub’s secrets, never anywhere public.</p>'+
+        '<textarea readonly id="pushCode" style="width:100%;min-height:96px;font:13px/1.4 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)">'+esc(JSON.stringify(st.config))+'</textarea>'+
+        '<div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="pushCopy">Copy code</button><button class="btn ghost" type="button" id="pushTest">Test on this phone</button><button class="btn ghost" type="button" id="pushOff">Turn off</button></div><p class="meta" id="pushMsg2"></p>'+
+        '<h3 style="margin-top:14px">Put the code into GitHub (once)</h3><ol class="lines"><li>Open <b>github.com/MananGRGHealth/market-desk</b> › <b>Settings</b> › <b>Secrets and variables</b> › <b>Actions</b>.</li><li>Tap <b>New repository secret</b>. Name: <b>PUSH_CONFIG</b>.</li><li>Paste the code as the secret, then tap <b>Add secret</b>.</li><li>Alerts start on the next update, within about 10 minutes.</li></ol>'+
+        '<p class="note">If you reinstall the app, clear browser data, or tap “Turn off”, this phone gets a new code. Repeat these steps with the new one.</p></section>';
+    }
+    return h+'</div>';
+  }
+  function pushMsg(t){var m=document.getElementById("pushMsg")||document.getElementById("pushMsg2"); if(m) m.textContent=t;}
+  function pushTurnOn(){
+    pushMsg("Asking for permission…");
+    Notification.requestPermission().then(function(p){
+      if(p!=="granted"){pushMsg("Notifications weren’t allowed."); render(); throw "denied";}
+      return navigator.serviceWorker.register("sw.js");
+    }).then(function(){return navigator.serviceWorker.ready}).then(function(reg){
+      var st=pushStore();
+      var keys = st&&st.d&&st.x&&st.y ? Promise.resolve(st) :
+        crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign","verify"]).then(function(kp){return crypto.subtle.exportKey("jwk",kp.privateKey)}).then(function(j){return {d:j.d,x:j.x,y:j.y}});
+      return keys.then(function(k){
+        var x=unb64u(k.x), y=unb64u(k.y), pub=new Uint8Array(65); pub[0]=4; pub.set(x,1); pub.set(y,33);
+        return reg.pushManager.getSubscription().then(function(old){return old?old.unsubscribe():null}).then(function(){
+          return reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:pub});
+        }).then(function(sub){
+          var cfg={subscription:sub.toJSON(),vapid_private:k.d,contact:location.origin};
+          localStorage.setItem(PUSH_KEY,JSON.stringify({d:k.d,x:k.x,y:k.y,config:cfg}));
+          return reg.showNotification("Market Desk",{body:"Alerts are on for this phone. One last step: add your code to GitHub.",icon:"icon-192.png"});
+        });
+      });
+    }).then(function(){render()}).catch(function(e){ if(e!=="denied") pushMsg("Couldn’t turn on alerts: "+(e&&e.message||e)); });
+  }
+
   var optIdx="nifty";
   function optionsHTML(view){
     var all=DATA.options||{}, keys=Object.keys(all);
@@ -1179,7 +1244,7 @@ footer details{margin-top:6px}
     news:{title:"News",subs:[["movers","Big news"],["all","All news"],["events","Coming up"]]},
     flows:{title:"FII/DII",subs:[["fii","FII and DII"],["world","World markets"]]},
     journal:{title:"Journal",subs:[["today","Today"],["add","Add trade"],["trades","All trades"],["stats","My stats"]]},
-    learn:{title:"Learn",subs:[["words","Jargon explained"],["howto","How to use this app"]]}
+    learn:{title:"Learn",subs:[["alerts","Phone alerts"],["words","Jargon explained"],["howto","How to use this app"]]}
   };
   var SUB="", lastSub={};
   function currentRoute(){
@@ -1219,7 +1284,7 @@ footer details{margin-top:6px}
       ["News","“Big news” shows only stories that can move the market. “Coming up” lists events like RBI decisions and expiry days, so you’re never caught by surprise."],
       ["FII/DII","What foreign investors and Indian funds bought or sold, and their bets on the market’s direction. “World markets” shows oil, the dollar and US markets."],
       ["Switching Nifty / Bank Nifty","Use the Nifty / Bank Nifty switch at the top of the screen on the Chart and Options tabs."],
-      ["Alerts","Telegram sends you big news, cautions before events, and warnings when price nears your sold strikes, so you don’t have to keep checking."],
+      ["Alerts","Turn on notifications in Learn › Phone alerts. You’ll get big news, cautions before events, warnings when price nears your sold strikes, and the morning and evening summaries, without opening the app. Telegram works too if you prefer it."],
       ["Journal","Log each trade in a few taps. “Today” shows your profit or loss against your daily loss limit and tells you to stop when you hit it. “My stats” shows which setups and days make or lose you money. Everything stays on your phone."],
       ["Track record","Under Chart › Track record you can see how often my calls have actually been right, tested over the past year and tracked live."],
       ["Bookmark any page","Every tab and sub-tab has its own link. Bookmark the one you check most, like Options › For sellers."]
@@ -1262,7 +1327,7 @@ footer details{margin-top:6px}
     } else if(r.tab==="journal"){
       html = journalHTML(r.sub);
     } else {
-      html = r.sub==="howto" ? howtoHTML() : glossaryHTML();
+      html = r.sub==="howto" ? howtoHTML() : r.sub==="alerts" ? alertsHTML() : glossaryHTML();
     }
     html += nextLinksHTML(r);
     app.innerHTML = html;
@@ -1271,7 +1336,7 @@ footer details{margin-top:6px}
     requestAnimationFrame(function(){var d=app.querySelector(".desk");if(d)d.classList.add("loaded")});
     if(!DATA) return;
     var errs=DATA.errors||[];
-    document.getElementById("diagBody").innerHTML='<p>Prices: Yahoo Finance daily candles. FII/DII: NSE reports. News: ET, Moneycontrol, Mint, Business Standard, Google News. Alerts '+(DATA.alerts_enabled?"on":"off (add Telegram secrets)")+'.</p>'+
+    document.getElementById("diagBody").innerHTML='<p>Prices: Yahoo Finance daily candles. FII/DII: NSE reports. News: ET, Moneycontrol, Mint, Business Standard, Google News. Alerts: '+(DATA.push_enabled?"phone notifications on":"phone notifications off")+', '+(DATA.telegram_enabled?"Telegram on":"Telegram off")+'.</p>'+
       (errs.length?'<p>Problems on the last update:</p><ul>'+errs.map(function(e){return '<li>'+esc(e)+'</li>'}).join("")+'</ul>':'<p>No problems on the last update.</p>');
   }
 
@@ -1336,6 +1401,22 @@ footer details{margin-top:6px}
       setTimeout(function(){URL.revokeObjectURL(a.href)},2000); return;
     }
   });
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("#pushbox button"); if(!b) return;
+    if(b.id==="pushOn") pushTurnOn();
+    else if(b.id==="pushCopy"){
+      var ta=document.getElementById("pushCode");
+      (navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(function(){pushMsg("Copied. Now paste it into GitHub as PUSH_CONFIG.")},function(){ta.select();document.execCommand("copy");pushMsg("Copied.")});
+    }
+    else if(b.id==="pushTest"){
+      navigator.serviceWorker.ready.then(function(r){return r.showNotification("Market Desk test",{body:"Notifications work on this phone.",icon:"icon-192.png"})}).then(function(){pushMsg("Test sent. You should see it now.")},function(x){pushMsg("Test failed: "+(x&&x.message||x))});
+    }
+    else if(b.id==="pushOff"){
+      if(!confirm("Turn off alerts on this phone? You’ll need a new code if you turn them on again.")) return;
+      navigator.serviceWorker.ready.then(function(r){return r.pushManager.getSubscription()}).then(function(sub){return sub&&sub.unsubscribe()}).then(function(){localStorage.removeItem(PUSH_KEY);render()},function(){localStorage.removeItem(PUSH_KEY);render()});
+    }
+  });
+  if("serviceWorker" in navigator){ navigator.serviceWorker.register("sw.js").catch(function(){}); }
   document.addEventListener("change",function(e){
     if(e.target.id==="j_import"&&e.target.files&&e.target.files[0]){
       var fr=new FileReader(); fr.onload=function(){
