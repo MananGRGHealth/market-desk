@@ -41,6 +41,8 @@ TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "").strip()
 MY_STRIKES = os.environ.get("MY_STRIKES", "").strip()
+PUSH_CONFIG = os.environ.get("PUSH_CONFIG", "").strip()
+PUSH_ERRORS = []
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -203,6 +205,14 @@ Guidance on impact for India specifically:
 - LOW: Russia-Ukraine developments unless they move oil, gas, or sanctions touching India; mid/small-cap company news; opinion pieces.
 - NONE: unrelated, lifestyle, stock tips, astrology-style predictions, duplicated market-close recaps with no new info.
 
+Be strict. HIGH is for genuinely NEW information that can still move the market. As a rule, no more than about
+1 in 6 headlines should be HIGH. Specifically:
+- Reports of moves that already happened ("Sensex zooms 900 pts", "HDFC Bank shares climb 1%", "Nifty ends higher",
+  "Gold rates today", "Crude oil prices today") are LOW, or NONE if they add nothing new.
+- Previews, explainers and "what to watch this week" pieces are LOW unless they contain new facts.
+- When several headlines cover the same ongoing story (e.g. the same oil or Iran situation), only the one with the
+  most important NEW development is HIGH; the rest are MEDIUM or LOW.
+
 direction is the likely effect on the Nifty: "bullish", "bearish", "mixed" or "neutral".
 event: ONLY if the headline names a specific upcoming date for a scheduled market-moving event
 (central bank decision, Union Budget, CPI/GDP release, election result, tariff deadline, major court ruling),
@@ -313,8 +323,11 @@ def classify_news(new_items, errors):
                 errors.append(f"Claude news rating: {ex} (stop: {LAST_CLAUDE.get('stop_reason')})")
     for it in new_items:
         if it["id"] not in ratings:
+            ks = keyword_score(it["title"] + " " + it["summary"])
+            if ANTHROPIC_KEY and ks == "high":
+                ks = "medium"  # only Claude marks news as high impact; unrated items get retried
             ratings[it["id"]] = {
-                "impact": keyword_score(it["title"] + " " + it["summary"]),
+                "impact": ks,
                 "direction": "neutral",
                 "sectors": [],
                 "why": "",
@@ -843,6 +856,7 @@ BRIEF_SYSTEM = """You are one of India's most experienced F&O traders, explainin
 who is new to trading. Use ONLY the data given. 4 to 6 short, simple sentences. No bullet points, no hype.
 When you use a market term, keep it but explain it in brackets, e.g. "put writers (people selling puts)".
 Say what it means for both option buyers and option sellers in one sentence each.
+Write the brief straight away: no planning notes, no preamble, no headings.
 Cover: overall mood (bullish/bearish/sideways) and why, the 1-2 news items that matter most, FII/DII stance if given,
 the key Nifty levels to watch (candle pivots plus the big option OI strikes), and any high-impact event in the next 3 days. Never tell the reader to buy or sell anything. Do not invent numbers."""
 
@@ -866,7 +880,7 @@ def make_brief(data, errors):
             "top_news": [{k: n.get(k) for k in ("title", "impact", "direction", "why")}
                          for n in data["news"] if n["impact"] in ("high", "medium")][:10],
         }
-        txt = call_claude(BRIEF_SYSTEM, json.dumps(slim, default=str), max_tokens=1500).strip()
+        txt = call_claude(BRIEF_SYSTEM, json.dumps(slim, default=str), max_tokens=4000).strip()
         if not txt:
             errors.append(f"Claude brief: empty reply (stop: {LAST_CLAUDE.get('stop_reason')})")
         return txt or None
@@ -877,7 +891,7 @@ def make_brief(data, errors):
 
 # ---------------------------------------------------------------- telegram
 
-def tg_send(text):
+def _telegram(text):
     if not (TG_TOKEN and TG_CHAT):
         return False
     try:
@@ -890,6 +904,79 @@ def tg_send(text):
         return r.ok
     except Exception:
         return False
+
+
+def _push_targets():
+    """PUSH_CONFIG secret: the JSON copied from the dashboard's Phone alerts page (one phone, or a list)."""
+    if not PUSH_CONFIG:
+        return []
+    try:
+        cfg = json.loads(PUSH_CONFIG)
+    except Exception:
+        PUSH_ERRORS.append("Phone alerts: PUSH_CONFIG isn't valid. Copy it again from Learn › Phone alerts.")
+        return []
+    return [c for c in (cfg if isinstance(cfg, list) else [cfg]) if isinstance(c, dict) and c.get("subscription")]
+
+
+def _push_path(text):
+    t = text.lower()
+    if "your sold" in t or "crossed" in t:
+        return "#chart-today"
+    if "coming up" in t or "tomorrow:" in t or "today:" in t:
+        return "#news-events"
+    if "high-impact news" in t:
+        return "#news-movers"
+    if "brief" in t or "wrap" in t:
+        return "#chart-read"
+    return ""
+
+
+def _contact(u):
+    """VAPID 'sub' must be a mailto: or a bare https://host."""
+    m = re.match(r"(https://[^/]+)", u or "")
+    if m:
+        return m.group(1)
+    return u if (u or "").startswith("mailto:") else "mailto:alerts@example.com"
+
+
+def _push(text):
+    targets = _push_targets()
+    if not targets:
+        return False
+    from pywebpush import webpush, WebPushException
+    from py_vapid import Vapid01
+    import html as _html
+    plain = re.sub(r"<a [^>]*>.*?</a>", "", text, flags=re.S)
+    plain = _html.unescape(re.sub(r"<[^>]+>", "", plain)).strip()
+    lines = [l.strip() for l in plain.split("\n") if l.strip()]
+    title = lines[0][:80] if lines else "Market Desk"
+    body = " ".join(lines[1:])[:280]
+    payload = json.dumps({"title": title, "body": body, "url": (DASHBOARD_URL or "./") + _push_path(plain),
+                          "tag": hashlib.sha1(title.encode()).hexdigest()[:10]})
+    ok = False
+    for c in targets:
+        try:
+            v = Vapid01.from_raw(c["vapid_private"].encode())
+            webpush(c["subscription"], payload, vapid_private_key=v,
+                    vapid_claims={"sub": _contact(c.get("contact") or DASHBOARD_URL)},
+                    ttl=3600, timeout=20)
+            ok = True
+        except WebPushException as ex:
+            code = getattr(getattr(ex, "response", None), "status_code", None)
+            if code in (404, 410):
+                PUSH_ERRORS.append("Phone alerts: this phone's subscription has expired. Turn alerts on again in Learn › Phone alerts and update PUSH_CONFIG.")
+            else:
+                PUSH_ERRORS.append(f"Phone alerts: {ex}"[:200])
+        except Exception as ex:
+            PUSH_ERRORS.append(f"Phone alerts: {ex}"[:200])
+    return ok
+
+
+def tg_send(text):
+    """Send an alert everywhere that's set up: phone notifications and/or Telegram."""
+    a = _push(text)
+    b = _telegram(text)
+    return a or b
 
 
 def esc(s):
@@ -1068,6 +1155,9 @@ def main():
     # Ignore stories older than 48 hours (some feeds carry old items); they'd be dropped anyway
     raw = [it for it in raw if not it.get("published") or it["published"] >= cutoff]
     rated = state.get("rated", {})
+    if state.get("rating_rules") != 2:
+        rated = {}  # stricter rating rules: re-rate current stories once
+        state["rating_rules"] = 2
     new_items = [it for it in raw if it["id"] not in rated]
     retry = [it for it in raw if ANTHROPIC_KEY and it["id"] in rated
              and rated[it["id"]].get("rated_by") == "keywords" and rated[it["id"]].get("tries", 0) < 2]
@@ -1212,7 +1302,9 @@ def main():
         "brief": None,
         "errors": errors,
         "ai_enabled": bool(ANTHROPIC_KEY),
-        "alerts_enabled": bool(TG_TOKEN and TG_CHAT),
+        "alerts_enabled": bool((TG_TOKEN and TG_CHAT) or PUSH_CONFIG),
+        "push_enabled": bool(PUSH_CONFIG),
+        "telegram_enabled": bool(TG_TOKEN and TG_CHAT),
     }
 
     try:
@@ -1238,6 +1330,7 @@ def main():
     except Exception as ex:
         errors.append(f"Telegram alerts: {ex}")
     state["initialised"] = True
+    errors += PUSH_ERRORS
 
     save_json(DATA_PATH, data)
     save_json(STATE_PATH, state)
