@@ -3,11 +3,12 @@ name: Update market desk
 on:
   schedule:
     # Times are UTC. IST = UTC + 5:30
-    - cron: "45 2 * * 1-5"      # 08:15 IST pre-market brief
-    - cron: "*/10 3-10 * * 1-5" # every 10 min, 08:30-16:00 IST (GitHub may run a few minutes late)
-    - cron: "15 13 * * 1-5"     # 18:45 IST evening wrap (FII/DII out)
-    - cron: "0 15 * * 1-5"      # 20:30 IST late FII/DII update
-    - cron: "0 */3 * * *"       # overnight and weekend news every 3 h
+    # Times are off the hour on purpose: GitHub delays or skips many jobs set for :00.
+    - cron: "47 2 * * 1-5"          # 08:17 IST pre-market brief
+    - cron: "3-59/10 3-10 * * 1-5"  # every 10 min, about 08:33-16:23 IST
+    - cron: "17 13 * * 1-5"         # 18:47 IST evening wrap (FII/DII out)
+    - cron: "7 15 * * 1-5"          # 20:37 IST late FII/DII update
+    - cron: "37 */3 * * *"          # overnight and weekend news every 3 h
   workflow_dispatch: {}
 
 permissions:
@@ -37,6 +38,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MY_STRIKES: ${{ secrets.MY_STRIKES }}
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python scripts/update.py
