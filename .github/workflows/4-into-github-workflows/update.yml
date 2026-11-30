@@ -1,0 +1,54 @@
+name: Update market desk
+
+on:
+  schedule:
+    # Times are UTC. IST = UTC + 5:30
+    # Times are off the hour on purpose: GitHub delays or skips many jobs set for :00.
+    - cron: "47 2 * * 1-5"          # 08:17 IST pre-market brief
+    - cron: "3-59/10 3-10 * * 1-5"  # every 10 min, about 08:33-16:23 IST
+    - cron: "17 13 * * 1-5"         # 18:47 IST evening wrap (FII/DII out)
+    - cron: "7 15 * * 1-5"          # 20:37 IST late FII/DII update
+    - cron: "37 */3 * * *"          # overnight and weekend news every 3 h
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-desk
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch data, rate news, send alerts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MY_STRIKES: ${{ secrets.MY_STRIKES }}
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python scripts/update.py
+
+      - name: Save results
+        run: |
+          git config user.name "market-desk-bot"
+          git config user.email "market-desk-bot@users.noreply.github.com"
+          git add docs/data.json state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash || true
+          git push
