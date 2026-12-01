@@ -1,69 +1,63 @@
 {
- "updated_at": "2026-12-01T05:09:06.455621+05:30",
- "market_status": "closed",
- "market_status_label": "Market closed, opens 9:15",
+ "updated_at": "2026-12-01T08:32:58.670956+05:30",
+ "market_status": "pre",
+ "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25607.2,
-   "change": -277.3,
-   "change_pct": -1.07,
+   "price": 26150.55,
+   "change": 543.35,
+   "change_pct": 2.12,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-11-27",
-    "open": 25839.25,
-    "high": 25909.15,
-    "low": 25565.9,
-    "close": 25607.2,
-    "pattern": "Red candle",
-    "meaning": "A normal down day.",
-    "close_location_pct": 12.0
+    "date": "2026-11-30",
+    "open": 25785.7,
+    "high": 26150.55,
+    "low": 25729.65,
+    "close": 26150.55,
+    "pattern": "Bullish marubozu",
+    "meaning": "Buyers pushed it up from open to close without a break (marubozu). Very strong buying.",
+    "close_location_pct": 100.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 24933.84,
-   "ema50": 24205.06,
-   "sma200": 24003.32,
-   "rsi": 66.0,
-   "atr": 355.95,
-   "hv10": 17.8,
-   "hv20": 16.9,
+   "ema20": 25049.71,
+   "ema50": 24281.35,
+   "sma200": 24005.19,
+   "rsi": 71.3,
+   "atr": 369.34,
+   "hv10": 19.8,
+   "hv20": 17.7,
    "levels": {
-    "R2": 26037.33,
-    "R1": 25822.27,
-    "P": 25694.08,
-    "S1": 25479.02,
-    "S2": 25350.83,
-    "swing_high_20d": 25992.6,
-    "swing_low_20d": 22656.75
+    "R2": 26431.15,
+    "R1": 26290.85,
+    "P": 26010.25,
+    "S1": 25869.95,
+    "S2": 25589.35,
+    "swing_high_20d": 26150.55,
+    "swing_low_20d": 22905.1
    },
    "expected_range": [
-    25251.25,
-    25963.15
+    25781.21,
+    26519.89
    ],
    "next": {
-    "bias": "neutral",
-    "strength": "none",
-    "score": -0.5,
-    "plan": "No side is winning. Expect it to move between 25,479 (support) and 25,822 (resistance). Whichever side it closes outside of will likely decide the next move.",
-    "invalidation": null,
+    "bias": "bullish",
+    "strength": "moderate",
+    "score": 3.75,
+    "plan": "More likely to go up while it stays above 25,870 (support). If it crosses 26,291, the next stop is around 26,431. If it closes below 25,870, forget this view.",
+    "invalidation": 25869.95,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Red candle. A normal down day.",
-     "It closed near the bottom of the day. Sellers were winning right till the end."
+     "Yesterday's candle shape: Bullish marubozu. Buyers pushed it up from open to close without a break (marubozu). Very strong buying.",
+     "It closed near the top of the day. Buyers were winning right till the end.",
+     "It has gone up too fast (RSI 71, overbought). A rest or small fall often comes next."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,479 to 25,822.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 25,479 to 25,822 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: calls (CE) have the better chance tomorrow if price holds above 25,870. Wait for it to cross yesterday's high before buying; don't buy just because it opens up.",
+    "seller": "Sellers: puts (PE) below 25,870 are the safer side to sell. Avoid selling calls (CE) close to the market."
    },
    "candles": [
-    {
-     "d": "2026-10-14",
-     "o": 22715.75,
-     "h": 22757.95,
-     "l": 22558.95,
-     "c": 22622.7
-    },
     {
      "d": "2026-10-15",
      "o": 22671.3,
@@ -266,12 +260,19 @@
      "h": 25909.15,
      "l": 25565.9,
      "c": 25607.2
+    },
+    {
+     "d": "2026-11-30",
+     "o": 25785.7,
+     "h": 26150.55,
+     "l": 25729.65,
+     "c": 26150.55
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-11-20",
-    "to": "2026-11-27",
+    "from": "2025-11-21",
+    "to": "2026-11-30",
     "up_days_pct": 49,
     "direction_calls": 111,
     "direction_pct": 47,
@@ -303,64 +304,58 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 63040.9,
-   "change": -494.4,
-   "change_pct": -0.78,
+   "price": 64787.15,
+   "change": 1746.25,
+   "change_pct": 2.77,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-11-27",
-    "open": 63326.2,
-    "high": 63931.65,
-    "low": 62957.7,
-    "close": 63040.9,
-    "pattern": "Shooting star",
-    "meaning": "After rising, it went higher but got pushed back down (shooting star). Sellers are waiting up there.",
-    "close_location_pct": 9.0
+    "date": "2026-11-30",
+    "open": 63574.45,
+    "high": 64787.15,
+    "low": 63478.75,
+    "close": 64787.15,
+    "pattern": "Bullish marubozu",
+    "meaning": "Buyers pushed it up from open to close without a break (marubozu). Very strong buying.",
+    "close_location_pct": 100.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 60764.49,
-   "ema50": 58517.03,
-   "sma200": 56823.88,
-   "rsi": 66.4,
-   "atr": 1088.27,
-   "hv10": 26.5,
-   "hv20": 22.8,
+   "ema20": 61147.6,
+   "ema50": 58762.91,
+   "sma200": 56846.63,
+   "rsi": 71.7,
+   "atr": 1135.27,
+   "hv10": 28.5,
+   "hv20": 23.8,
    "levels": {
-    "R2": 64284.03,
-    "R1": 63662.46,
-    "P": 63310.08,
-    "S1": 62688.52,
-    "S2": 62336.13,
+    "R2": 65659.41,
+    "R1": 65223.28,
+    "P": 64351.02,
+    "S1": 63914.88,
+    "S2": 63042.62,
     "swing_high_20d": 65193.4,
-    "swing_low_20d": 54047.9
+    "swing_low_20d": 54580.75
    },
    "expected_range": [
-    61952.63,
-    64129.17
+    63651.88,
+    65922.42
    ],
    "next": {
-    "bias": "neutral",
-    "strength": "none",
-    "score": -0.5,
-    "plan": "No side is winning. Expect it to move between 62,689 (support) and 63,662 (resistance). Whichever side it closes outside of will likely decide the next move.",
-    "invalidation": null,
+    "bias": "bullish",
+    "strength": "moderate",
+    "score": 3.75,
+    "plan": "More likely to go up while it stays above 63,915 (support). If it crosses 65,223, the next stop is around 65,659. If it closes below 63,915, forget this view.",
+    "invalidation": 63914.88,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Shooting star. After rising, it went higher but got pushed back down (shooting star). Sellers are waiting up there.",
-     "It closed near the bottom of the day. Sellers were winning right till the end."
+     "Yesterday's candle shape: Bullish marubozu. Buyers pushed it up from open to close without a break (marubozu). Very strong buying.",
+     "It closed near the top of the day. Buyers were winning right till the end.",
+     "It has gone up too fast (RSI 72, overbought). A rest or small fall often comes next."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 62,689 to 63,662.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 62,689 to 63,662 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: calls (CE) have the better chance tomorrow if price holds above 63,915. Wait for it to cross yesterday's high before buying; don't buy just because it opens up.",
+    "seller": "Sellers: puts (PE) below 63,915 are the safer side to sell. Avoid selling calls (CE) close to the market."
    },
    "candles": [
-    {
-     "d": "2026-10-14",
-     "o": 55406.7,
-     "h": 55644.7,
-     "l": 55168.2,
-     "c": 55316.0
-    },
     {
      "d": "2026-10-15",
      "o": 55445.75,
@@ -563,12 +558,19 @@
      "h": 63931.65,
      "l": 62957.7,
      "c": 63040.9
+    },
+    {
+     "d": "2026-11-30",
+     "o": 63574.45,
+     "h": 64787.15,
+     "l": 63478.75,
+     "c": 64787.15
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-11-20",
-    "to": "2026-11-27",
+    "from": "2025-11-21",
+    "to": "2026-11-30",
     "up_days_pct": 50,
     "direction_calls": 106,
     "direction_pct": 46,
@@ -603,33 +605,33 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 16.55,
-   "change_pct": -1.72,
-   "week_pct": 2.73
+   "price": 16.16,
+   "change_pct": -2.36,
+   "week_pct": -6.7
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.0,
-   "change_pct": -7.8,
-   "week_pct": -4.94
+   "price": 88.61,
+   "change_pct": -7.16,
+   "week_pct": -4.28
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
    "price": 92.29,
-   "change_pct": -0.17,
-   "week_pct": -0.41
+   "change_pct": -0.75,
+   "week_pct": -0.67
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 104.42,
-   "change_pct": 0.4,
-   "week_pct": 0.59
+   "price": 104.36,
+   "change_pct": 0.34,
+   "week_pct": 0.53
   },
   {
    "symbol": "^TNX",
@@ -651,9 +653,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3654.4,
-   "change_pct": 0.41,
-   "week_pct": 3.95
+   "price": 3647.0,
+   "change_pct": 0.2,
+   "week_pct": 3.74
   }
  ],
  "fii_dii": {
@@ -744,6 +746,105 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "41892d2d4538",
+   "title": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report",
+   "source": "Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5",
+   "summary": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report &nbsp;&nbsp; Anadolu Ajansı",
+   "published": "2026-12-01T08:06:31+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Renewed strikes on Iran could spike crude oil, which India imports heavily, raising costs for oil companies and fuel-dependent businesses.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "d368f8cbfd40",
+   "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeU5ZdDM5QWo3MTROVnEwczY0WjB5RTdWOUx4TjBvel80NHRuaEhpc0FzRl9NQWs1QWVlS0xSbmMtR0NiY0l3WXhVSnBBOEp2RFBJYTc2aGVNX0cwZ0N0ZTJ6eUFlVWRQekpSOXI4SWttMHJEemVjQjBjbVl4M1Z3bTRtRG9RRDh2dklIS0V1dzZVUnZtV2ZaNUQ3N0RlZExiak5ZTEJVUlIteHJ6VDRiTnQzSmI?oc=5",
+   "summary": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates &nbsp;&nbsp; Bloomberg.com",
+   "published": "2026-12-01T08:02:39+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "Auto",
+    "Real Estate"
+   ],
+   "why": "A likely RBI rate hike makes loans costlier, which can slow borrowing and weigh on rate-sensitive stocks like banks and autos.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "15ecb9768abb",
+   "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/interviews/fed-s-bigger-move-january-rate-hike-real-risk-for-gold-naveen-mathur-126112700349_1.html",
+   "summary": "A bigger move, or another hike in January, is the real risk. Silver feels this twice, through rates and through weaker growth, said Naveen Mathur, director commodity & currencies Anand Rathi",
+   "published": "2026-12-01T07:54:52+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "Gold"
+   ],
+   "why": "A possible US interest rate hike in January makes global investors cautious, which can pull down Indian stocks and gold prices.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "8725fdeb8ba1",
+   "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+   "summary": "Oil prices have experienced a modest uptick as ongoing assaults in the Strait of Hormuz continue to influence the market dynamics. Brent crude futures spiked by 22 cents, reaching $90.66 a barrel. Meanwhile, West Texas Intermediate crude saw a smaller rise of 12 cents. Intense attacks by Yemen's Hou",
+   "published": "2026-12-01T07:38:52+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Hormuz disruptions push crude oil prices up, and costlier oil raises costs for India, which imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "2fb3a3f7623e",
+   "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv?oc=5",
+   "summary": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open &nbsp;&nbsp; WSJ",
+   "published": "2026-12-01T06:30:00+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Attacks on Hormuz tugboats threaten oil shipments, and costlier crude hurts oil marketing companies (OMCs) and airlines.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
   {
    "id": "e62951f6b701",
    "title": "Iran Fires Anti-Ship Missiles In Hormuz As US Reportedly Strikes Coastal City Of Chabahar",
@@ -1120,6 +1221,217 @@
    "tries": 1
   },
   {
+   "id": "7b707a1a5ac9",
+   "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
+   "summary": "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday.",
+   "published": "2026-12-01T08:23:57+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "Banks",
+    "Auto"
+   ],
+   "why": "Strong GDP growth supports sentiment and can lift demand-linked stocks, though the data is already out.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "9b3bf68399bf",
+   "title": "Textile, leather, marine exports at risk from higher US tariffs without trade deal: US-India forum advisor",
+   "source": "ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOVNtM2NIa2ducWdiR0dzMTNaanE5UDVOMGRGYTdMZHlSYlA5TzBkd20tc3VuYXdJSzZyWjlNWmpQSjZrVk5UekUwQWgya3UyUHRGWERsRU1MM2pRb25WQzllM2RuS3N2RWh6UE5jTFphc1hRb1h4b2NONHVZbExnWlpmUUhKdWNILU5HYk1WWFBNRlRnRGFxY2dLTW9SWFRuMWZ3LXlMZDBrN0ZNU2JuWGZhTWlTT0JuNlhUa1U5WFMxZkt2MUFCMzFGWjNXVmlLM2ZwRzVYeTZmdFV1eXoxSEZMcDg2ZVF1eEE?oc=5",
+   "summary": "Textile, leather, marine exports at risk from higher US tariffs without trade deal: US-India forum advisor &nbsp;&nbsp; ANI News",
+   "published": "2026-12-01T08:23:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Textiles",
+    "Leather",
+    "Marine exports"
+   ],
+   "why": "Higher US tariffs without a trade deal would make Indian textile, leather and seafood exports costlier and less competitive abroad.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "99ca489b3dbf",
+   "title": "Indian rupee likely to extend rally as corporate dollar sales bolster inflows",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFdISU9vam1YZzFIWXhCZ1RDXzB3YlpncUhXaUNzUWxOTzEtbFBlVG9QcG9FZUxaNGt0aWlNSEFiTWd4S3FZbXBucGR2VnJMNWFhRklaNXd0cV9RX0JocWJabm9RbmpheFQ0SUJsQ0NNTjZtdUNnQlM3YTc2MkNvN1FjVjRkZkZnYkFKbGRHdjhOa0JCTXNhcXhkbFlpdEdNeFRBYWplQWQtVS03dDEwOGp0NnFGOEs4a2w0?oc=5",
+   "summary": "Indian rupee likely to extend rally as corporate dollar sales bolster inflows &nbsp;&nbsp; Reuters",
+   "published": "2026-12-01T08:05:00+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "IT",
+    "Pharma"
+   ],
+   "why": "A stronger rupee can ease foreign investor worries, though it trims earnings for exporters like IT firms.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "61bebdd2adec",
+   "title": "Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVFoQ0NsNnhXSVlHU0NPVXRDdlZLcXNSOTloYV92ODhEUXlFRnRhQXlCV0pXYV9WOFhqWGY0VzNXWGpab1BkTTgyX3QxS3hybVZDbTZMZXRvQ0ZBR3dBZ3kyWENaUWhQUzl1bFFwQ21TRFM1N0c2NUJCZW13ZXNtRUFrRnk1YWtJYVZtQWFIUjE4S1BsbFo2TmR2bUlCZDV5TTZhR29BTTFIRzdvNHJjYkM2Yi1ULVo0dlRWcEE0ZDkzZmhSaGhSRnBuZE9ZbzFjaEpncNIB2gFBVV95cUxQRHlKeDlTajNWU3FtTHk4S3c4VnZwaTRRZHlDYzNBS0JqdHNkOXBkUHAyNlVqSDZRYTVOLXozanRLclg3cjVjajJHOGtjTzZyWndlZGNXOXdzMHdnSnNJN1drX2U3cDRvMXBfek1fOEFMWG8yUDhKR0dZdUd4ZjMzd1N0NllnWFB1eElYS2pqZ3RaMDdLQ3FCWmVEbXVzN1h4V2hOU2pKMHdiRzJ0WkN6M0xmZDM4LXp1WUdOWktmWmdfOG9nUExQTmMwY0pvd1BEUnZ3enhQem43dw?oc=5",
+   "summary": "Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears &nbsp;&nbsp; Business Standard",
+   "published": "2026-12-01T07:57:33+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Higher oil prices from Hormuz supply fears raise India's import bill and input costs for fuel-linked businesses.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "86693daf9818",
+   "title": "Stock market today: Nifty faces test at 26,000 as GDP growth lifts investor sentiment",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQmNIeE05MmduZ215cEpxOFg0VUQtc1ZvYUwtcFZ0R2FmSElKaHFFUVlmLWxmWnc3ZURJYnd2Q1h0SVFiWTVUcERqQ1F5RzdyZUY4eVFQYTdCZWJwbTVvOHJ0cmhzU041TDlEWTRXd2pZcFE0YUJrOThMcXBkVTd5VlFLY3B2TnYwbldvMGoyT3FWSW9QRnhrYVlQaEZLLW9EREtrbjQ0RDNXbXBiZkY3UGhHVjRvZkdDTmwwUXg1NGVUX01VTGNubGlfUWtzT0EzMkl0RTJfY9IB3gFBVV95cUxPeHh5VXBwRmVzYUlubTFQUm4xSWY3dzVjeHp5WDlCUmhWRWI1OXUxLUs0Ty1EYXgzc3NIZHdmYWV1UmtaSHRNSWZvX2VpN3pKeTlBQ1RBWTFWMWxhelJDaVBhZ1BBdndaSU04ellVd0Ezb0t0anR6ZE4xNXpSU3FheGU2ZnRXUXJfMzl2RVh3NHFwdGJFeVpVaGNZVGkydlRIQ094ZV9xaWR1OGtWNG9lbVBBSmJ3djZnUUZoRmxEWUZlS0c4eTY2NWJib3RxN1JYbDU3UnFEcnl3V3Y4TVE?oc=5",
+   "summary": "Stock market today: Nifty faces test at 26,000 as GDP growth lifts investor sentiment &nbsp;&nbsp; BusinessLine",
+   "published": "2026-12-01T07:57:01+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "Banks",
+    "Consumption"
+   ],
+   "why": "Stronger GDP growth suggests a healthy economy, which supports investor confidence and can lift Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "39f50ee15fc1",
+   "title": "Banks raise lending rates ahead of RBI's December policy decision",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXo1TFlUSHk0M1dKS2d6VGhPNFg4czVNZWEzOTRaUXFWcjBfdmxLUFBxelBLanZmd1lmcG1OaVVaZ1ZUemFqbmtCb00zYWpMRDNJeWVnNFktLUtJaGdmMDduRkNLV25tZzMydTlkbkQ1M19VMzRWcDBHRWpLXzFFc2lMQjZialpHZXotM2s4QlI2Z0RxVHV5LWQ2TUtleFFuOWxBNnlUbWFINzl6T1luWmhNOFExUjlrUnhUYW9xWGFnVGvSAcgBQVVfeXFMTkxzcG5VdVVyel93LVlzRm1BRlNsU2loQmp3YURoWjlfTVJydHNPLU8tZ21vNy1FRVRsT2VrUVJ2M05HTlQ1aENIbGRicXBuWFUzamtTeXBUUEN6ZDRqYXZfdHRLVVZfWHpPTEk4elJUNDZ1Q3BPaDFrUVRUcF9McnJFUVMzck42QU02OUVVQUo0dTV4ZjRuaWMzQVBESXkwUUUwdTVwMXE2cEV1ZzZ2QnAzZ2M5SGhFSUIxY2ZtRHJqTWZwaHFLR2Y?oc=5",
+   "summary": "Banks raise lending rates ahead of RBI's December policy decision &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
+   "published": "2026-12-01T07:44:24+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "Banks"
+   ],
+   "why": "Banks raising lending rates ahead of the RBI decision shows they expect tighter policy, which can affect loan demand and bank profits.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "c13365b78630",
+   "title": "Dollar hovers near 20-month high ahead of US labour data",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+   "summary": "With traders on edge for significant labor data and an upcoming Federal Reserve meeting, the US dollar is close to touching a 20-month high. The euro has fallen to its lowest level since early April 2025, now at $1.0885, while the Japanese yen is under significant strain, approaching the critical 16",
+   "published": "2026-12-01T07:36:57+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "IT",
+    "Banks"
+   ],
+   "why": "A strong dollar can pull money out of emerging markets like India, and a Fed decision could tighten global liquidity.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "e8fac3100e39",
+   "title": "US Says It Destroyed Iranian Drone In Strait Of Hormuz",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ05zUEcwWWN0ZGdHQXJYbXZSUENYOWd2NmtLdlItc2tJd19tQTc4di1DS1AyY2h3UjBiU1RTTVlOeFlFMlJmbXJoRFZOUmc0Y183cVZwR0dpcEUzMUo2X1MwY05mZmFsNER5UDlKNTVwdWgwWlE5ME9ab2ViQ1FaYVZEUksweTVGMnMyemlaTWJ0ZUlLa0FjQUxMc9IBowFBVV95cUxPYlY0WWViTHVENXlGNHNQdmJvNlc0YkcwV1k5TUgwSFlkb050X29QUzBreHJGakNtNzRlOWNWbm5MaWdUNy12UG5CUm16WjA0Zm5MZ1d5d2dZeHdBcXRMd2dUV2hqdlc3eUFLc1UtUThlYUl5UEJTUnFZbE9mcUZNVlBRVmVfdzhId2FQV0dlaUJER3hSRzVwTUJwS2xmTGlJUF84?oc=5",
+   "summary": "US Says It Destroyed Iranian Drone In Strait Of Hormuz &nbsp;&nbsp; NDTV",
+   "published": "2026-12-01T07:00:05+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "A US strike on an Iranian drone shows the Hormuz standoff is still active, keeping oil supply worries alive for India.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "d1779e71d099",
+   "title": "Iran warns 'any point used to attack will be legitimate targets'",
+   "source": "Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUm5vbmRPTTNpZ1ZjWnB5UmtYU2VrZFJ2akt2ekxHUTVqNTVzZ1RtM0lPcWc4ek5DZUxKWHlhRDlZU0c1SUVOY1ozQThxMnJ1MjZGenViQm1GQy1QeFVSTE5HcGNqZTBpQ21vU0xvN18xNGxOSXhVdUNSbC1XOUxUeUJmUHQ3NzhwZlA4TWd0NnNwaEpmVEZLbTFFX0RJWmhrTEo0U3RoNTJuYW9yemo5eGNnTzhOS1hSYUNiYzdOTmRPaUxmdHhsS01YX242NE0zT0JsTFFWUDRSUGx2RklJ0gHiAUFVX3lxTE84UlpqRUdOYXhLSHZvRVQ3RDFtVUlMZGJ3djZMdzVXWmN1bzB4VmdyemRCTnEtd0dJNmNBNzNkTWg4Tmlxc2h6aWlwX3N6RWZlRVlOUEQxdml2ckxXdE5vZl9pVU44SU1YWk9NR1U0TlRMX2RHRjIyTWhFRDNHM05OVm9EbkcwQ3lYVWt2WmNvSGlYd2cwQmMtTzZmTkNxYWxwRS1OeEhHOVkybTdmUW00STdEUVIwR2lNT2ExSkJxX2t2Nkk4UGl2WlpNVV93NWl4QlotUnRJenNhT2ViSDV1V0E?oc=5",
+   "summary": "Iran warns 'any point used to attack will be legitimate targets' &nbsp;&nbsp; Rediff.com",
+   "published": "2026-12-01T06:48:42+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Iran's warning of attacks on any target keeps Gulf oil supply risk alive, which can lift crude prices that India must pay for.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "f0b2886d1628",
+   "title": "Iran's Rezaei Warns Gulf War Could Spark Global Market Bloodbath, US Economic Interests At Risk",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQUZwV3VyZUxFQzJQR2ZTU3U0LWY1bFpSSVFZUGNQeDlzOXlHZTRZdE9Kd1dEb0ZYSnVhY2lNSW13XzhfdFBxMWNKS0hMS3NYbTRwTHFZRklZellLT3pXenJwVmJmNEZJZUlLZHJZSWlPMzIybmVoRkVlanU2bE9CQm9DUXFQT1ZCZzJEMzl5RUtQcnA3NkVLNXVlbXdCbGdBUWNSbkhaZ2VoRE5IWTZTYlFCd0x1SEtObUFNZUZWZk42MXpmVGlRTHVmcUZXUGpNWm94bjBVMTBVdEpSdGU0dnZxcDZiY1JMb2o5NUdRNWVNRGxpWHY1U3JiQjNMWXpZaDdjZtIBigJBVV95cUxOQU9FQVY5QVZSb05qLVhkQ3U0aG5uRUpoNFp5N3NHWUxIMDR4enBwb1pRcUwzMHQ2ZlFDeEpJaUZsTmxiaW45WnhOUzV3Y1NlODRwWE1XaGhfNWFBcVI0R0hOdVRia3VEcTlldmJSQ05OMGI4N0hwTGtVa0dkTVRLTnJwY0MzYUQzc24zNFZZa3UyYy1zdjJRVkgtMW9FZV81dE84RHhlemNyZGpzcWs3bHBMeG9UckRNZHBaRWVER0MtSklaNFdiTGtvcFNzYnVzeTdaX0Y3ek80UE1GenRndGtjN2NwM2M1Y0NtWnBNOFhNTThFSEtEWGQ2bFhwNGhONXM5ejhIMFFUZw?oc=5",
+   "summary": "Iran's Rezaei Warns Gulf War Could Spark Global Market Bloodbath, US Economic Interests At Risk &nbsp;&nbsp; The Times of India",
+   "published": "2026-12-01T06:16:28+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Banks"
+   ],
+   "why": "A warning of a possible global market crash from a Gulf war can make foreign investors sell Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "ec64e5ad0400",
+   "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5",
+   "summary": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight &nbsp;&nbsp; Reuters",
+   "published": "2026-12-01T05:52:44+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Refiners"
+   ],
+   "why": "Record Asian crude imports with tight fuel supply point to strong demand and higher oil costs for Indian refiners and fuel importers.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
    "id": "d423b46b2e48",
    "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises",
    "source": "Mint",
@@ -1469,6 +1781,26 @@
    "tries": 1
   },
   {
+   "id": "aa133b5a1038",
+   "title": "Iran war live: Tehran threatens ‘greatest economic crisis of century’ if conflict resumes",
+   "source": "Arabian Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "summary": "Iran war live: Tehran threatens ‘greatest economic crisis of century’ if conflict resumes &nbsp;&nbsp; Arabian Business",
+   "published": "2026-11-30T15:52:45+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Banks"
+   ],
+   "why": "Iran's threat of a major economic crisis raises fears of an oil shock, which pressures Indian markets through costlier fuel.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
    "id": "32175c1d211e",
    "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
    "source": "Bloomberg.com",
@@ -1666,6 +1998,25 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-11-30T15:58:57.513163+05:30",
+   "tries": 1
+  },
+  {
+   "id": "73d29d120b8b",
+   "title": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as tensions persist",
+   "source": "Condé Nast Traveller Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVNmb25MTlF1RGxXcGlGTkNnZEZ3SlVUSGJIVTF1M25fVkN4TXpEWVFwMlVQTnlmOVpJVWZqTTZJMHY4R05Nang3OVBRT3RQQlFremVPeVhFUlJrUzhYaU5taDF5QlY1M2RLaGlaYTgyRlhGZ19HUTBDR3RYbUwtU3RJM05JQjdiYXd2MklwNEJ0YkM5S2FOUDBfRV81bDBBRkt4d21ETnFxS2JMUjNzSThFZjQtUWl1MFIwWFI3WTdzUmJyOU1naEhhNkpaN1hFakMyS25WbUZZaUZUOFE?oc=5",
+   "summary": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as tensions persist &nbsp;&nbsp; Condé Nast Traveller Middle East",
+   "published": "2026-11-30T12:32:07+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation",
+    "OMCs"
+   ],
+   "why": "Longer Gulf flight suspensions hurt Indian airlines and may signal rising oil risk, which hurts OMCs (oil marketing companies).",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
@@ -2258,692 +2609,355 @@
    "tries": 1
   },
   {
-   "id": "5ed24f345314",
-   "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\"",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOT0xoSTBRUjJKem9VUDBxU2NhRjBpZ19pTFdxT1V2Q2xrd09Sb0liZ2F1LVZJU2FWVmpvY3d6YzlnYkFfTFV0WWlDc1YwOFNRWUNIRHgtV3F0ZDI3NGJsTl9IeVhFTnJiZXdEZXdBbEpwSXJlemxHaXdlWl9Pei1yMGZNeWlFLXY1TnRjTGl4Z2RjZ1hSUnQ1Y05zZTBiY1FVRThYTXg1RGxWOXV3WUdMakNmXzVHeDMzZURsYzZ5SHdHeFhucmlhVEdZMnhXMVhWWHJnbnhfbHVSR2o0UjRGUUFCRVd0Nzd1bGpLN1dmMUEwT1lfU1ow?oc=5",
-   "summary": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\" &nbsp;&nbsp; ANI News",
-   "published": "2026-12-01T03:38:00+05:30",
+   "id": "c9349ad5ca70",
+   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS16cnh2Y21vYmNqMDdZcnFsbU9jdFBGWC1iTUtJWmNGTnN1MERDTnVSb01ieEJ6MTZzalJfNTlUNzhYeG82TnFsZzRmWUJUZDdXSFE4cjBUWGs5X1h3RnlMWnkzR3BCSVI3Y2NYNDdZSFk1b2JkMFZFUjFWcjE0bDRzWWpIbDBJYmx3ZWhB?oc=5",
+   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus &nbsp;&nbsp; DD News",
+   "published": "2026-12-01T08:28:22+05:30",
    "impact": "low",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iranian warnings about the US blockade repeat an ongoing standoff that already sits behind oil prices.",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "Global cues on AI stocks and Fed risks give a general backdrop but no specific new India trigger.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "6fd701138b64",
-   "title": "Oil prices post first monthly loss since June despite Iran war supply risks",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOWowaF9SS0lHeFlGOUZGamh5VUxaV1VZc19uWXE0ZzhvVC1CbkQyNkpCYXpqLUVnT0FQUmgtdVdiRi1jbG04el9QM3UtLVl0dWc?oc=5",
-   "summary": "Oil prices post first monthly loss since June despite Iran war supply risks &nbsp;&nbsp; Iran International",
-   "published": "2026-12-01T03:36:17+05:30",
-   "impact": "low",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Cheaper oil lowers costs for fuel importers like oil marketing companies (OMCs), a mild positive for India, though this is a recap of a past move.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6350eb994ef1",
-   "title": "Will Iran’s Declining Rial Lead to Renewed War?",
-   "source": "The Media Line",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2Z5X21uUXktYTRBVzdIal93dm9tY1l3NEV2M2J2QkJVbGlJLThkNVVaUGs2eWdGSnVlbkxIUG9BRnFLemFhUUdDZkNJbXZUb2lHcF9HWnFvc3VFdEVIN3ZNZjhWOUJESmFfY1RNb3BXYTlvX0xFR2E5cjVsNmxFcEJ3QkNJRHM1dTVN?oc=5",
-   "summary": "Will Iran’s Declining Rial Lead to Renewed War? &nbsp;&nbsp; The Media Line",
-   "published": "2026-12-01T03:31:03+05:30",
+   "id": "9c73a7949543",
+   "title": "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/morgan-stanley-sees-asean-stock-opportunity-despite-us-chip-curb-11796093837003.html",
+   "summary": "Morgan Stanley warned that tougher US chip curbs could dent Southeast Asia’s economic growth through 2028, but said the resulting slowdown could offer buying opportunities in regional stocks.",
+   "published": "2026-12-01T08:27:16+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
-    "OMCs"
+    "IT"
    ],
-   "why": "This is an analysis piece on Iran's currency troubles, with no new event that moves oil or markets yet.",
+   "why": "US chip curbs could slow Southeast Asian growth, but the effect on India is indirect and far off.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "16d520fabe72",
-   "title": "RBI issues new directions for call, notice and term money markets; widens access for financial institutions",
-   "source": "ETLegalWorld",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSGpuX0JwdmxtVXdXMjM2Yk92Yjg0bU9nd3VkVTIwWU1meEVIUEtxV055MHpwQzRxdmtRaXZVTkxjR3RqMGZuSW1tT1NYSTB0eUtWLVdDeUY2RGx1MDBRWkhlWl9OZnA2SDdtUl9pTFp1TnJRZE5fOUU3UVIwQ19FQ0tOSjFGYndMeGdwellWLXJDb3EyanV6Q1FwRkNodDNXbW5nTHAtYmFiMG9CN0JSZFVGT3RadE5RekhIc1p5T1VYalJCZVFLNjdsSDNrd3UyaXBOZ1l5VWxVU213cXBSc18zZ3BoOEdlc3RyUjY3TWpYeTZaUlE5N05GQzYwZ3FPTGVDNHJGcG5KUV9jWW10U2JFMmxfT1psYURwYTRTZDFiX2o1aU9NZG9wWnM2dWV1b0xvam1zUGxxeGp1V01wStIBigJBVV95cUxNaGJ6b1dDVlNBc1ZBczFIVG5DS2wtVFN1WGg5eHBMS2g5ZU5MbWNRbGhtMlpmZWtXeXVpaFZQZVZhazFLWTU2V0k2YnJjdFZnOUl0Xzc5U2ZzOGlCekpLZWRHdHFyRnMxSGUwOFNRWlZfa0RWNmVSZHFNT2RCb1VrU1FrZlBtS1JGMmVtZEF0Sm5hY0RDeVVOOXVCTlBpMDlpWmxKOGdyUndoMDJmbTZNU2pHMTNtVFFNOGc4cEp4Um5vZzBwX1pqeEdxb0w3dXJqa1R1QW1ONnc0TWE5dFRNSnhsVEhLbjBpMUQ4RlRxeWJveEEydFVLalAxRXkxZmxNSnZfU1E5MFZXUQ?oc=5",
-   "summary": "RBI issues new directions for call, notice and term money markets; widens access for financial institutions &nbsp;&nbsp; ETLegalWorld",
-   "published": "2026-12-01T02:50:03+05:30",
+   "id": "43d15c75dbee",
+   "title": "Middle East conflict weighs on factory orders as Malaysian manufacturing growth grinds to a halt",
+   "source": "AsiaOne.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVlEWWREV2ppUW02Z3VSNGpVb1l1RkZiZHFLSExDQkFyM2NtVkRHWDlFempJandpNnhpWnRSZXpncXRiSTZkbmc4allQLUxwM2xqeF83LUJHU0lDVDk1b0RNSUJ2UmZPbnlCenhRdHJMQTR3bzZwNHZuekdRbkc2YnpzUHY3akgtRGRZNFlHMW1RSFJXLU9OdHplaVpub1JNRkFtYlRMQzJnSk9hd21CN2pZX21Nb2FCWFE?oc=5",
+   "summary": "Middle East conflict weighs on factory orders as Malaysian manufacturing growth grinds to a halt &nbsp;&nbsp; AsiaOne.com",
+   "published": "2026-12-01T08:24:40+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "Malaysian factory slowdown due to Middle East conflict is a foreign data point with a minor link to India.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "48fe9336b6ee",
+   "title": "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html",
+   "summary": "Indian markets may open subdued on Tuesday despite Monday’s strong rally, which lifted the Nifty 50 and Sensex to their biggest monthly gains in more than six years. Key company updates include Tata Sons exploring a listing, Power Grid approving up to ₹45,000 crore in borrowings, and several firms",
+   "published": "2026-12-01T08:19:16+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
     "Banks"
    ],
-   "why": "New RBI rules on short-term money markets mainly affect lenders' funding, with limited near-term market impact.",
+   "why": "A list of stocks to watch is a preview of company-specific moves, with no broad market effect.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "465f4d2eb17b",
-   "title": "EU trade deal set to pass as conflict worries exporters",
-   "source": "Yahoo News Australia",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaENvMWJ3ekd1X2xMZHhnUXJKM1V2MnN4c25zNWgzUGNzVWZIQjRCOTl0b0ZPSGlOQi0teXk5RF9rX1VXcjhTVnZkbUprYlJnZXdrZjJ2TDNoLW5aZHI0cFdzclZyVXU4OWpUSU90ZVRTbG5ZNkR1MUxWT3JIb01SZUs5RjU5Zw?oc=5",
-   "summary": "EU trade deal set to pass as conflict worries exporters &nbsp;&nbsp; Yahoo News Australia",
-   "published": "2026-12-01T02:40:29+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Exporters"
-   ],
-   "why": "An EU trade deal passing could help global trade sentiment, but the link to India is indirect.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "2b6986114492",
-   "title": "Iran-Iraq tensions rise as Tehran hardliners invoke Saddam",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGeGFlS0xHLW1pNTBJejlrRnRhOXM0bWtCQkpCUXZXX0RNNG1oYnNrOUljbm81bVVNRWE2b2dzeU9ndW9KeVV3ZlRKOVcwcWsxeUE?oc=5",
-   "summary": "Iran-Iraq tensions rise as Tehran hardliners invoke Saddam &nbsp;&nbsp; Iran International",
-   "published": "2026-12-01T02:31:58+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "OMCs"
-   ],
-   "why": "Rhetoric between Iran and Iraq matters for oil supply only if it escalates into real disruption.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "f9f9c70398b6",
-   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
-   "summary": "Iran calls seized Starlink gear ‘lawful spoils’ of war &nbsp;&nbsp; The Washington Post",
-   "published": "2026-12-01T02:27:24+05:30",
+   "id": "bccb06ff3f06",
+   "title": "GIFT Nifty down 50 pts, signals muted start for Sensex, Nifty after sharp rally; Asian markets mixed",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTDVIRHhlSlpEaGNLZkJHTG5oU2tDbkd6QnZjTm93NkFHRGl6ZkxjaWhRU2dWV01aWWVuQVl3TzFWNll4UHo0MGh2QmU0TUtvUVBZVTdsQzc1OVNrTTQzYlAyWk1YMndwOVc2UlNsSGdRdnA3WWpwVkFjVzcyWkpRcllzbTY5RnAxY0VXMURRVDNNZ3c4YTRTWjhOOVJoZzZhS3A0X0Y3c3BIUDIxS1F2d2l1YlFRa3RCdWJfTFBRcUgyNk1vTG9LZmxNYjMwaE1EcW5lUkpXZ09xUTBsdXhqMnVHdUdqWkJXQkhEZXJTSDJCNzZq0gH6AUFVX3lxTFB5U215N2E2b0VPOGZhaVJ3M1VLRFFZcFJpR01aa2lhS0VrQXowbS1NdUhGLV9nRi1TOEtwWjRiVF91Z3RfY2RWN2hHbFBpWEd5WnNadnJXMEdVTTdJajFOa3Q0TDFoVkMtUXdBYTFCVU1nMGJWRHplTGhESHJaUmJuOWRDQm1ZcE40NnV1dFozT1I2ZHJLejlUNlkyQ0ZxQm9zbVNiVkp0M0lmWkg3eFY5YlVRay1qNTZuREUyOXhTRm1HSVhSZ09adHQxVm9BRVdLVTVnbUxQUWFqNmRhWjlRSGQ4dmFRUTdadTdHV1dMWTh1ZVNOUWZtZlE?oc=5",
+   "summary": "GIFT Nifty down 50 pts, signals muted start for Sensex, Nifty after sharp rally; Asian markets mixed &nbsp;&nbsp; Moneycontrol.com",
+   "published": "2026-12-01T08:09:46+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "A dispute over seized satellite equipment is a regional sideshow with little direct effect on Indian markets.",
+   "why": "A weak GIFT Nifty (India index futures traded abroad) hints at a soft opening, but the move is small.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "db5230652f35",
-   "title": "Closing Auction Session Raises Late Nifty and Sensex Volatility",
-   "source": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXg1c2JUZ0ZhbVd3WFNWVWQyWnFnS3RYakVVODVCMlBFZjhRM0FBSGZNUGc5TmRwNEw1REZiUWRIM09DUHRXYWtUX0xmTDJ6ejJhZnNlazNuWEEzYWdTQlFQX0JKZlRzcEJSbEFGVEs0QkI5djRLYlNqUmNxelE2U2pCazkwMWRlamllZkxNQlJyNjNUWUF4OUNXVFY0WXg1YTdrUnJzM1lPdzZPMndFXzl3?oc=5",
-   "summary": "Closing Auction Session Raises Late Nifty and Sensex Volatility &nbsp;&nbsp; Multibagg AI",
-   "published": "2026-12-01T01:56:18+05:30",
+   "id": "ec5af6f679ed",
+   "title": "Stocks to watch: Tata stocks, APL Apollo, Zydus Life, NCC, PC Jeweller",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/stocks-to-watch-december-1-tata-stocks-apl-apollo-zydus-life-ncc-pc-jeweller-126120100099_1.html",
+   "summary": "Stocks to watch today: QIP Committee of PC Jeweller, at its meeting held on November 30, approved the opening of the proposed issue at a floor price of ₹ 14.33 per equity share.",
+   "published": "2026-12-01T08:02:15+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "Describes a trading-mechanics change that may add late-day swings in Nifty and Sensex.",
+   "why": "This is a list of company updates for individual stocks, which affects only those specific shares.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "5122b408015a",
-   "title": "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade",
-   "source": "Arab Center Washington DC",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTBsdC1oaktxRzNxOTFvZ3ZUOUZTVndVUWFMZWRjYXJfOXFaQl9lLWJzaERqWG9JSWpZeEUwRTdvV1JSWl9RdW1GRGdualpVWXkyRXk1MmVZNmlobzF3eC1aczhYVHNOR0RrM1BVRnhnLTNCVHNHZklHQ21YaUIweXhPSVFiR3NDT3VaLUNjMmYzcGs1MFdZZ3libzhVSzNoRE5oZ0l4QWxZYXFzaG9aSFNPRkxjQy1Xa1N3TWVzMGVMUjB0Z3FqcnIwbw?oc=5",
-   "summary": "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade &nbsp;&nbsp; Arab Center Washington DC",
-   "published": "2026-12-01T01:32:09+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "OMCs"
-   ],
-   "why": "A weekly policy summary on US sanctions and blockade on Iran, mostly background for oil supply risk.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9abe9bfe4f34",
-   "title": "WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart",
-   "source": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYm1DNzZLXzg2d0ZQdWU3N0xxWTl1NkQzUm9lX05ieHBfQ05UdWdWZExtQnBsNk1mc2VSUmk4Nkx1YWlBdDh2aEdVcGFKWEdfRUNzOWMybWktUTFSdVcwMm5DLWwxTFA0SGtzYnFJdU8ta01OZUxZekNQWkNZV3RaRzAzVTE4WEhFM0JWWkstUldybWRTa1RuTnFhcE01NDJpT1pkWDhTYzhxSVZvSVRiU1VyYWV4QThIZmg3ZmdmTGoxdGc?oc=5",
-   "summary": "WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart &nbsp;&nbsp; investingLive",
-   "published": "2026-12-01T01:31:54+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "OMCs"
-   ],
-   "why": "This is a routine crude price update on a chart level, adding little new information for Indian stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "08294b216c11",
-   "title": "Europe’s Shifting Alliances & Middle East Tensions",
-   "source": "TV7 Israel News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwWWZxanlZVUxEUVAySVdkd2xYaFRZdXhYNHRzejB5UUxEVmhIUmNtVm1BdVVpMVdGbk94TlJReGFYYTk4cEI0OHNVNXNyNHVYVWZPRDZwQ1BPb2g4X2p4VFlhS1pXMjlwUGI4MkNkd2ZwYzBKdmRJ?oc=5",
-   "summary": "Europe’s Shifting Alliances & Middle East Tensions &nbsp;&nbsp; TV7 Israel News",
-   "published": "2026-12-01T01:07:55+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "General commentary on European alliances and Middle East tensions with no specific new event for Indian markets.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9a199a0cdc56",
-   "title": "Wall Street climbs; Alphabet and other AI stocks rebound",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/wall-street-climbs-alphabet-and-other-ai-stocks-rebound-11796067180633.html",
-   "summary": "USA-STOCKS/ (UPDATE 5):US STOCKS-Wall Street climbs; Alphabet and other AI stocks rebound",
-   "published": "2026-12-01T01:03:00+05:30",
-   "impact": "low",
-   "direction": "bullish",
-   "sectors": [
-    "IT"
-   ],
-   "why": "A rebound in US AI stocks lifts global sentiment, which can spill over mildly into Indian tech shares.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "5d53130685b4",
-   "title": "Sensex up nearly 1.7k pts, tops 85k",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVy1veHQtalBMM0RfbnNrQ29iaDNtNHlubTRsWllZNW5UcEtIT3BfN3ZTRTBZX3JPRGFuelhUZXFEQVM2cS10a1djVm5hekFRUFpwQW5VemFSTlFybGh3UXR1VFNxc2xxNkZzSGxlaFdPOVAxcXBmemp4NXZqaGJ6QmktNnVtTDE5aGppQXdoZGVlajNoR1pXaDhjWHk2YlliQlZKRGhpSk1TWFZ6bGNHRkIwSVVZQnpMRkgzMtIBwgFBVV95cUxPZUhRQkxIb3cwc0wxNUs0eXk3NC1fSENkVWhyQ2k1VlRiNzlkamZ1Z3dFLTRwNnpNdjR1UGliUjRNdXZza1FuWE9YTWVsWk9JRmhLaFYyVzA1YUEwM1ZxSXI4WWxuTkNhdjJSb0lwMzdzaXlSajl0YnZCcWd4VDlvaFZFOUUzblNNeTU5blhUTWJER0F5S3d6VVNtRkhIc1oxSzZYWUF2dUxpZnhLYW10ZC1UN0doZ3VOT3d2MHdwMTlDZw?oc=5",
-   "summary": "Sensex up nearly 1.7k pts, tops 85k &nbsp;&nbsp; The Times of India",
-   "published": "2026-12-01T00:53:00+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "This reports a Sensex gain that already happened, so it adds no new information.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "278022ce0ea8",
-   "title": "Nifty 50 gains 3,097 points in November's 13.43% monthly rally",
-   "source": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEstOUhzaG1vQTJjU3ZUNzJwQjhlckNRNklQenBrZDZxLVNkZHMxMVhBOERQai1fRnNGc2VOck55MWdGeHcwWU5RcVIxcldvT1lWSlVueldEdUtvWlBTbWJabldPZXR1SUV4UEZlY2dPVENoUWJ2OGxMZGxWSjFPZ1VDaUlEamFoeVlYVFFNbzdzSnVieHZxeXdxREZ1SDkwS3dRYkNuWQ?oc=5",
-   "summary": "Nifty 50 gains 3,097 points in November's 13.43% monthly rally &nbsp;&nbsp; Multibagg AI",
-   "published": "2026-12-01T00:51:38+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "Reports a rally that has already happened, so it adds little for the next few sessions.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "2920460baeb1",
-   "title": "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html",
-   "summary": "Copper capped its biggest monthly decline since September 2011, posing the strongest challenge yet to a rally that had drawn in investors betting on tighter supplies and booming demand from artificial intelligence.",
-   "published": "2026-12-01T00:23:47+05:30",
+   "id": "10e7d0409850",
+   "title": "Stock Market LIVE: GIFT Nifty signals negative open; Asia mkts mixed; Nvidia in focus",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "summary": "Sensex Today | Stock Market LIVE Updates Tuesday: The GIFT Nifty indicated a negative open for the Nifty50. Asian markets were mixed",
+   "published": "2026-12-01T08:01:03+05:30",
    "impact": "low",
    "direction": "bearish",
+   "sectors": [],
+   "why": "GIFT Nifty signals a weaker open, a small early warning that Indian stocks may start lower.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "9726d31f88f0",
+   "title": "Separate trading exchange mechanism for pre-IPO stocks on the anvil: Sebi",
+   "source": "The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3YtNDBtRkxydWtoUlhaU0s3NHYtNGJlamdaZFRDSjZzVXNNb2Y1VWZmWENHOUhGNWNjZTRMUG96UkRITFJEMHpobS1scFpqdmpOOUh6ZnhVYzVrLWhKSGFiYWVNTzQ1TTlzYW9CcXFieDU1d3diRnVwQTNuNTRGcGJsLVluNVJ0UWdTX21iY254NzJzb0NRaHNFRk1PQTlrM1c0LWs3MXBEQ0pkSExFVlo3TnpkWm51SktyZnpYbzVUQXM20gHSAUFVX3lxTE1RX1o2REM1ZFNhb3lzRkx1bTRDX3pWdGhEYkd5N2RzSHdlMmdnXzFaU3F5UEtSQXk2MmJtMmFvZG51cUZIeTFMUkxEZHZMOHlyemtzV3U4RUI4azctQzJOT0VtdEIxX1RuNUt3SFdDeWNoSGJObW01dWhJbV9WYXNTLW5iWU5XRUxLcG9LQnZmUFBZdTBMN2pKN2p4REdpSWdvakxKZFJobDE2Y01NWnlVb0NTdkp2VTRQLWozcUxzM2R2UGdIMHZGQTBSd254Ri05dw?oc=5",
+   "summary": "Separate trading exchange mechanism for pre-IPO stocks on the anvil: Sebi &nbsp;&nbsp; The New Indian Express",
+   "published": "2026-12-01T07:59:05+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "SEBI plans a new trading system for pre-IPO shares, which mainly affects unlisted-share trading rather than the main market.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "f47fb54fef5b",
+   "title": "Silver falls 16 per cent as Fed rate fears weigh",
+   "source": "The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJ0cUlVRkh2aVlwbG02VkRHR1FvUi1hVk9NYmVHN3RReEEtcDB4SWRqTUQwUlJpOUZoNlJpQ0xIcS1ETHUzREp2V0YyWUpmVVJmLVl2cTZ6bk5sZzJuemplWXFtVUF5Zzh5RzlOOVBtNTg4M3ZmZjVNVFRjXzZWVjBVMXNzZGp0OGpldFpaTlp3b0I4Q1hkMGtxRW52WXNyYThweNIBsgFBVV95cUxOVUxqSnE0OGVLMXA0dFVldlZBV3lBU0h1UVJSYldIR0lZc2xnSVk1bHI4REpnbk92NjlGdktYMFFoNmZSTkhjTjhjbDRaSmRDV0JwNXB2aUdTbHZZT2FRcUtZUnVwd1dZOTY0U1lnNGYydmlsSTIyS2J3b19pdWwzalQ0QXl1OFMxUkk5SHRERURMTkFGc19Ra1JZWXU2T1BObE94MDhHQ2xHdGgyaUwyZEl3?oc=5",
+   "summary": "Silver falls 16 per cent as Fed rate fears weigh &nbsp;&nbsp; The New Indian Express",
+   "published": "2026-12-01T07:58:02+05:30",
+   "impact": "low",
+   "direction": "neutral",
    "sectors": [
     "Metals"
    ],
-   "why": "Falling copper prices hurt Indian metal producers, and a stronger dollar can add pressure on the rupee.",
+   "why": "A sharp silver fall tied to Fed rate fears is a past market move with limited direct impact on Nifty.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "0e6dca73ee83",
-   "title": "Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment",
-   "source": "Ship & Bunker",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2J1cGhmekRyak9zZGlJQVBLZ0JORWx3czRZM3dVME1fYmF3bHVQd0RfTTBHd0tBWVVKbjRwakt5aXNUU2FyejdwVmZsYVFVdUp3NXhSeEdEa3MtUVEzQS1UQTZwNGhaaEkyTEhvZ2ppd0NTTnNTMDJXbm83ZHZrazZwZGZadmtSTnQ0WFpaTmphTmlIMDVobWw5ZFdSQkdXc2xuQ2FsbUxUam5IRXZFZzIxOFFlcE1ZUkRmNUZPbUxSRGppQ2djenRWYjZWOEQ3OXRTMGVsalZETGph?oc=5",
-   "summary": "Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment &nbsp;&nbsp; Ship & Bunker",
-   "published": "2026-12-01T00:11:59+05:30",
-   "impact": "low",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Oil falling on more Hormuz shipping is a recap of a move already made, but cheaper crude helps India's import bill.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "0f441291b7ef",
-   "title": "RBI inflation forecasts vs a simple rule: How accurate are they?",
-   "source": "Value Research",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDRPVzRMd3RYa0JMVUdjYkMtMGJFcDZlMVpObG5zNWdZSDkxVG9CLXZBTS1XeVpFamE2YldNZzNXRWJlN1lvR3ZIQXVEcW1ZdU5HeDNOVExORk96Zlp6M3E5amg1RHA3Vk5jUnpsdENrZFN5Q1BXUHdsMFFXYnkyTXRhejE4RWlCVFRxQ2QtTjVKckhfeWVnci10SmtkSHZEN1dpYTBkQUk5SjlwOUZUNnRYTUo?oc=5",
-   "summary": "RBI inflation forecasts vs a simple rule: How accurate are they? &nbsp;&nbsp; Value Research",
-   "published": "2026-12-01T00:00:35+05:30",
+   "id": "d50ce221f3b1",
+   "title": "A November to remember: Nifty back in black",
+   "source": "The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkg2X2VjbXU0aFAweWpTYUxIc3daN1dTZVBwSmY2TXQ1eFpHUzZCZ1pnRWdNT2Z0OENJQjdSdVBkNFFoUnlnaFJXWTRETTBNUXVhaFg2b2pCQ1JjWGxpNS13NHhfS1RCZ242RGtldDdmV1JaLTVEb3FUT0hKOE1pME5mMEM5allqaXNhaV92WjFYMHVqMEliR01qcUPSAaoBQVVfeXFMT3ByR2ZJN2lVU0d3NkQ4Y2NJZExtSHp5SE81T1ZKRkJwQXZJYm5iekZCZm0tMWQ1WVlOT3ctd2kwR0pZN3BNaGI5VE9Nb0JYZnNraFZod0UyaG4wVmxDLWVZcGlvUlBBaUdqUGNIQVJPWG45WWttSndGT293VU12bUNPRmFiNnR2Z1R4c2Q0VUgzV2FTQlZzQ1lDN2hCUEdEbzJHZnl0bDBuZnc?oc=5",
+   "summary": "A November to remember: Nifty back in black &nbsp;&nbsp; The New Indian Express",
+   "published": "2026-12-01T07:56:45+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "This is an explainer on how accurate RBI inflation forecasts have been, with no new policy decision.",
+   "why": "This is a recap of how the Nifty performed in November, which is already known and adds little new.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "c54affbe4b9c",
-   "title": "Nifty 50 returns vs profit growth: Where a falling P/E went",
-   "source": "Value Research",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXV3RUwxYmI2U2N5YVNIVld3UE5QaWlCMklia05HSjRhSUxTQUwyV2ptNV83anA3M3ZfQzh6N0gwWEZzb1hjbk5URXVfNFNBWVlQWWQ4OUVzYUl0d19aVFFtUzh6bzRuSmVfQllVLXRkWEo4NDVxbTlFNDhJRG1JbFptOTNTRUQ2aWlZcXBidi1kOEozMVdrN1lWNjI4Wk9S?oc=5",
-   "summary": "Nifty 50 returns vs profit growth: Where a falling P/E went &nbsp;&nbsp; Value Research",
-   "published": "2026-12-01T00:00:21+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "This is an analysis of past Nifty returns and valuations, with no new trigger for the market.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "d09ae2dcdab9",
-   "title": "Geopolitical tensions top worry for Aussie exporters",
-   "source": "The Rural",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUFLU3Z2WWV6OEg4RXh6Vm1MQjNRUHpkcXJleDg3ZlBiLVYzZ0ZBRmdXOHlxQUo4WkdkbnNjbDVsd1poUTVwWWREdHp3eHFlMWdUNk41ZEdRM0ZZNUhKQ3dMd0NqX0lDVXZEVW9IREZMdW5UNGRla2NNSnFDSjNfUmY4cGhPYnV3My1uQmJ5MXlZcS14WU9fVUg3NA?oc=5",
-   "summary": "Geopolitical tensions top worry for Aussie exporters &nbsp;&nbsp; The Rural",
-   "published": "2026-11-30T23:35:35+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "Australian exporters' worries about geopolitics have only a faint, indirect link to India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "3296f6654704",
-   "title": "Integris Medtech pricesIPO at ₹450-473/share; Mafatlal sees 5.3% premium",
+   "id": "a6de07d34b5f",
+   "title": "Will Nifty hit record high amid macroeconomic data cheer? Tech view here",
    "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/ipo/integris-medtech-pricesipo-at-450-473-share-mafatlal-sees-5-3-premium-126113001493_1.html",
-   "summary": "Encube Ethicals has set a price band of ₹625-657 per share for its initial public offering, which runs from December 3 to December 7",
-   "published": "2026-11-30T23:08:13+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Pharma"
-   ],
-   "why": "A mid-sized medtech IPO opening for subscription has limited effect on the broad market.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "601c8b2a4088",
-   "title": "Markets roar back in November; Nifty reclaims 26K after 11 months",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/markets-roar-back-in-november-nifty-reclaims-26k-after-11-months-126113001298_1.html",
-   "summary": "Record foreign investor buying meets a stronger rupee and a $20/barrel drop in crude prices",
-   "published": "2026-11-30T23:00:57+05:30",
-   "impact": "low",
-   "direction": "bullish",
-   "sectors": [
-    "Banks",
-    "Oil and gas"
-   ],
-   "why": "Recaps the November rally, helped by a stronger rupee and cheaper crude, which are already in the price.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9bf394cd427f",
-   "title": "Sensex and Nifty settle at 11-Month highs, climbing over 2%",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkdQYzdqS09fLVpMdWUzajR5MkpWQzhwTS1FQWpOVHp2T2UtcXRnVWJfOVAwbExud0Q4Qmo2S29JNklMU3dHdzhMb0RQcElLQ25UWDdDM2xHd25Ub0dHRzdwRnhfeTY3RXdCUWN2MnpEaHlZblFtOHZRRTlXMXZxTzVrVXFyS0FuRGhv?oc=5",
-   "summary": "Sensex and Nifty settle at 11-Month highs, climbing over 2% &nbsp;&nbsp; News On AIR",
-   "published": "2026-11-30T22:55:12+05:30",
+   "link": "https://www.business-standard.com/markets/news/will-nifty-hit-record-high-amid-macroeconomic-data-cheer-tech-view-here-126120100096_1.html",
+   "summary": "Tech analysts expect the Nifty to exhibit strength as long as it holds above the 26,000-25,950 support zone on Tuesday.",
+   "published": "2026-12-01T07:53:07+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "Markets already rallied 2%, so this reports a move that has happened rather than new information.",
+   "why": "This is a technical preview of Nifty levels, and it contains no new facts that would move prices.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "8fa2af0b0a9e",
-   "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
-   "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximat",
-   "published": "2026-11-30T22:18:14+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Hotels",
-    "Tobacco"
-   ],
-   "why": "A large shareholder selling its ITC Hotels stake is a block deal, so it adds supply but rarely moves the broader market.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e66e77afdf62",
-   "title": "Xi Jinping frustrated as India's stock market continues to outperform China's, Nifty 50 outpaces...",
-   "source": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPU0ZKY1lLVHVOMUhBVTlDWHg0VFBSWjJXZ3VGa3Z5WHZuZDJTb1RMWVBPOFkzYmUxT3BTdGZENTA2S204VWZBSi1jbldsMk1vYkVUS25OQlR4cmozZ3dqR3RyNGNjTWRodHNod3FGSkl5b0pmYjFIMGljb01wSGxVcERLYTZMcmZ2UDZWRmVicmFSdUt2YmotZkhGMk5oZUdZdnVzNG40VzdtM3ViWHNzblo5UEo0c3FLbkdVOEl4ek9MbXE1OWtxM3FidDlhRFlZT09qZ3pXenRENnMtbUFZQUpJU3pXSks0YUQzS3JYM1lZVi1yNm1FbE9UcHRCLUlLTWMwOWJZdUJhdkFPNndiNlpTVmhqeXlu0gGeAkFVX3lxTFBhQVR1cE5UTjNsSE16TWJfNGNIQmVRY0E4ZnVHekRBcmxtRThCZmpGNnNSclpJUXlMV1hRcENfeENIVXBHTGFxaFFYcGgxR3RXMVpWTEJPTGN3azJSZ0pnNTNxaENBUmVtQ2p5dmlabDFGT0tId2p3VGRGb0wxWDJDZ2V4a0taV2FiMERvTHZzSmFRWi1FcVNCN0lONWZqSWc5TE04Y1dPMm8wSUxfQXpDZlB5OWJ1cXpuOHk3dGxrdHc2dEV1ZXZ2eGRjRTRERFFlOHd0QWFTN0ZwNzNENUhfMkRYb2xySEpTVllMY1VrLW9ySG8xS2xFOVA5VERTdUxaN3k3RzRnWkM1Q1Nqb0poMEMySGhidUxLU0RsUlE?oc=5",
-   "summary": "Xi Jinping frustrated as India's stock market continues to outperform China's, Nifty 50 outpaces... &nbsp;&nbsp; Moneycontrol.com",
-   "published": "2026-11-30T21:41:31+05:30",
+   "id": "ee01a5a8350c",
+   "title": "RBI fixes SGB 2021-22 Series II premature redemption price and date; Sovereign Gold Bond investors to pocket 160% gains",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYlRnaEVUTk1GMGVTbzg3cmJDTVQ3MlpfZXJCWS1BZWNYejduTWJ6OUF4RjkxdGtGZmFRVmpiSnFTdU9UYkp6dFBlSEtqTGhkZnNhdXVxdUF0aW9fU09KN2JGVlRlMklMenl3NXBNMTUydGJvVklILUZXa1gtS1BVQzNzeHpQQTdoUGd2VE4xc3REYXI3UkF4eDJzRTFzWWVoUE5nNlhpcm1XekZrNVBRa0wweEhRY28weFpOYl9tNm0yWXVzd2FsYkF5V3QyRld1RXdrSzU2d19zUC1ZcHhUNTd2UlRZSUZ4REtRNV9NdG9RTTYwUlhGUm16MVh0U0VrYmJZYUJENmpQelQ3Wk0xOFhGb9IBmAJBVV95cUxNUUJBS3JwNG53V0l2YjdXQUxwLTZDc2x6ZmxMODV5MVlObDVvNlBmMHdaUEc1YmhuV3ZZTFFHeUJrTTRzSWlJNkllekxvYXZUdHh5dmYySFdfMHkxSC04dndibmRYbjBkNjNRWXRocUNBc2QxeXcxa0NCZy1vWWRuSGFQemJfS2YtRm5qRkQxSkprWnE1OGVwR3R4YmFnUEhKdkV1SnI3Q3dJVnZYRnpJOFBqWk5JV05oTEFjamtsUl9DMVQ1Z0hQVXhlbkltb0pxa041SWEyQkVjRHZnZ0cxd2Y0bURYYjN2YmZ0akxFVW9mdTNKVjVReVJMSXlTWVFGc0Y0NkY5eTZjLU9hdUtzNnFiTkE0RDI5?oc=5",
+   "summary": "RBI fixes SGB 2021-22 Series II premature redemption price and date; Sovereign Gold Bond investors to pocket 160% gains &nbsp;&nbsp; Livemint",
+   "published": "2026-12-01T07:49:47+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "Commentary on Indian versus Chinese stock performance, with no new policy or event that moves markets.",
+   "why": "RBI's gold bond redemption price is a small payout matter for bond holders, not a broad market mover.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "171025fade8a",
-   "title": "RBI expands term money market participation to corporates, AIFIs, NBFCs, HFCs,",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamhOc2N4a081YnVpVkF0dGVKVTMyMUd4OFl6cmgxQjdhV3V4eDhJTGVYd19vd3FJZ2ZSTTZpWFliSDJxUmFnMHJHaXdrWFB3S3FCb2hlcm9JbDNDa3oxQkdjeFVnd1d2blBkLVE3NGRmUWV5Mm51bm9hNXBVclg4SkNBN3UyV1AySDZkelJJNi10MHR5QUlGV2dEQ0hSQ1ItaEl2WHlJbzFIMWJWcWZPTGhtdENVdkRISXVGdVAtRlVfdmxlZVR5RGticzU0MzltVUlSMUQwSDBLb1otZ0NXUG1mSdIB6gFBVV95cUxOSjF2X1E3bHJrNlhiX05Sa0ZQRnRrYjkxSzluNThweFJPNFE2NFFSLVNFdS1XdGFKNlpRMTFGYnpLS3lLcHBvMDZPWlNpX1laQU8wQTFZN0dudGQtY0JhdmozUGl6YTZNelhQeUJaU1RQMWYyTFQ2UGp6a3M3ZTlsUVBYTlYtaEdWMmZlVmI5dE5ZQ2wxQzVKTVM0N09iQ0pGV05mRHFmQjZjbzhyc2VBaVpRUTRjUWNGWjBxdFNDT0NJeUxuTEg3enJ6U3B3T182TzNyUER1a2V4M2M3eVVhcjZ2RDhWR08wR3c?oc=5",
-   "summary": "RBI expands term money market participation to corporates, AIFIs, NBFCs, HFCs, &nbsp;&nbsp; BusinessLine",
-   "published": "2026-11-30T21:38:58+05:30",
+   "id": "58990321e50e",
+   "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues By Investing.com",
+   "source": "Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFRNQ0ctT1hDWXREOWtkblJQbmFBa3pCOU5sQm1mT3RwWHVzS2xiMzJZamRDaHo5UEtGUTNLdUxOakZ5R3M0Yi1MRVRGQjhPLUEwYWlTZWdENjllV0c1cHhST2JNTmFvSEo1Z2piS0loVllITnlmcjFPRjBNV0Fmal9DcktlMFhxaTNZVmwwZkNsdndZSzBMNjkxWXpoLWtURGVpbzE1VXA5Sno2M0VYb29CSkstdzk3eDhGU283TTd2cHY4dWc?oc=5",
+   "summary": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues By Investing.com &nbsp;&nbsp; Investing.com India",
+   "published": "2026-12-01T07:45:08+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
-    "NBFCs",
-    "Banks"
+    "Metals"
    ],
-   "why": "Wider access to short-term money markets may ease funding for lenders, but the effect is small.",
+   "why": "Gold's move ahead of US jobs data is a market report, though US data can later shift global rate expectations.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "2485ada42d59",
-   "title": "World War III Alarm Bells Ring on Trump’s Watch",
-   "source": "The Daily Beast",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkVxb0xvOGdqYmlIR3F1OWczVU1nTk9EaGdtdzBCSUp3OGNYSk5HN2I1cjlaVE02YmFwUW9SbzFBdm84b0h5OV9qNW5KakdCaUFNekZicXVRbklJd3hoYzNkeExobzJBSmR3RDRCOTIyWi1JRUc0LUFYVlNPRXA3dlZB?oc=5",
-   "summary": "World War III Alarm Bells Ring on Trump’s Watch &nbsp;&nbsp; The Daily Beast",
-   "published": "2026-11-30T21:30:25+05:30",
-   "impact": "low",
-   "direction": "bearish",
-   "sectors": [],
-   "why": "Vague war-fear commentary can nudge risk sentiment, but it contains no concrete new development.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "2203383dc691",
-   "title": "Trump Addresses Report On Iran Starlink Access During War",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGo2Qjl3aU5FYldEdGFSUnpyNjhrWlNNd2JXaXFNZXpuNkc4M1ZEX2ZsVU5zUTRhYTRSQk8xRFpOTVRFN0tZSkN6UmlQcWdyaF9FaWY5NXZOXzNzYXRHVnJFOUcyNTRydnZIWXBNZW90NktGd1RYYmxaY1RoMm9WX2hRM2ROUTl1dHhN?oc=5",
-   "summary": "Trump Addresses Report On Iran Starlink Access During War &nbsp;&nbsp; Sahi",
-   "published": "2026-11-30T21:17:34+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "Trump's comments on Iran's Starlink use add little new market impact on their own, since the wider Iran conflict is already priced in.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "640d75c3cfba",
-   "title": "Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&amp;O trader count | Should you buy?",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/groww-shares-in-focus-up-42-in-2026-broker-firm-overtakes-zerodha-in-nse-f-o-trader-count-target-stop-loss-11796052134093.html",
-   "summary": "Groww shares in focus: Groww share price opened at ₹224.20 apiece and closed at ₹224.44 in Monday's trading session. The stock touched an intraday high of ₹226.17 on November 30.",
-   "published": "2026-11-30T21:14:51+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Brokers"
-   ],
-   "why": "Groww's rising F&O trader count is company-specific news and mostly reflects a single stock's move.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "d571d02607ea",
-   "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
-   "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity remained strong despite a moderation in overall fundraising, according to the Securities and Exchang",
-   "published": "2026-11-30T21:11:05+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Banks",
-    "IPO market"
-   ],
-   "why": "Strong IPO activity shows healthy investor demand, but these are October figures and have limited near-term market impact.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "edff18454f35",
-   "title": "Iran vows 'economic crisis of century' if US resumes war",
-   "source": "The New Arab",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlJtZEJ3ZVBYNldVMGJCNFdKNTJvSzBDc2p4RTFXZDlSc0QxaHNKdmdrREdJM1RsTXQ5UG96VzVmbElTUG1yVXVQdTVMRFlBZV9VelFUREg4QUNjcTBVRFU0RnU0MkFrSUFvc0Rjb1hqeWxTRF9ycWpCbWZGaXRKUlNvM0NOTWfSAYwBQVVfeXFMTXFsVGtWanRYOHdyVDJXQ3VlbDVjSUN4NmdRNkhpRS1YOWtJdm1CQ3NhVFk4bmI5NXNiSHNXOVJMV0hXQldFaDM1ZW0wNlJOS1Q5Ynk5cm4tMkdGN0xKZEVWYnh2U1Q1dTRkNlF3OHJRcDZWU2hUVVg3S2hMVDBCYXJBTnpXWDA3bEFzZ1U?oc=5",
-   "summary": "Iran vows 'economic crisis of century' if US resumes war &nbsp;&nbsp; The New Arab",
-   "published": "2026-11-30T21:03:19+05:30",
-   "impact": "low",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iranian threats of economic damage keep the Gulf tension backdrop alive, which can lift oil prices.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "951f9f45c8ee",
-   "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzVHTnVxZXhORVFkNlJ3WC01LXdONlRoVlZteUtDRV9oQ0ZWY21HcmtYdDF5a1ZiSTFNN1JjekpOTDNmTHNQLUdnUWMzTkNocjhZLUxlV3FCOHo3STNtSldwQjh5aDl1UXdrbW43ZGg3XzNWWnoxV1VHdnotMU5Ra3htQWltQzdfS0gwM2NlSlZCM2RJaHB6eDYtcUNfS0NCSkVLeERSSzZSNG9Xb2pIV0MydGtrdXPSAbwBQVVfeXFMTnZMY1BnT09ZVkNiTXFJakRnUklmLW1tNTR6RTJHU1p0emxmdnBvZzRPcjRWM3BsTm55aVZUWjNuNmRfVnlYZS1hUHgwRlpZZEp3X0VBMjJZQW5rdUJsandYSVdxc3I5d3Mwb2EydUY4bzlxb0VFSTY2c3kwLUZLMnpIeW5yNmV6MHplUmltTGMzZEZoeDNENnFlN0p5T3l2NXFJc3BfLUh4a3F5UkVtcUNDSV9SdWstMDF6aGs?oc=5",
-   "summary": "Security shake-up in Iran hints at consolidation of power by supreme leader &nbsp;&nbsp; Al Jazeera",
-   "published": "2026-11-30T20:57:07+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "Internal power changes in Iran matter for the region, but do not yet point to immediate oil supply effects.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "aae1e614da4e",
-   "title": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
-   "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual Fund, Invesco Mutual Fund, and Discovery Capital Management participated in thi",
-   "published": "2026-11-30T20:46:51+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Internet"
-   ],
-   "why": "A shareholder selling Urban Company stock in a block deal affects only that mid-cap stock.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6eff820a30c7",
-   "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
-   "summary": "The Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month.",
-   "published": "2026-11-30T20:44:43+05:30",
-   "impact": "low",
-   "direction": "bullish",
-   "sectors": [
-    "Banks",
-    "IT"
-   ],
-   "why": "Describes the November rally already completed, driven by foreign buying that could continue into December.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "1aed6164c02d",
-   "title": "MSCI rejig drives record CAS trading activity as volumes touch ₹47,791 cr",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/msci-rejig-drives-record-cas-trading-activity-as-volumes-touch-47-791-cr-126113001184_1.html",
-   "summary": "CAS turnover surpassed the previous record of ₹39,777 crore set on August 31. It accounted for 23.7 per cent of the day's equity turnover",
-   "published": "2026-11-30T20:03:58+05:30",
+   "id": "494fa1e18261",
+   "title": "RBI Finalizes UCB Licensing Norms; Only Three Co-ops meet Rs 10K Cr Benchmark",
+   "source": "Indian Cooperative",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEVaOTNsZDRHWEdwaHltalBkR0d4VFpCWGdkcHQ5cGNWeGo2a2VlUzg4clFSLUlsX2sxMU0wVnBkQ0F0YU9VUExjUHN0UzUwZUxPSlZ3SDNkMWxWRDZRV0hrRmhPb3l5QlRvcDUyWGFuMHdhZ1d6ZGQ0d2VxU3NDTTA1TnM3dFlMdllZSGVONzZWdGZRbFhOaHNReXlMMm15TERYNEhtLVVhUm9NYnp2amtGVWMxWlI5d1pfYjljVHQ?oc=5",
+   "summary": "RBI Finalizes UCB Licensing Norms; Only Three Co-ops meet Rs 10K Cr Benchmark &nbsp;&nbsp; Indian Cooperative",
+   "published": "2026-12-01T07:41:41+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
     "Banks"
    ],
-   "why": "Record trading in a special MSCI-linked product reflects index rebalancing flows rather than a new market trend.",
+   "why": "New RBI licensing rules for urban cooperative banks affect a small segment, with little direct market effect.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "c562484c987a",
-   "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
-   "summary": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December.",
-   "published": "2026-11-30T19:47:33+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "Conglomerates",
-    "Auto",
-    "Power"
-   ],
-   "why": "Tata group shares move on the Tata Sons listing news, but this piece only reports the price reaction.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6b16cb8f94df",
-   "title": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
-   "source": "The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWhBSDdUT3FZRGI3VTVCbi14N3pFZW9vTGYzOWRSOExSeWI3WUpva1ZaSUkxNUloODBoZml3ZHZzWnlBOTd4WkxYejBOSzJ2ZmRsNjUxMHJCcWptNGFyNFlhT1dpcjNCZzMwaGpKazhNVUJSTTdOOHRJRXIwV3hXYjhCdk5QWEJNMmpxNzdJd3RXdmpjdmdCSGdiem9KVi1rOVBSWE8zZlhLVFhINS03aGpTX1RGM0FHUXRRLVNEeUt4X0g4M1VKWFRNcXF4RjB40gHXAUFVX3lxTE44dkx2ZHVReEtjeUpSVHl3NEFUbk1Kam1CNXFtVXNQeVR3T3h0WURCcV9CVFF6VlF6dGwxNy1zbVd3cTlkLWVCY3Q4WE1ZOGdEdlBMM2J5M3hmbkJUVnUyWHByZElxSDdrOXUtbDRhQUNOMG9MVjVlZDMwRXExM19aY0lDWE94SWVRSjduU0lnWnhhZS1ybUh6ak1sMVFIWDl4N3JwZXozSWhsSWVzUnRDUGdXX3QzX2RpazdsU2dwYlh4UTZuN0Z3OHlXd2tDTTJNY1NhRGhn?oc=5",
-   "summary": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally &nbsp;&nbsp; The Hindu",
-   "published": "2026-11-30T19:23:20+05:30",
+   "id": "e24b3a3540db",
+   "title": "Bought sovereign gold bonds at ₹4,842? RBI announces ₹12,469 premature redemption price for SGB 2021-22 Series II; check your gains",
+   "source": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOclBsMmtjam83RGg5Ri03MVR5Q2hhUXRWUVh4aW13aFIwWGhVYXVWdFJkMm14NktqUWpfLXpfMmJnb0FpRVlQbThWNUFPRW91SWZSbVV1dlpaWmo0MlVoVEhIeXY2ZVV1UVZ3bkhETV9mRHZoVzJrcU9TYnlrbGdrNVFWd1BBcWVQM19SSmpmV3ZldEE3V1N0bmRVczU1LWpzRS1rYldQbHd0N1czSE5XeVdUaUdyYTJLMlVFQ2d1NEQ5SUNseUNodjl4TEZJc1ZGV01jVW41SUUwT2J4SjhXTEZya3hZSk9xNlF0MC0zUEhRS0JqemN6eExva3c1bGRLN1pUejFPVWdqbGZZbHJ0LXdxcEhuMFl0WnFr?oc=5",
+   "summary": "Bought sovereign gold bonds at ₹4,842? RBI announces ₹12,469 premature redemption price for SGB 2021-22 Series II; check your gains &nbsp;&nbsp; Upstox",
+   "published": "2026-12-01T07:41:01+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [],
-   "why": "This recaps a rally already underway, though record foreign inflows show strong investor interest.",
+   "why": "Same RBI gold bond redemption news, repeated with a different angle, with negligible market impact.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "092d7204759b",
-   "title": "Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html",
-   "summary": "Tata Group stocks gained ahead of a crucial board meeting as investors bet on a potential listing of Tata Sons, with Tata Investment Corporation leading the rally",
-   "published": "2026-11-30T18:47:55+05:30",
+   "id": "d9f0f6cff8db",
+   "title": "Japan, Kuwait to expand joint crude oil stockpiling",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnBzYl9Jd2tqTXp4enpSd3BiLW5rb09iSjY5dDA5SmpUYUpyckdPNExBWWRQUEZxX18yLXg1c0NBWVRSTFVfOWpORElfR0xZcmdsaFdOeV9nTVlqcGlnSjNDMnE0UUZBNWJTZFQ5RUNqaGM3dnJXSmxFVkxQX3hfRFpURzdEZ0lPYmsxUUhwXzNIbFdyQjh2bkRIdl9CaF8yY2tIenQ5ekk0NjBfeDJEb3hkYURGZUNNSDFQWA?oc=5",
+   "summary": "Japan, Kuwait to expand joint crude oil stockpiling &nbsp;&nbsp; TradingView",
+   "published": "2026-12-01T07:40:00+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
-    "Conglomerates",
-    "Power"
+    "OMCs"
    ],
-   "why": "Tata group shares rose before a board meeting, so the move is already priced in and mostly limited to those stocks.",
+   "why": "Japan and Kuwait expanding oil stockpiles is a supply story with little immediate effect on Indian markets.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "f745cf22f645",
-   "title": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
-   "summary": "",
-   "published": "2026-11-30T18:45:57+05:30",
+   "id": "d169cfe437bd",
+   "title": "Debate: Will Russia leverage its relationship with Iran to advance in Ukraine?",
+   "source": "Amwaj.media",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlhBMUxYUVl6cEpBZHlod3A4b01tN0FsTFZnVnlIOE9vUlRhazFYY0Z1TDd4aGNBamtNR0NtdG1NZzNQZTJkVE1GMm10WGdKeWxoSzdoNm04SjBDaXN1VFM4NmJmaldDa3dweVozREhILVJIbTlWMmZJYjNNNVF0aGx2b2dvSXNKWWcxNHRSaXpvQkFPTzJ3YnI2T2lHS2dST2RHT1VZZkZ2Zw?oc=5",
+   "summary": "Debate: Will Russia leverage its relationship with Iran to advance in Ukraine? &nbsp;&nbsp; Amwaj.media",
+   "published": "2026-12-01T07:37:39+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "An opinion debate on Russia and Iran ties does not give a clear, direct effect on Indian markets.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "04ed27de3c3a",
+   "title": "NSE index option volumes hit 8-month high in November",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html",
+   "summary": "Unprecedented FPI buying on cooling tech trade and falling oil prices fuel rally in Nifty options, lifting turnover to an eight-month high. Last week of CAS -based derivatives settlement underway.",
+   "published": "2026-12-01T07:37:03+05:30",
    "impact": "low",
    "direction": "bullish",
    "sectors": [
-    "IT"
+    "Banks"
    ],
-   "why": "US tech stocks rising is a recap of past moves, which can lightly lift Indian IT sentiment.",
+   "why": "Heavy foreign investor buying and falling oil prices fuelled November's rally, but this report looks back at it.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   },
   {
-   "id": "9efeb6dd7539",
-   "title": "Street roars back in November, but will the rally survive December?",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/indian-markets-roar-back-in-november-investors-fpi-gdp-ai-11796038311551.html",
-   "summary": "Foreign buyers poured ₹1.6 trillion into reasonably valued Indian equities as global AI trades cooled, though crude oil and US tariff threats could still test the momentum. Will the rally survive December?",
-   "published": "2026-11-30T18:34:40+05:30",
+   "id": "5acacf076a17",
+   "title": "Gold eases as firm dollar, Fed-hike bets weigh",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms",
+   "summary": "Gold prices edged lower as the dollar strengthened, seeing a decline of 0.4% in spot gold and 0.8% in futures, amidst fluctuating market conditions. Meanwhile, global stock markets ended November on a mildly optimistic note despite facing recent setbacks. The Bank of Japan's comments on inflation vi",
+   "published": "2026-12-01T07:34:18+05:30",
    "impact": "low",
    "direction": "neutral",
    "sectors": [
-    "Banks",
-    "Oil and gas"
+    "Metals"
    ],
-   "why": "Foreign buying supports stocks, but crude oil prices and US tariff threats could still pressure the Nifty.",
+   "why": "Gold dipping on a firmer dollar has little direct effect on Indian stocks, though Fed rate-hike bets are worth watching.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-01T05:09:06.455621+05:30",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "daa53d122b97",
+   "title": "Weak start for Indian markets today? GIFT NIFTY futures hint subdued open on Dec 1; key things investors need to track",
+   "source": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdjRSNnFvdVlzaEpuUVhURzZCVFZLTk1kMmt5OVZxMVJMUzhzMmptSE90NjF5MWphTGVpY0lTSVdGaTJNbkVFdl9oLUVJM2ExeDc0aWtCVlJsS0xDRGowQ2cwMEIwdDdaQ090YU9YS2dBVnplaTc2Z1IwNUdJaV9xdFdBZEpBblgyV3V6WDJDQ2p5b0lBN3pWSVdmU2NvQzc3Y3l6LUpxcXpISXU3SlBPUXB6SUllbmNsT3FDUHp3YzNRbnFvYi1scVRiYTlVekhTTGM3VTFvU0dOem82NEpQQjVWbVdTNEsxU0tjOGQxTVVBSmJyNVB0VnNLcGE2V1VELWRkY0ln?oc=5",
+   "summary": "Weak start for Indian markets today? GIFT NIFTY futures hint subdued open on Dec 1; key things investors need to track &nbsp;&nbsp; Upstox",
+   "published": "2026-12-01T07:27:08+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "A preview of a possibly subdued opening, based on GIFT Nifty futures, adds little new information.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
+   "tries": 1
+  },
+  {
+   "id": "fab90401cfe4",
+   "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets-11796090026196.html",
+   "summary": "South Korea’s interest-rate swap curve has inverted for the first time in two years, as traders bet the central bank is nearing the end of its policy tightening cycle after raising interest rates for a third time this year.",
+   "published": "2026-12-01T07:23:45+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "A South Korean bond curve inversion is a regional rates story with little direct effect on India.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-01T08:32:58.670956+05:30",
    "tries": 1
   }
  ],
@@ -3250,11 +3264,19 @@
      }
     ]
    },
-   "as_of": "2026-12-01T05:09:06.455621+05:30",
+   "as_of": "2026-12-01T08:32:58.670956+05:30",
    "pcr_today": [
     {
      "d": "2026-12-01",
      "t": "05:09",
+     "pcr": 1.27,
+     "spot": 26150.55,
+     "straddle": 227.05,
+     "atm": 26150.0
+    },
+    {
+     "d": "2026-12-01",
+     "t": "08:32",
      "pcr": 1.27,
      "spot": 26150.55,
      "straddle": 227.05,
@@ -3281,7 +3303,7 @@
     62338.0,
     67236.0
    ],
-   "atm_iv": 16.76,
+   "atm_iv": 17.06,
    "pcr": 0.95,
    "chg_pcr": null,
    "max_pain": 63800.0,
@@ -3515,25 +3537,25 @@
      {
       "k": 66900.0,
       "ltp": 360.35,
-      "p_otm": 80.7,
+      "p_otm": 80.2,
       "oi": 1073.0,
       "dist": 2113.0,
       "target": 80
      },
      {
-      "k": 67400.0,
-      "ltp": 272.6,
-      "p_otm": 85.1,
-      "oi": 455.0,
-      "dist": 2613.0,
+      "k": 67500.0,
+      "ltp": 260.0,
+      "p_otm": 85.3,
+      "oi": 4183.0,
+      "dist": 2713.0,
       "target": 85
      },
      {
-      "k": 68200.0,
-      "ltp": 176.45,
-      "p_otm": 90.2,
-      "oi": 614.0,
-      "dist": 3413.0,
+      "k": 68300.0,
+      "ltp": 159.55,
+      "p_otm": 90.6,
+      "oi": 319.0,
+      "dist": 3513.0,
       "target": 90
      }
     ],
@@ -3541,34 +3563,42 @@
      {
       "k": 61500.0,
       "ltp": 341.0,
-      "p_otm": 80.4,
+      "p_otm": 80.0,
       "oi": 10014.0,
       "dist": 3287.0,
       "target": 80
      },
      {
-      "k": 60800.0,
-      "ltp": 242.7,
-      "p_otm": 85.1,
-      "oi": 839.0,
-      "dist": 3987.0,
+      "k": 60700.0,
+      "ltp": 233.4,
+      "p_otm": 85.2,
+      "oi": 459.0,
+      "dist": 4087.0,
       "target": 85
      },
      {
-      "k": 59800.0,
-      "ltp": 150.9,
-      "p_otm": 90.0,
-      "oi": 993.0,
-      "dist": 4987.0,
+      "k": 59600.0,
+      "ltp": 136.05,
+      "p_otm": 90.5,
+      "oi": 609.0,
+      "dist": 5187.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-01T05:09:06.455621+05:30",
+   "as_of": "2026-12-01T08:32:58.670956+05:30",
    "pcr_today": [
     {
      "d": "2026-12-01",
      "t": "05:09",
+     "pcr": 0.95,
+     "spot": 64787.15,
+     "straddle": 2449.25,
+     "atm": 64800.0
+    },
+    {
+     "d": "2026-12-01",
+     "t": "08:32",
      "pcr": 0.95,
      "spot": 64787.15,
      "straddle": 2449.25,
@@ -4998,13 +5028,20 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 16.55,
-  "percentile_1y": 72,
+  "vix": 16.16,
+  "percentile_1y": 70,
   "low_1y": 9.15,
   "high_1y": 27.89,
   "read": "Fear is high compared with the past year. Options are expensive: good money for sellers, but swings are bigger. Buyers pay a lot."
  },
- "gift_nifty": null,
+ "gift_nifty": {
+  "level": 26094.0,
+  "source": "Mint",
+  "published": "2026-12-01T08:23:57+05:30",
+  "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
+  "gap": -57.0,
+  "gap_pct": -0.22
+ },
  "events": [
   {
    "id": "niftyexpiry-2026-12-01",
@@ -5127,7 +5164,7 @@
    "source": "nse"
   }
  ],
- "brief": "Nifty closed at 25,607 last session, down 1.07%, with sellers in control until the close, so the mood is sideways (moving in a range) even though the bigger trend is still up. Iranian missiles in the Strait of Hormuz and US strikes threaten oil supply, and a US rate hike on 9 December, now seen as almost certain, could pull foreign money out. Foreign investors (FIIs) were net buyers in cash on 30 November while domestic investors (DIIs) were net sellers, but FIIs are heavily short index futures (betting on a fall), so a sudden short covering (buying back those bets) rally is possible. The range to watch is 25,479 (support) to 25,822 (resistance), with 25,694 as the pivot (midpoint), and a close outside it will likely set the next move. For option buyers, time decay (value lost each day) hurts while the market stays in the range, and for option sellers, the range suits selling both sides (a strangle) with a stop-loss. On options, call writers (people selling calls) are heavy at 26,500 and 26,200, put writers (people selling puts) have support at 25,800 and 25,500, max pain (the strike where most options expire worthless) is 25,900, and RBI's policy decision on 4 December, which is widely expected to bring a 25 basis point (0.25%) hike, could hit banks and rate-sensitive stocks.",
+ "brief": "Nifty closed at 26,150.55 after a 2.12% jump on a bullish marubozu (a candle where buyers pushed price up all day with no dip), so the mood is bullish, but RSI (a momentum gauge) at 71 means it is overbought and a pause is possible. Gift Nifty points to a muted open at 26,094, and the main news risk is oil, since renewed Iran tensions around the Hormuz shipping lane could push crude up and hurt India's importers. FIIs (foreign investors) were net buyers in cash, while DIIs (domestic institutions) were net sellers, and FIIs still hold heavy short index futures bets, so a short covering rally (traders buying back bets against the market) can come suddenly. Key levels are support at 25,870 (S1, the first pivot below) and 25,800 (the largest put OI, open interest, or contracts open, strike), with resistance at 26,291 (R1) and 26,500 (the largest call OI strike), and max pain (the strike where most options expire worthless) sits at 25,900. Today is Nifty expiry, and the RBI policy decision on December 4 is widely expected to bring a 25 bp (0.25%) rate hike, which would weigh on banks and autos. For option buyers, calls (bets on a rise) look more favourable only if price holds above 25,870 and then clears 26,291, while for option sellers, puts (bets on a fall) carry risk if 25,870 breaks and calls carry risk if price pushes through 26,500.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": false,
@@ -5257,5 +5294,5 @@
    }
   ]
  },
- "brief_at": "2026-12-01T05:09:06.455621+05:30"
+ "brief_at": "2026-12-01T08:32:58.670956+05:30"
 }
