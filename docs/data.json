@@ -1,61 +1,68 @@
 {
- "updated_at": "2026-12-15T20:50:36.586509+05:30",
+ "updated_at": "2026-12-16T03:44:01.606785+05:30",
  "market_status": "closed",
- "market_status_label": "Market closed",
+ "market_status_label": "Market closed, opens 9:15",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25900.6,
-   "change": -30.9,
-   "change_pct": -0.12,
+   "price": 25931.5,
+   "change": 9.7,
+   "change_pct": 0.04,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-15",
-    "open": 26017.2,
-    "high": 26050.2,
-    "low": 25815.25,
-    "close": 25900.6,
-    "pattern": "Red candle",
-    "meaning": "A normal down day.",
-    "close_location_pct": 36.0
+    "date": "2026-12-14",
+    "open": 25989.15,
+    "high": 26046.4,
+    "low": 25798.1,
+    "close": 25931.5,
+    "pattern": "Hanging man",
+    "meaning": "After rising, it dipped sharply during the day (hanging man). A warning sign if the next day closes lower.",
+    "close_location_pct": 54.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 25586.76,
-   "ema50": 24837.63,
-   "sma200": 24010.95,
-   "rsi": 61.8,
-   "atr": 324.97,
-   "hv10": 9.3,
-   "hv20": 15.8,
+   "ema20": 25553.72,
+   "ema50": 24794.24,
+   "sma200": 24008.71,
+   "rsi": 62.6,
+   "atr": 331.89,
+   "hv10": 10.5,
+   "hv20": 15.9,
    "levels": {
-    "R2": 26156.97,
-    "R1": 26028.78,
-    "P": 25922.02,
-    "S1": 25793.83,
-    "S2": 25687.07,
+    "R2": 26173.63,
+    "R1": 26052.57,
+    "P": 25925.33,
+    "S1": 25804.27,
+    "S2": 25677.03,
     "swing_high_20d": 26150.55,
     "swing_low_20d": 25104.8
    },
    "expected_range": [
-    25575.63,
-    26225.57
+    25599.61,
+    26263.39
    ],
    "next": {
     "bias": "neutral",
     "strength": "none",
     "score": 0.5,
-    "plan": "No side is winning. Expect it to move between 25,794 (support) and 26,029 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "plan": "No side is winning. Expect it to move between 25,804 (support) and 26,053 (resistance). Whichever side it closes outside of will likely decide the next move.",
     "invalidation": null,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Red candle. A normal down day."
+     "Yesterday's candle shape: Hanging man. After rising, it dipped sharply during the day (hanging man). A warning sign if the next day closes lower."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,794 to 26,029.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 25,794 to 26,029 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,804 to 26,053.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 25,804 to 26,053 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
+    {
+     "d": "2026-10-30",
+     "o": 22964.5,
+     "h": 23118.1,
+     "l": 22905.1,
+     "c": 23053.1
+    },
     {
      "d": "2026-11-02",
      "o": 23222.3,
@@ -258,27 +265,20 @@
      "h": 26046.4,
      "l": 25798.1,
      "c": 25931.5
-    },
-    {
-     "d": "2026-12-15",
-     "o": 26017.2,
-     "h": 26050.2,
-     "l": 25815.25,
-     "c": 25900.6
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-08",
-    "to": "2026-12-15",
+    "from": "2025-12-05",
+    "to": "2026-12-14",
     "up_days_pct": 50,
-    "direction_calls": 112,
+    "direction_calls": 113,
     "direction_pct": 47,
     "by_bias": {
      "bullish": {
-      "calls": 51,
+      "calls": 52,
       "right": 25,
-      "pct": 49
+      "pct": 48
      },
      "bearish": {
       "calls": 61,
@@ -286,14 +286,14 @@
       "pct": 46
      },
      "neutral": {
-      "calls": 138,
-      "right": 51,
-      "pct": 37
+      "calls": 137,
+      "right": 50,
+      "pct": 36
      },
      "strong": {
-      "calls": 47,
+      "calls": 48,
       "right": 21,
-      "pct": 45
+      "pct": 44
      }
     },
     "rules_match_live": true
@@ -302,57 +302,63 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 64081.75,
-   "change": -309.9,
-   "change_pct": -0.48,
+   "price": 64391.65,
+   "change": -161.25,
+   "change_pct": -0.25,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-15",
-    "open": 64519.7,
-    "high": 64843.45,
-    "low": 63950.05,
-    "close": 64081.75,
-    "pattern": "Red candle",
-    "meaning": "A normal down day.",
-    "close_location_pct": 15.0
+    "date": "2026-12-14",
+    "open": 64640.45,
+    "high": 64682.6,
+    "low": 63899.45,
+    "close": 64391.65,
+    "pattern": "Spinning top",
+    "meaning": "Small body with long tails both sides (spinning top). The move is losing steam.",
+    "close_location_pct": 63.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 63140.8,
-   "ema50": 60665.29,
-   "sma200": 57033.61,
-   "rsi": 61.3,
-   "atr": 998.69,
-   "hv10": 11.5,
-   "hv20": 22.1,
+   "ema20": 63041.75,
+   "ema50": 60525.84,
+   "sma200": 57016.89,
+   "rsi": 63.8,
+   "atr": 1006.78,
+   "hv10": 12.3,
+   "hv20": 22.0,
    "levels": {
-    "R2": 65185.15,
-    "R1": 64633.45,
-    "P": 64291.75,
-    "S1": 63740.05,
-    "S2": 63398.35,
+    "R2": 65107.72,
+    "R1": 64749.68,
+    "P": 64324.57,
+    "S1": 63966.53,
+    "S2": 63541.41,
     "swing_high_20d": 65193.4,
-    "swing_low_20d": 61488.0
+    "swing_low_20d": 61213.2
    },
    "expected_range": [
-    63083.06,
-    65080.44
+    63384.86,
+    65398.43
    ],
    "next": {
     "bias": "neutral",
     "strength": "none",
-    "score": -0.5,
-    "plan": "No side is winning. Expect it to move between 63,740 (support) and 64,633 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "score": 1.5,
+    "plan": "No side is winning. Expect it to move between 63,967 (support) and 64,750 (resistance). Whichever side it closes outside of will likely decide the next move.",
     "invalidation": null,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Red candle. A normal down day.",
-     "It closed near the bottom of the day. Sellers were winning right till the end."
+     "Yesterday's candle shape: Spinning top. Small body with long tails both sides (spinning top). The move is losing steam."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 63,740 to 64,633.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 63,740 to 64,633 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 63,967 to 64,750.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 63,967 to 64,750 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
+    {
+     "d": "2026-10-30",
+     "o": 54907.1,
+     "h": 55068.5,
+     "l": 54580.75,
+     "c": 54686.95
+    },
     {
      "d": "2026-11-02",
      "o": 54837.2,
@@ -555,27 +561,20 @@
      "h": 64682.6,
      "l": 63899.45,
      "c": 64391.65
-    },
-    {
-     "d": "2026-12-15",
-     "o": 64519.7,
-     "h": 64843.45,
-     "l": 63950.05,
-     "c": 64081.75
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-08",
-    "to": "2026-12-15",
+    "from": "2025-12-05",
+    "to": "2026-12-14",
     "up_days_pct": 50,
-    "direction_calls": 106,
+    "direction_calls": 107,
     "direction_pct": 46,
     "by_bias": {
      "bullish": {
-      "calls": 58,
+      "calls": 59,
       "right": 26,
-      "pct": 45
+      "pct": 44
      },
      "bearish": {
       "calls": 48,
@@ -583,12 +582,12 @@
       "pct": 48
      },
      "neutral": {
-      "calls": 144,
-      "right": 61,
+      "calls": 143,
+      "right": 60,
       "pct": 42
      },
      "strong": {
-      "calls": 48,
+      "calls": 49,
       "right": 17,
       "pct": 35
      }
@@ -602,17 +601,17 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 14.24,
-   "change_pct": -4.84,
-   "week_pct": -1.28
+   "price": 14.97,
+   "change_pct": 0.81,
+   "week_pct": 0.07
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 82.34,
-   "change_pct": -2.88,
-   "week_pct": -9.27
+   "price": 81.9,
+   "change_pct": -3.4,
+   "week_pct": -9.75
   },
   {
    "symbol": "INR=X",
@@ -626,33 +625,33 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 105.92,
-   "change_pct": 0.0,
-   "week_pct": 1.13
+   "price": 105.8,
+   "change_pct": -0.12,
+   "week_pct": 1.01
   },
   {
    "symbol": "^TNX",
    "name": "US 10Y yield",
    "why": "When safe US bonds pay more (yields up), foreign investors find Indian stocks less attractive.",
-   "price": 4.86,
-   "change_pct": -0.04,
-   "week_pct": -2.94
+   "price": 4.84,
+   "change_pct": -0.41,
+   "week_pct": -3.3
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
    "why": "The main US market. It sets the mood for the next morning in India.",
-   "price": 6966.35,
-   "change_pct": -0.26,
-   "week_pct": -4.01
+   "price": 6893.46,
+   "change_pct": -1.3,
+   "week_pct": -5.01
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3715.2,
-   "change_pct": 0.69,
-   "week_pct": -2.16
+   "price": 3724.9,
+   "change_pct": 0.96,
+   "week_pct": -1.9
   }
  ],
  "fii_dii": {
@@ -788,6 +787,66 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "b8b599915868",
+   "title": "Oil Extends Decline as Crude Flows Hold Strength in Trading Lull",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/oil-extends-decline-as-crude-flows-hold-strength-in-trading-lull-11797366691531.html",
+   "summary": "Oil traded at a four-month low amid further signs of resilient crude flows through the Strait of Hormuz despite ongoing attacks on tankers.",
+   "published": "2026-12-16T02:01:31+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Cheaper crude helps India, which imports most of its oil, so oil marketing companies (OMCs) and airlines gain.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "23c6458318ff",
+   "title": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
+   "source": "Arab News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNUttTmZTU044MkIycXItQy1lcWFHNWxzR1UxbnhyRjZKR2h2WUdXeWQwSDViVWRvNXJFcjA2LXRGUFM0dVlsQ01WUlVTZ05odkRaOTlIS0c2VjlmN1FKdXlpUXE5UVBZZ0E0MkNlTnVhM2FvSW5GOEhpWUx0NmJxaE9zTnd6TlU1LVAwaWstdEVEWmJNMHZsaks3QlNlT2RxZWxHTzEwelRMOEhOZUxJNzlJRmlrN29KRVdvU0ZDSEpDamhm?oc=5",
+   "summary": "Iran taking concrete steps to break US blockade, top security official Rezaei says &nbsp;&nbsp; Arab News",
+   "published": "2026-12-16T01:50:06+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "A push to break the US blockade keeps Hormuz tense, so crude may rise, which hurts India's oil-importing firms.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "ba19014c44a4",
+   "title": "Fought Them Twice: Iran Opens New Battle Front Against U.S. With Big Offer To Americas Enemies",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWjU2N0tQZ1h0REFyVUxHWmdSMnZ2b3EtSGhmcko3c3RwMmtjM1hMSnlSNWFSY1JVNUluUHZHSUFxQ09KOUIyUV8wZl9fRU1mYWw4Rkp6dFAtMzNpaFNyeWNKa3UtQlN4REFQd05FVUllY3hJMjRndS1SZlVGYU40MWtFYW55RHoyU1VVVTg1bmNsaDZvd2pXMGUwQW9ic1BQUFVrQ2xURVZ5dzFDTFdtSUhOcXFWbklkeWNHWmpIanNlNG95ODdSdndlWVFwOVc5NlNGR3RrUHB5U1d1QkpDTGRfb2tnMlM2QTY1LTJiV0hxUF9fdWhNbms3SEw1a1Bqb2s00gGIAkFVX3lxTE1PSXphbXVoZ2ZOdnhiOWNBaEpVNzFhbFp2azFVQ0FaYTFQSnhMalVWYWxlb1ZSa0c2VXh4VS14UFdzcFVvRXZQNFU1SlRPSlhRUnRWdGItTEhlX1dEYnZQRE1iOW9aOG5KM3RHbVMwZkluaEp0SlZaTmFJX09nLU5GWXp5MnVLZzdKeTZRc0h4dktudWpVU1QzRWlwZm9uMnkyVUtwYm9ici1mWEJCS0hjX3JHSE5LMHA1MTVFUmxHeVg2V3Uyc0UxVUltNEdZZ19hWkktTWFFTmIzUDdjTzdzU0FZajNBZnNvbXptamFKS1AzTXpLRS1DSHFCd3kwaC1obXplRzJuMQ?oc=5",
+   "summary": "Fought Them Twice: Iran Opens New Battle Front Against U.S. With Big Offer To Americas Enemies &nbsp;&nbsp; The Times of India",
+   "published": "2026-12-16T01:00:01+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Iran escalation against the US can lift crude oil prices, and India imports most of its oil, so costs rise.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
   {
    "id": "fb4bc922d9ee",
    "title": "India’s “sustained comparative advantage” to remain even if U.S. changes base tariffs: Commerce Secretary",
@@ -1186,6 +1245,26 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-12-15T14:30:50.715325+05:30",
+   "tries": 1
+  },
+  {
+   "id": "fcbd6136c94b",
+   "title": "India-US Trade Deal Fails to Lift Sensex and Nifty Despite Tariff Relief and $500 Billion Trade Target",
+   "source": "Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWlheWJiODUwQXE4a0hoUV94aGZRRGJ5SkduN2I2OU1FbmtwUUZhZVUwYzNtenhfUGlCemZlWEJMWVNvT2RGWlJ3NmlqRE15NExUQXBCNE9fLWc2bUZVdE5qWVJIb1VhVXBXeG9JMGZ4NDdocmFVY3B5aXZfbVpzMUE1Y1ZFTl9fblVWcXUwTTVmYWZFR1JlZFFMS0QxNG9tTmZNVFhrZkNBSTA1ZGw2b2hwS0xkYk1McTZOZTJUTHlfTGx0QjMyd1BtenBadW1pY1JfVkV1MWRpdUNI?oc=5",
+   "summary": "India-US Trade Deal Fails to Lift Sensex and Nifty Despite Tariff Relief and $500 Billion Trade Target &nbsp;&nbsp; Kotak Neo",
+   "published": "2026-12-15T13:43:14+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "IT",
+    "Exporters",
+    "Auto"
+   ],
+   "why": "A US tariff cut for India and a $500 billion trade target can lift exporters and sentiment, though markets reacted cautiously.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
    "tries": 1
   },
   {
@@ -2438,6 +2517,200 @@
    "tries": 1
   },
   {
+   "id": "1b4a900bfefb",
+   "title": "Trump says he is \"proud\" of Iran war at G20, calls rising oil prices a \"small price to pay\"",
+   "source": "ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFJKNGU0QktheF95V3BGSWZBRjQ2N25INzQwOWdIc2Z4anR1WFZjZzVUNUdQc3JTbXM2YnJHdDJPOW9sUVBmcHdyZUNsRmtjb1l6UjNQV1NncmxHOEtLUnBrMXJLaDZsamR4U1FxRC1aV3V6a09FczlsSWRIU05UQWYzMkQ1TmdUdHlob0lmalVaODRfRGc2OHBlZWRfSnZVcXItZHpucE50THFWMmNFM3czeW4yYmJSNnhCVTVvNkV1R0IxN0JleFZMOU1hd1ZUN3ow?oc=5",
+   "summary": "Trump says he is \"proud\" of Iran war at G20, calls rising oil prices a \"small price to pay\" &nbsp;&nbsp; ANI News",
+   "published": "2026-12-16T01:17:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Trump calling higher oil prices a small price to pay signals no quick end to the war, keeping crude costs elevated for India.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "9e1744eb85d0",
+   "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive-11797362406851.html",
+   "summary": "GLOBAL-PRECIOUS/ (UPDATE 8):PRECIOUS-Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+   "published": "2026-12-16T00:50:06+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "Metals"
+   ],
+   "why": "Bets on higher US interest rates can strengthen the dollar and push foreign investors away from Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "bf974002d20a",
+   "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5",
+   "summary": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year &nbsp;&nbsp; WSJ",
+   "published": "2026-12-16T00:05:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "NBFCs",
+    "IT"
+   ],
+   "why": "A Fed official signalling further tightening next year can strengthen the dollar and tighten global money, weighing on Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "603d11f5b247",
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
+   "summary": "New York Fed President Williams points to more rate hikes, cites AI's impact &nbsp;&nbsp; CNBC",
+   "published": "2026-12-15T23:45:05+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "NBFCs",
+    "IT"
+   ],
+   "why": "Talk of more US rate hikes can pull foreign investors out of emerging markets like India, pressuring stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "e7ab20fff2f5",
+   "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+   "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&amp;P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised forecasts signal a more cautious outlook for US equitie",
+   "published": "2026-12-15T23:07:25+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "why": "Cuts to US market targets signal caution among global investors, which can pull foreign money out of Indian stocks too.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "a05cf4f6ba64",
+   "title": "Four Days In, Hegseth, Caine Say U.S. Making Decisive Progress in Iran",
+   "source": "U.S. Department of War (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkw2SHRJTlNiOVF4VmZHTEliOGNLUUIzZDF6QXRsSFhhcnRMQlAtQVl0RWNOQUt2VFFrMzg0Mk9ZbzFXY2hTOGZlWV9XbFdyV3FPN0t2MjlUUThpRFhaeFN6a1Z6NmNGajlwMzlQOTJtMzc2aFgxWk9JWnRFaExKblF6cUJFekNVai0wYXhTamNUaE9oOFpSQ3MzZ3hHMTlmb0xQUDBVTWJtTUtuVXRMd25XcnZfZnBzUTVqQzRrZ0FrZDZ0STdIdw?oc=5",
+   "summary": "Four Days In, Hegseth, Caine Say U.S. Making Decisive Progress in Iran &nbsp;&nbsp; U.S. Department of War (.gov)",
+   "published": "2026-12-15T22:36:59+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "Defence",
+    "OMCs"
+   ],
+   "why": "US claims of progress in Iran could ease oil fears, but the military outcome is still uncertain for markets.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "af0299032290",
+   "title": "25% Is The New Control Line: RBI's Draft NBFC Ownership Rules And What Investors, Trusts And Family Promoters Must Re-Diligence",
+   "source": "Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZktMMTBUeHpOaGFpbHpMRXNuRVRvYUhPelRudG9PY1VjOC1OYzZFVU5mUGFCY3pLTFI5MFFxS0xXQ1A2MjhGckdUTjlMaEZsSnFYd0NJZm83OENMZkFWUmJ5TE1rUHd0Wmxod29BQUhsMnNzdTYyWndQMzFFWnlUbUJXOFhoaGVHMC1RMk1LLUtqMzA4eU9tV0dkWUFOWjU3NXNCbzljSWhFUVV0ODFOUWtSLWx6aVJyMi1BV1Fydzd3aEwwYzUwSzZOcVdvdmZIdExoOGpzbENtNmhIQkE5WVh2Umg2NEh5Y2JZcDVQRlMzOGlJMzhkWDM3c2NMM3ExMUhVNGVyV1BaNDVaNXhaV1BYbUlia3RpdnEtbA?oc=5",
+   "summary": "25% Is The New Control Line: RBI's Draft NBFC Ownership Rules And What Investors, Trusts And Family Promoters Must Re-Diligence &nbsp;&nbsp; Legal 500",
+   "published": "2026-12-15T22:33:11+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "NBFCs",
+    "Banks"
+   ],
+   "why": "A draft RBI rule on ownership limits for lenders could change deal terms for non-bank lenders (NBFCs) and their promoters.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "fb46e70a1451",
+   "title": "Brent Crude Slides on Oversupply Concerns for 2027",
+   "source": "NewzTodays",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzNsYlZtclhiblh1MFZuaVVrUTBZbzIxZ1QyeU83bEpJMy1ZYW5OQWZOMThSdVF3czZLTUVVNlkwYWlTSnNJcWhvV1BFdWhmUmtrTjFFajdXaWtRNVY4T2pycjNGWTVCNzYtdVpNVm1OLXFDek91b3lYalRSZzhmRA?oc=5",
+   "summary": "Brent Crude Slides on Oversupply Concerns for 2027 &nbsp;&nbsp; NewzTodays",
+   "published": "2026-12-15T22:10:17+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Cheaper oil helps India, which imports most of its crude, so oil marketing companies (OMCs) and airlines gain.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "11b02eccc199",
+   "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html",
+   "summary": "Oracle shares rose about 11% after the company beat quarterly earnings and revenue estimates and issued strong guidance. Cloud infrastructure revenue more than doubled to $10 billion, while future contracted revenue reached $638 billion.",
+   "published": "2026-12-15T22:07:51+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "IT"
+   ],
+   "why": "Strong US tech results lift global tech sentiment, which can give Indian IT stocks a small boost.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
+   "id": "66498ef1936f",
+   "title": "India-EU FTA: Can textile, IT, pharma and chemical stocks emerge as big gainers from landmark trade agreement? Analysis",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/indiaeu-fta-can-textile-it-pharma-and-chemical-stocks-emerge-as-big-gainers-from-landmark-trade-agreement-analysis-11797346457865.html",
+   "summary": "After nearly two decades of negotiations, India and the EU finalised a landmark trade agreement expected to take effect in 2027. It aims to expand trade between the partners, boost Indian exports and gradually reduce Indian tariffs on European products, including cars, machinery and pharmaceuticals.",
+   "published": "2026-12-15T21:12:27+05:30",
+   "impact": "medium",
+   "direction": "bullish",
+   "sectors": [
+    "Textiles",
+    "IT",
+    "Pharma"
+   ],
+   "why": "A new India-EU trade deal can boost exporters in textiles, IT and pharma once it takes effect in 2027.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
    "id": "fbe4920ad5cf",
    "title": "India and EU fail to conclude investment pact ahead of trade deal signing in Brussels",
    "source": "ET Economy",
@@ -2788,6 +3061,25 @@
    "tries": 1
   },
   {
+   "id": "69a10dd20f92",
+   "title": "Morning Brief: Oracle's Q2 Earnings Beat Estimates; China Signals Bigger Fiscal Stimulus in 2027 as Domestic Activity Loses Momentum; Focus on G20",
+   "source": "www.christophe-barraud.com",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeXA2UDBHUlpaMTMxS1RIVy1jVnN0NjdwWi1jVGZRc09LOGEtTEoyM21LbDVkYzg3QWpKY0NfV3B4S1U2NVpkVF9QZ3lGWmJGREVhdXNwTzRqQ2lkcHZZMUdhSktsQ3ppNXp0OFJTZkZjWUk3WndIQmtJZy1Hc1F3S1o2YUdBY005cHlvNU1kWENyLXM3MXd2MnJUUmtNM3pPX2JuejhqS2dXazFxVk90VEpkdE13WUFweTAyMk1wZV9BbmQzUkVKandFMHdpcHdwQlo3TW9CSUdqcmU2R0pLd21nY2xERFFnRExwdkdpU3BiWVRqWUJJWFVaclFGYmJsTDZJSl95M2ZGQQ?oc=5",
+   "summary": "Morning Brief: Oracle's Q2 Earnings Beat Estimates; China Signals Bigger Fiscal Stimulus in 2027 as Domestic Activity Loses Momentum; Focus on G20 &nbsp;&nbsp; www.christophe-barraud.com",
+   "published": "2026-12-15T14:31:14+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "Metals",
+    "IT"
+   ],
+   "why": "Bigger China stimulus can lift demand for metals, while Oracle's strong results may lift global tech sentiment (IT) in India.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T03:44:01.606785+05:30",
+   "tries": 1
+  },
+  {
    "id": "a6a1322b9b09",
    "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
    "source": "ET Markets",
@@ -2880,296 +3172,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-15T14:10:39.142508+05:30",
    "tries": 1
-  },
-  {
-   "id": "fbec29f754b2",
-   "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
-   "source": "The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVhib0owVnFHQmYwMHFNRDNibUhkelRUVGlnNnV4ZGxSWVhIcDNEaFlwQTNCUGRPV3FFeGNwekpaYkdZeUd5NE1YQWhYM0tPWjdsYWpfVmh5ejdoV2oyY0kyT0F4c2JFNEdaY0pZcXNlcHVOSFdBbEREdFZ2MzRhc1QzSklpajVNRVRONlphVXdUaTA5aFRRWHFzY2RKeTR5c0s3U0hlQ3NDb3UwN1JLVE5pa2dhVVd1M05ZSldGcHlucjhxSmRFMFVOaG5Lbjh1cE1JVGtNRGR3NHpiT2ZkbzJ5SkZzcE1DMEVPT1VR0gH0AUFVX3lxTE9JdVptWFZLMTRsQkxDWndtdUtTczdZXzZDclYtMTl2VlpLLW5wV1BROVBrUVp6QUlLeVgxRFJrQmc1TW9OXzJpY3hfeGxWdlpVNEJLMXJnZWN2NEE3aHRnNmNXVktBbi1jOTNyRDJuRDRPN0ljdFRHLXZjWDZwTWZXUmlLc1ctRkNjQm5iUElrcS1tQzAtRXRoSjVyVkVOYWRqLXJQVWFmX2RnaXVvcklHcDU3VU1KeGxYMU1lUUE2REtSaFB2OEFNSWFacWVfSkdzUkg0NlVzcWItUUxWWXJFUkhJVTNpQVQ3UVRtNG9ORzNDQlI?oc=5",
-   "summary": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February &nbsp;&nbsp; The Hindu",
-   "published": "2026-12-15T12:52:08+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "IT",
-    "Exports",
-    "Textiles"
-   ],
-   "why": "A India-US trade deal moving forward could ease export worries, but tariff rates are still unsettled, so the effect is uncertain.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T13:00:49.263227+05:30",
-   "tries": 1
-  },
-  {
-   "id": "c72360ed5dde",
-   "title": "Pernod Ricard India plans up to $1 billion IPO, may file papers this month",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/ipo/pernod-ricard-india-plans-up-to-1-billion-ipo-may-file-papers-this-month-126121500472_1.html",
-   "summary": "The proposed offering is expected to comprise only existing shares sold by French parent Pernod Ricard SA, with Kotak Mahindra Capital, Goldman Sachs and other banks advising on the deal",
-   "published": "2026-12-15T12:18:24+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Consumer",
-    "Alcohol"
-   ],
-   "why": "A $1 billion IPO from Pernod Ricard India may absorb investor cash and adds a large new listing to watch.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T12:31:04.578700+05:30",
-   "tries": 1
-  },
-  {
-   "id": "b1faf795fa2f",
-   "title": "India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS1Y0QWQ3cEtKcFRZc2NVOGw0eWE0QV9zbENqTlltUFJxUy0wajZvUFBaVXJPYzJmRFFnM0twNXFXQzE4U3cyUXU4THRKRk5mTC15MzNUZGhObF9oS2xOOGF4NmVJWVFzRzJjb3JZZ1ZyQUlIM3NZWVJGZlFtTWdRTlllWUFpRzNUbHAtTUtUQ1ZPbnUyUHNaczdodm9ZNXVLcHFCbmRCMTZ1U0hfTGQwNjlTSUdlS3dRSUIyUlBZdWdxQWdCZVhsbVhZZG1DYmPSAdQBQVVfeXFMTXVEbzN6SHV2YURKZzFVSTNYbFdRaUVQbFBEdkp1Y1Z6SGdkbi1vQlh2NkNLM3h6ZjMxY2R5eXgyUjQzU0xUVzlqQ1RSNFF5U1hKblVjbmlpV1hHaDNKZHZvSnF3NUVNeDUzenBlclEzWlB4OVA2Y18xZWFFOEo2SVhuRXNXZEYwby1JWGxMLS1IMENYUjVzQVVtOExGb3BDeFc4N1pFMzJqOHRxLW5xNlh5alQxRHdtYzBVNFpVdHhpV1dBeWgxb0N0OEpyZTl0dkwwS3k?oc=5",
-   "summary": "India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know &nbsp;&nbsp; Livemint",
-   "published": "2026-12-15T12:10:32+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Textiles",
-    "Pharma",
-    "Auto Components"
-   ],
-   "why": "Lower US tariffs on Indian goods can help exporters' margins and sentiment, though the deal is already known.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T12:40:39.111664+05:30",
-   "tries": 1
-  },
-  {
-   "id": "49947df56d72",
-   "title": "Markets await finer details of India-US trade deal: Nilesh Shah, Kotak AMC",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/markets-await-finer-details-of-india-us-trade-deal-nilesh-shah-kotak-amc-126121500454_1.html",
-   "summary": "The longer-term thing, which I think the market will watch out for, is whether the Indian entrepreneur will divert exports from other countries to the US to take advantage of this trade deal, he said.",
-   "published": "2026-12-15T12:07:47+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Exporters",
-    "IT",
-    "Textiles"
-   ],
-   "why": "A major India-US trade deal could help exporters, but investors are waiting for details before reacting, so the effect is uncertain.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T12:31:04.578700+05:30",
-   "tries": 1
-  },
-  {
-   "id": "442867adf1f8",
-   "title": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1NEMDJlZzRaRDZsS2xOYmJyX01PYXJBVmYxZC10Q2RzSVNycERUUVg1U2l6UUZEbVZiNWtGRnFENnRaSHJaSy1Nck9DTG5PYlRXeTVRTURMMXFPVlAtU1k5YUZTWk1JWTN6Z2pWNnM5T1o2OFNYalhsSmEtcHBkaFlpSHl3cno5SHZMM0xZVllRNm4ybzdaakQxcVl4ckprYkhMRXlDNDJ0VjZ6cE9xaw?oc=5",
-   "summary": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-15T12:03:25+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "NBFCs"
-   ],
-   "why": "Sticky inflation means the RBI may keep rates high for longer, which can pressure rate-sensitive stocks and the rupee.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T12:40:39.111664+05:30",
-   "tries": 1
-  },
-  {
-   "id": "469d9311facd",
-   "title": "Can Oracle's AI boom sustain its strong revenue growth?",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
-   "summary": "Oracle posts strong Q2 FY27 results, driven by an 80% jump in cloud revenue and robust AI infrastructure demand, while reaffirming its aggressive investment plans and long-term revenue targets.",
-   "published": "2026-12-15T11:15:40+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "IT"
-   ],
-   "why": "Strong US AI spending by Oracle can lift global tech sentiment, which may affect Indian IT stocks like TCS and Infosys.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T11:50:42.844554+05:30",
-   "tries": 1
-  },
-  {
-   "id": "d12480cfc977",
-   "title": "India-US trade deal: GTRI flags concerns over tariffs, import commitments",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMExDbDJvRjl6UVdzYWQ4ZndpbVMyWm4wWHNVODYxYUVsc01BSkRQLTUzV3JOTGF3azB5dF9ra3lwaWl0d0JsMFBCUHpGNG5nZmtwbkdlYmdjajhQR05QZkNDbTE5N3d6bGVEZjZMMnd2M3Y3NkY5aFJxc1Y2elFoQXVNQndJSjFpb2V5TEJCNnVGWThNUnItQUVJQW1oczZheHRnM3F5dmltcHhVcm1EcXNUSkRhWm5vckRuenlBQlVHSGtLVndfcGw1RHFKemlVN3fSAdcBQVVfeXFMTVVqZS1pS0tCZzhTN1ZSNDZ5Zkt2WWk0ajBRbnpFbjNpQWY3a21FMWpoVzY5UFBOODNEM0M1YkVqcWdKQ3pZN1c1Q05IMzFIVktqNUtDNUlCbGpNX0d4ZXJIem5oNXlFc19McXFaX3A0d25jUnFLLS1CTGRWNmlvbnJzVHVlQ3hZd1JUdnJlNUE2NE03cUFEcWJDVGFnb2lOWTZjRllWTkJFck9YVS14Vk91YVFXYWxKVnBNSExuSDdUaVVIZ2ZrZ0NwSXFkcnlvZ0gxcE0wNWM?oc=5",
-   "summary": "India-US trade deal: GTRI flags concerns over tariffs, import commitments &nbsp;&nbsp; Business Standard",
-   "published": "2026-12-15T10:39:00+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Exporters",
-    "IT",
-    "Auto"
-   ],
-   "why": "Tariff and import concerns in the India-US trade deal could affect exporters, though this is an analysis rather than a new policy change.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T11:00:49.609158+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6a49c01319b3",
-   "title": "Missed An EMI? RBI’s New Rules Could Change When You Are Labelled A Wilful Defaulter",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVdNRWlrUFF3NlF5cG5EY1VlR1pmVUYxZF95dTk5aDlxUmhKQVRVam93angtQkpGcXNnc0tqRTg1VUo5VkdoVVNmVGx0NEpBNHY0SHNYaUkwR1VKSGkxaTQ4a0ZoTHlfYmhvSkliTjlqdEN5WUhaaXNrM2ZLZ1I3NlZEZVh6dmdlRTJ4aG5kWjQxMng4Nkc3UzRFQmM4M1VucHEyUEJGbmdOak1tNk02UDNwa08wU1AtLURKbDJfMk5mdE5jTVN2VGI1dXJicGJfMFHSAdoBQVVfeXFMUGdMMWU5WXlPZmctSkoxSGR1R0c1TjFrUXhXT2d0QnkyM3lsVEpndlA5d0ZHMWR0NmdDMzB6eE9hRU9JWGhJMXZNLWFScWM4d1JHWGFGODRYM1NDMm41VFZaNWdGc2dPRGpaazJManZnVXVuXzNiWU5wUTNUWUQ3VEx3dTNsaFE3VVprYXVLclBMZVlKc0J1Zm9RVXViMWtpandkLUl6M0RFaDBxaHRUd0FiQWJtYkFkYnhCSEdpX1IwbnE3eV9DVjgxTW5wWUNTeDRLQW5JWHNKQWc?oc=5",
-   "summary": "Missed An EMI? RBI’s New Rules Could Change When You Are Labelled A Wilful Defaulter &nbsp;&nbsp; NDTV Profit",
-   "published": "2026-12-15T10:35:18+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Banks",
-    "NBFCs"
-   ],
-   "why": "New RBI rules on wilful defaulters change how lenders classify borrowers, affecting bank and NBFC recovery and risk.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T11:10:42.669163+05:30",
-   "tries": 1
-  },
-  {
-   "id": "8182ad981ad6",
-   "title": "India-US trade deal may remove uncertainty in markets, lift FPI sentiment",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-may-remove-uncertainty-pave-th-eway-for-fii-inflows-11797308282286.html",
-   "summary": "Indiam stock markets have already factored in the possibility of a deal, and investors will now focus on which sectors stand to gain and which could lose,",
-   "published": "2026-12-15T10:33:52+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Banks",
-    "IT",
-    "Autos"
-   ],
-   "why": "A trade deal with the US could lower uncertainty, so foreign investors (FPIs) may buy Indian shares again, though markets may have priced much of it in.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T10:40:38.580196+05:30",
-   "tries": 1
-  },
-  {
-   "id": "a8b9b7cfd8f5",
-   "title": "India-US trade deal allows both sides to revise tariffs if concessions change",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObWpRbnFsTWQ5S09VajE4WHhhd3l4Uk5ITW5qOGtXeTFXWVFyVUIyYjg0TTZEbW9JaVpZN1R2YVhBZ1ZidnJMUjFDR05LRXpUZmV0M3Q2eHBNLUpuT0J5VjljOEQyRDJ4Wm41QTdKcElod0Z5dnNDMm9iR2x5LWJVellicjZILUh2ejlQelRGZGk1WW5vRlFmSzgyaUxMYmFJWW1WQXlMbkFRanhpSVBvQWl6XzB2SFF1UVFEaE9XOHZybzVKeDhoOC12TGlSZjdWaTE5RHNraUxrNlNHRW8wU2cyUGpxRUdCQmNoUG1HVTZRcTNlTVHSAfsBQVVfeXFMT2xwcWNpYThIZnNENjBlalB1bGctS3g2eXFvYVcyWm9EbnQxQkZYUHlKcWV0SjMwVmIwTHplZDNaX3owX3N4dlFpY2FvTzN1bGJEZmZvTE43dEt2amhVbXRmNDNEWG5nYXZ6YUd5QllPZE8zQW94N0ZEQlFGVzJ0Qkg2VWt0RHhKVEFHNXVkMHgyY2NWNXR6Q0xMWFVrWkQ5V0MyYU9YaktTV01BQ19FY0JpTjloNWJuSnBqTVZlV2xVZjVCdVNkZ1BtT0ZMN3dEVkVacGgzbGphNVh5REJUdmpPTzRmbTk1R0NWa0drSWlZbGdKYm16NlRReTA?oc=5",
-   "summary": "India-US trade deal allows both sides to revise tariffs if concessions change &nbsp;&nbsp; The Times of India",
-   "published": "2026-12-15T10:32:00+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Textiles",
-    "IT",
-    "Auto"
-   ],
-   "why": "A trade deal that lets both sides revise tariffs gives India some certainty on US trade terms, which can support exporters.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T13:50:35.836471+05:30",
-   "tries": 1
-  },
-  {
-   "id": "4e5088a09bce",
-   "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
-   "source": "Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY215eExOZW5JMjQxZHFDYWVaeGtzd1hyMGt3RFBhUW9vZHZDNVFYM0hVTnd5NGhOeVdEV0JLYi1ZNmQ2Qk9oSFlBSi0tNDQxYWpkclBRVjl6anNtbEZHdnRFVDNsWVZSVUN2bG10cHV3Vlhwdi1ySHBld2ZVOVZobURxVHVhWUxHTXZ1NjBSdTNSRTBUSEJmWWQxNEtMR3VRUmVuT0tzUHpqSFBaQmZkbjVPV2tpcnFQRVVoOEYyZldwUG0xbW1CQ09samx1SnpPSG1yckJMNFNxdw?oc=5",
-   "summary": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends &nbsp;&nbsp; Deccan Herald",
-   "published": "2026-12-15T10:31:45+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "Consumer"
-   ],
-   "why": "Higher domestic inflation may keep the RBI from cutting rates soon, which can weigh on banks and rate-sensitive stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T11:00:49.609158+05:30",
-   "tries": 1
-  },
-  {
-   "id": "55b91550646a",
-   "title": "KOSPI leads Asian stocks lower as AI worries and Fed rate hike bets weigh",
-   "source": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX0FwRkN5NFF1Y3RlNS1VN1lEbF9lTkRKbmhSTXF6ZnpscllWcVJoQUpScHRYQlN6UGdRdWwyekVHMm56ajA0cDk5Nl9RZkRCdVhQUWFkTW1rYXItZVZUR2I3Tm56QldQOGtCMDFaR2ltV1lwU1ktWG9xNHJQX0g5Wk5WanJtSzBWc1JLUzF5R2J6R1NvVWxHUGttempBLWxZaXh2LVA0VHF2WU9JeGZQUmtFdE9ydkh6ZERqX1N6NE8zTm9tTksxVWVrR3JGVFJLMnZ2MjNqZUVJU2w4?oc=5",
-   "summary": "KOSPI leads Asian stocks lower as AI worries and Fed rate hike bets weigh &nbsp;&nbsp; www.tmgm.com",
-   "published": "2026-12-15T10:26:07+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "IT",
-    "Banks"
-   ],
-   "why": "Fears of US rate hikes and AI worries are dragging Asian markets down, which can spill over into Indian stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T11:10:42.669163+05:30",
-   "tries": 1
-  },
-  {
-   "id": "2a8d16cf2e05",
-   "title": "Trade pact allows India, US to rebalance tariffs if...",
-   "source": "Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS1FYRXdGY0hkUkQ4ajZmSTZpbG4wMnUtcUNKUm55QnMzX0hEWTJGMzJ3SHp2aGcyUlBGWEgzenlMNDdDbnBvejM1bUp4clU0cXZKTFlMZDZEbVRzX3BNcnROUWtCLTY2UkkyazdMRDFCa3d4TkJ3WERXMm5sWFlockppVzFWNEJkdHNOT1NmQ0Q2VVNDQ01naXd3V2hqb1pqVXJTeGQxX1hyVlBCUGFiMU1FTDYybGNvYWZRVGFKNDRmLXZSU3FjcEdtUS1Gc0tvLUpV?oc=5",
-   "summary": "Trade pact allows India, US to rebalance tariffs if... &nbsp;&nbsp; Rediff.com",
-   "published": "2026-12-15T10:17:36+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Exporters",
-    "IT"
-   ],
-   "why": "Tariffs can be rebalanced under the India-US pact, which adds flexibility for Indian exporters if it is used.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T10:20:45.485599+05:30",
-   "tries": 1
-  },
-  {
-   "id": "c975e5df6c53",
-   "title": "Vietnam, India reach trade deals with US; Hanoi to scrap tariffs on US chemicals",
-   "source": "ICIS",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXN0ektJMG5qeGV6YkN0Y3gzSl9fVXhVM0VtLWJiODk0OTZ0X0N2WHBudmVDRkFkeExiMGtlY2JLeDl5Y28yU0NtMFN0dkhteE4wUk1LRERhWEd1VHppTEtqTUNVeW1HeGZMUndIbDR6ckR2Q0RTN3o5WDVFaHlIZ0t2MmpvalpTYjdLd1k2RWtFWmdhSkR1dk1UQmt2Q3NCR3RnNUJoWDNRNzRKNFZ3a21JdHZIRDVzZXJOSFJTYmRCMTExMzctOHV4b2xCNF9kVXlVUUNPT0NvUQ?oc=5",
-   "summary": "Vietnam, India reach trade deals with US; Hanoi to scrap tariffs on US chemicals &nbsp;&nbsp; ICIS",
-   "published": "2026-12-15T10:09:03+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Chemicals",
-    "Textiles"
-   ],
-   "why": "Vietnam's US trade deal adds to the wider tariff easing that can help Asian exporters, including India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T10:20:45.485599+05:30",
-   "tries": 1
-  },
-  {
-   "id": "5630a2180a16",
-   "title": "Asian stocks slide on AI concerns and Fed rate hike bets, KOSPI leads losses",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGs3MHBWbzJzWlBON1RmbVFPa3h3UE1CcG1CSUhiX2NTOG5Zem9kSEFQRmVRbG1zTGdXV1dmX1ROcUpvYjU5Y1V2dEhESl92YXcwcDJ0Tmxqa1ZDdl8weFNleS0tbG82eTRZZG9NTG1idURwenIwMEl3TldLa2plMm0wY1UtQTdQcm1raVJxamVGSFJGUFZlLW1EbXl6SG5DYTBySmEteDZLdjRhZjdRTjVOM01tdjRZNnc?oc=5",
-   "summary": "Asian stocks slide on AI concerns and Fed rate hike bets, KOSPI leads losses &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-15T09:51:36+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "IT",
-    "Banks"
-   ],
-   "why": "Asian stock losses on AI worries and Fed rate hike bets can spill over to Indian markets on the next session.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-15T10:20:45.485599+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3177,7 +3179,7 @@
    "spot": 25900.6,
    "expiry": "15-Dec-2026",
    "expiry_date": "2026-12-15",
-   "days_to_expiry": 0,
+   "days_to_expiry": -1,
    "expiries": [
     "15-Dec-2026",
     "22-Dec-2026",
@@ -3475,323 +3477,11 @@
      }
     ]
    },
-   "as_of": "2026-12-15T20:50:36.586509+05:30",
+   "as_of": "2026-12-16T03:44:01.606785+05:30",
    "pcr_today": [
     {
-     "d": "2026-12-15",
-     "t": "11:10",
-     "pcr": 0.6,
-     "spot": 25847.25,
-     "straddle": 108.65,
-     "atm": 25850.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:20",
-     "pcr": 0.63,
-     "spot": 25888.85,
-     "straddle": 107.4,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:30",
-     "pcr": 0.66,
-     "spot": 25895.0,
-     "straddle": 105.75,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:40",
-     "pcr": 0.68,
-     "spot": 25898.85,
-     "straddle": 103.05,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:50",
-     "pcr": 0.69,
-     "spot": 25883.05,
-     "straddle": 98.75,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:00",
-     "pcr": 0.68,
-     "spot": 25886.1,
-     "straddle": 93.8,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:10",
-     "pcr": 0.69,
-     "spot": 25883.4,
-     "straddle": 88.8,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:20",
-     "pcr": 0.68,
-     "spot": 25913.6,
-     "straddle": 84.8,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:31",
-     "pcr": 0.72,
-     "spot": 25924.45,
-     "straddle": 85.6,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:40",
-     "pcr": 0.78,
-     "spot": 25945.45,
-     "straddle": 78.35,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:50",
-     "pcr": 0.77,
-     "spot": 25958.8,
-     "straddle": 74.8,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:10",
-     "pcr": 0.79,
-     "spot": 25952.65,
-     "straddle": 69.05,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:20",
-     "pcr": 0.9,
-     "spot": 25996.85,
-     "straddle": 74.5,
-     "atm": 26000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:30",
-     "pcr": 0.93,
-     "spot": 25976.15,
-     "straddle": 66.8,
-     "atm": 26000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:40",
-     "pcr": 0.91,
-     "spot": 25979.65,
-     "straddle": 63.5,
-     "atm": 26000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:50",
-     "pcr": 0.88,
-     "spot": 25956.7,
-     "straddle": 54.1,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:00",
-     "pcr": 0.86,
-     "spot": 25967.1,
-     "straddle": 50.85,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:10",
-     "pcr": 0.84,
-     "spot": 25963.5,
-     "straddle": 44.55,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:20",
-     "pcr": 0.82,
-     "spot": 25936.25,
-     "straddle": 41.15,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:30",
-     "pcr": 0.84,
-     "spot": 25941.95,
-     "straddle": 36.0,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:40",
-     "pcr": 0.85,
-     "spot": 25939.7,
-     "straddle": 30.2,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:50",
-     "pcr": 0.86,
-     "spot": 25938.3,
-     "straddle": 27.55,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:00",
-     "pcr": 0.84,
-     "spot": 25921.9,
-     "straddle": 31.2,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:10",
-     "pcr": 0.86,
-     "spot": 25894.2,
-     "straddle": 15.4,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:20",
-     "pcr": 0.86,
-     "spot": 25930.7,
-     "straddle": 28.05,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:30",
-     "pcr": 0.82,
-     "spot": 25939.65,
-     "straddle": 30.55,
-     "atm": 25950.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:40",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:50",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "16:22",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "17:28",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:10",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:20",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:30",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:40",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:50",
-     "pcr": 0.82,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:00",
-     "pcr": 0.81,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:10",
-     "pcr": 0.81,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:20",
-     "pcr": 0.81,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:30",
-     "pcr": 0.81,
-     "spot": 25900.6,
-     "straddle": 19.55,
-     "atm": 25900.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:50",
+     "d": "2026-12-16",
+     "t": "03:44",
      "pcr": 0.81,
      "spot": 25900.6,
      "straddle": 19.55,
@@ -3803,7 +3493,7 @@
    "spot": 64081.75,
    "expiry": "29-Dec-2026",
    "expiry_date": "2026-12-29",
-   "days_to_expiry": 14,
+   "days_to_expiry": 13,
    "expiries": [
     "29-Dec-2026",
     "25-Jan-2027",
@@ -4052,372 +3742,60 @@
      {
       "k": 65900.0,
       "ltp": 289.5,
-      "p_otm": 80.0,
+      "p_otm": 80.9,
       "oi": 1660.0,
       "dist": 1818.0,
       "target": 80
      },
      {
-      "k": 66400.0,
-      "ltp": 196.55,
-      "p_otm": 85.6,
-      "oi": 2132.0,
-      "dist": 2318.0,
+      "k": 66300.0,
+      "ltp": 213.05,
+      "p_otm": 85.4,
+      "oi": 1712.0,
+      "dist": 2218.0,
       "target": 85
      },
      {
-      "k": 67000.0,
-      "ltp": 122.75,
+      "k": 66900.0,
+      "ltp": 134.6,
       "p_otm": 90.5,
-      "oi": 28322.0,
-      "dist": 2918.0,
+      "oi": 1207.0,
+      "dist": 2818.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 62300.0,
-      "ltp": 185.6,
-      "p_otm": 80.4,
-      "oi": 868.0,
-      "dist": 1782.0,
+      "k": 62400.0,
+      "ltp": 201.0,
+      "p_otm": 80.0,
+      "oi": 920.0,
+      "dist": 1682.0,
       "target": 80
      },
      {
-      "k": 61800.0,
-      "ltp": 127.0,
-      "p_otm": 85.7,
-      "oi": 2596.0,
-      "dist": 2282.0,
+      "k": 61900.0,
+      "ltp": 139.35,
+      "p_otm": 85.5,
+      "oi": 931.0,
+      "dist": 2182.0,
       "target": 85
      },
      {
-      "k": 61200.0,
-      "ltp": 81.6,
-      "p_otm": 90.3,
-      "oi": 1900.0,
-      "dist": 2882.0,
+      "k": 61300.0,
+      "ltp": 89.9,
+      "p_otm": 90.4,
+      "oi": 768.0,
+      "dist": 2782.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-15T20:50:36.586509+05:30",
+   "as_of": "2026-12-16T03:44:01.606785+05:30",
    "pcr_today": [
     {
-     "d": "2026-12-15",
-     "t": "11:10",
-     "pcr": 0.84,
-     "spot": 64018.35,
-     "straddle": 1729.4,
-     "atm": 64000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:20",
-     "pcr": 0.83,
-     "spot": 64145.55,
-     "straddle": 1718.1,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:30",
-     "pcr": 0.83,
-     "spot": 64107.95,
-     "straddle": 1717.2,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:40",
-     "pcr": 0.83,
-     "spot": 64098.65,
-     "straddle": 1708.65,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "11:50",
-     "pcr": 0.83,
-     "spot": 63959.3,
-     "straddle": 1712.7,
-     "atm": 64000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:00",
-     "pcr": 0.82,
-     "spot": 64031.0,
-     "straddle": 1713.0,
-     "atm": 64000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:10",
-     "pcr": 0.82,
-     "spot": 64036.3,
-     "straddle": 1707.85,
-     "atm": 64000.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:20",
-     "pcr": 0.82,
-     "spot": 64090.7,
-     "straddle": 1695.6,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:31",
-     "pcr": 0.82,
-     "spot": 64142.35,
-     "straddle": 1701.25,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:40",
-     "pcr": 0.82,
-     "spot": 64211.7,
-     "straddle": 1678.15,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "12:50",
-     "pcr": 0.82,
-     "spot": 64260.4,
-     "straddle": 1670.15,
-     "atm": 64300.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:10",
-     "pcr": 0.83,
-     "spot": 64199.05,
-     "straddle": 1659.55,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:20",
-     "pcr": 0.83,
-     "spot": 64297.2,
-     "straddle": 1666.45,
-     "atm": 64300.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:30",
-     "pcr": 0.83,
-     "spot": 64209.25,
-     "straddle": 1655.45,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:40",
-     "pcr": 0.83,
-     "spot": 64264.25,
-     "straddle": 1657.5,
-     "atm": 64300.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "13:50",
-     "pcr": 0.84,
-     "spot": 64235.05,
-     "straddle": 1663.25,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:00",
-     "pcr": 0.84,
-     "spot": 64269.75,
-     "straddle": 1659.0,
-     "atm": 64300.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:10",
-     "pcr": 0.84,
-     "spot": 64263.35,
-     "straddle": 1655.5,
-     "atm": 64300.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:20",
-     "pcr": 0.84,
-     "spot": 64194.5,
-     "straddle": 1665.25,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:30",
-     "pcr": 0.84,
-     "spot": 64224.25,
-     "straddle": 1653.2,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:40",
-     "pcr": 0.84,
-     "spot": 64179.35,
-     "straddle": 1651.1,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "14:50",
-     "pcr": 0.84,
-     "spot": 64201.9,
-     "straddle": 1651.95,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:00",
-     "pcr": 0.84,
-     "spot": 64214.3,
-     "straddle": 1646.6,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:10",
-     "pcr": 0.84,
-     "spot": 64155.5,
-     "straddle": 1649.55,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:20",
-     "pcr": 0.84,
-     "spot": 64217.8,
-     "straddle": 1639.45,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:30",
-     "pcr": 0.84,
-     "spot": 64233.6,
-     "straddle": 1635.4,
-     "atm": 64200.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:40",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1644.7,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "15:50",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "16:22",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "17:28",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:10",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:20",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:30",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:40",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "18:50",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:00",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:10",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:20",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:30",
-     "pcr": 0.84,
-     "spot": 64081.75,
-     "straddle": 1646.85,
-     "atm": 64100.0
-    },
-    {
-     "d": "2026-12-15",
-     "t": "20:50",
+     "d": "2026-12-16",
+     "t": "03:44",
      "pcr": 0.84,
      "spot": 64081.75,
      "straddle": 1646.85,
@@ -5077,7 +4455,7 @@
     "Price is above its short-term average line (21 EMA) and the line is rising. Small trend is up.",
     "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 64,082."
    ],
-   "seller_note": "Quiet, directionless day so far (890 pts, 89% of a normal day). This suits sellers: time decay (theta) is working for you.",
+   "seller_note": "Quiet, directionless day so far (890 pts, 88% of a normal day). This suits sellers: time decay (theta) is working for you.",
    "buyer_note": "Bad day to buy options so far. When the market goes nowhere, bought options lose value every hour (time decay, theta). Better to wait for a clear breakout. It's late in the day: bought options lose value fastest now, especially near expiry.",
    "bars": [
     {
@@ -5846,8 +5224,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 14.24,
-  "percentile_1y": 52,
+  "vix": 14.97,
+  "percentile_1y": 59,
   "low_1y": 9.15,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
@@ -5855,46 +5233,10 @@
  "gift_nifty": null,
  "events": [
   {
-   "id": "indiaustradedeal-2026-12-15",
-   "date": "2026-12-15",
-   "time": null,
-   "days": 0,
-   "name": "India-US trade deal",
-   "type": "other",
-   "impact": "high",
-   "note": "Spotted in news: India-US trade deal 'protects' farmers, sows seeds for bigger export gains",
-   "caution": "A scheduled event that can cause sharp moves.",
-   "source": "news"
-  },
-  {
-   "id": "indiaustradepacttariffchanges-2026-12-15",
-   "date": "2026-12-15",
-   "time": null,
-   "days": 0,
-   "name": "India-US trade pact tariff changes",
-   "type": "other",
-   "impact": "high",
-   "note": "Spotted in news: India-US trade deal: 20 key takeaways on tariffs, farm protections, export opportunities, jobs and investm",
-   "caution": "A scheduled event that can cause sharp moves.",
-   "source": "news"
-  },
-  {
-   "id": "niftyexpiry-2026-12-15",
-   "date": "2026-12-15",
-   "time": "15:30",
-   "days": 0,
-   "name": "Nifty expiry",
-   "type": "expiry",
-   "impact": "medium",
-   "note": "",
-   "caution": "Expiry day: options lose value very fast (time decay) and price can whip around the big OI strikes.",
-   "source": "nse"
-  },
-  {
    "id": "sebiboardmeetingonfpidisclosur-2026-12-22",
    "date": "2026-12-22",
    "time": null,
-   "days": 7,
+   "days": 6,
    "name": "Sebi board meeting on FPI disclosure rules",
    "type": "other",
    "impact": "high",
@@ -5906,7 +5248,7 @@
    "id": "niftyexpiry-2026-12-22",
    "date": "2026-12-22",
    "time": "15:30",
-   "days": 7,
+   "days": 6,
    "name": "Nifty expiry",
    "type": "expiry",
    "impact": "medium",
@@ -5918,7 +5260,7 @@
    "id": "bankniftyexpiry-2026-12-29",
    "date": "2026-12-29",
    "time": "15:30",
-   "days": 14,
+   "days": 13,
    "name": "Bank Nifty expiry",
    "type": "expiry",
    "impact": "medium",
@@ -5930,7 +5272,7 @@
    "id": "infosysqresultsboardmeeting-2027-01-12",
    "date": "2027-01-12",
    "time": null,
-   "days": 28,
+   "days": 27,
    "name": "Infosys Q3 results board meeting",
    "type": "other",
    "impact": "high",
@@ -5939,7 +5281,7 @@
    "source": "news"
   }
  ],
- "brief": "Nifty slipped 0.12% to 25,900.6 on a normal red day, so the mood is sideways, though the bigger trend is still up because it sits above its 20-day and 50-day averages (moving averages). The two news items that matter most are the India-US trade deal, which can cut tariffs and help exporters (bullish), and ship strikes in the Strait of Hormuz, which can push crude prices up and raise India's oil import bill (bearish). Foreign investors (FIIs) bought a net 1,068 today while domestic investors (DIIs) sold a net 2,476, and FIIs are heavily betting on a fall through index futures, so a sudden short covering (buying back those bets) could cause a sharp jump. Watch support at 25,794 (S1) and resistance at 26,029 (R1), with max pain (the strike where the most options expire worthless) at 25,900, big put bets (bets on a fall) at 25,900 and 25,850, and big call bets (bets on a rise) at 25,950 and 26,000. Today is Nifty expiry (the contract's last trading day), and no other high-impact event is due in the next three days, since the Sebi meeting on FPI disclosure rules is a week away. Option buyers need a clean breakout beyond 25,794 to 26,029 to profit, because waiting in a range erodes their premium through time decay (value lost as expiry nears), while option sellers (writers) can gain on a range day but must use a stop-loss if price breaks out.",
+ "brief": "Nifty is moving sideways: it closed at 25,931.5 after a hanging man candle (a warning sign after a rise), but the bigger trend is still up because price is above its 20-day and 50-day averages (moving averages). The two news items that matter most are the tanker strikes in the Strait of Hormuz, which can push crude oil higher and raise India's import bill, and the trade and tariff deals that help Indian exporters, while cheaper crude helps India too. Foreign investors (FIIs) are heavily betting on a fall through index futures, so a sudden short covering (buying back to close those bets) could cause a sharp jump, while domestic investors (DIIs) were net sellers. Watch 25,804 and 25,900 on the downside and 25,950, 26,000 and 26,053 on the upside, with 25,900 as the max pain level (where most options expire worthless). Option buyers (people paying for options) face time decay (value fading daily) while the market has no clear direction, and option sellers (people writing options) may find a range useful, but a breakout can cause heavy losses. No high-impact event falls in the next 3 days; the nearest is the Nifty expiry (contract settlement day) and the Sebi board meeting on FPI disclosure rules, both on 22 December.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -6325,5 +5667,5 @@
    }
   ]
  },
- "brief_at": "2026-12-15T20:40:51.560365+05:30"
+ "brief_at": "2026-12-16T03:44:01.606785+05:30"
 }
