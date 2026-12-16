@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-16T09:30:57.704901+05:30",
+ "updated_at": "2026-12-16T09:40:47.173497+05:30",
  "market_status": "open",
  "market_status_label": "Market open",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25814.35,
-   "change": -117.15,
-   "change_pct": -0.45,
+   "price": 25750.55,
+   "change": -180.95,
+   "change_pct": -0.7,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-14",
@@ -27,8 +27,8 @@
    "sma200": 24008.71,
    "rsi": 62.6,
    "atr": 331.89,
-   "hv10": 9.5,
-   "hv20": 16.0,
+   "hv10": 9.9,
+   "hv20": 16.1,
    "levels": {
     "R2": 26173.63,
     "R1": 26052.57,
@@ -302,9 +302,9 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 63714.05,
-   "change": -677.6,
-   "change_pct": -1.05,
+   "price": 63502.7,
+   "change": -888.95,
+   "change_pct": -1.38,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-14",
@@ -323,8 +323,8 @@
    "sma200": 57016.89,
    "rsi": 63.8,
    "atr": 1006.78,
-   "hv10": 12.5,
-   "hv20": 22.4,
+   "hv10": 13.3,
+   "hv20": 22.7,
    "levels": {
     "R2": 65107.72,
     "R1": 64749.68,
@@ -601,32 +601,32 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 14.46,
-   "change_pct": -3.41,
-   "week_pct": 0.21
+   "price": 14.62,
+   "change_pct": -2.32,
+   "week_pct": 1.33
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 82.45,
-   "change_pct": -2.75,
-   "week_pct": -9.15
+   "price": 82.51,
+   "change_pct": -2.68,
+   "week_pct": -9.08
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 92.06,
-   "change_pct": -0.14,
-   "week_pct": -0.53
+   "price": 92.07,
+   "change_pct": -0.13,
+   "week_pct": -0.52
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
    "price": 105.99,
-   "change_pct": 0.07,
+   "change_pct": 0.06,
    "week_pct": 1.19
   },
   {
@@ -649,9 +649,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3708.3,
-   "change_pct": 0.51,
-   "week_pct": -2.34
+   "price": 3710.4,
+   "change_pct": -0.74,
+   "week_pct": -2.4
   }
  ],
  "fii_dii": {
@@ -787,6 +787,26 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "11c38d02ed31",
+   "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
+   "summary": "",
+   "published": "2026-12-16T09:12:00+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "Gold jewellery",
+    "Banks",
+    "NBFCs"
+   ],
+   "why": "Bets on higher US interest rates pull global money out of risky assets, which can weigh on Indian stocks too.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T09:40:47.173497+05:30",
+   "tries": 1
+  },
   {
    "id": "5a4dc6aec0f8",
    "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
@@ -3167,25 +3187,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-16T05:14:06.080715+05:30",
    "tries": 1
-  },
-  {
-   "id": "cbebae82f2f0",
-   "title": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxZTzJlU2FPcGRmTkN4UExKTjZhR1BZYk5sUkljNWtGMll3b0U3cmVrd3BFUkh2aWJzWFlNd0tqdmU0UjNvUGdGOFVzVlpTSVg1QjJxcUU1a2VKZVVXWjJfM0E5M3VlN0MxdDJEWS0zSlVhSUtWTmY5TmhqVWt2ZDZ2alhiaE5XMGo4cDh3SjY3TVp4TjF4N19tY2w0Rmw1eEJvYlBIWnlXTWYzUzNWdA?oc=5",
-   "summary": "Fed’s Williams Says More Tightening Needed to Curb Inflation &nbsp;&nbsp; Bloomberg",
-   "published": "2026-12-16T01:30:00+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "IT"
-   ],
-   "why": "Talk of more US rate hikes can pull foreign investors out of emerging markets like India, pressuring stock prices.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-16T09:00:45.937754+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3597,7 +3598,8 @@
      "straddle": 373.65,
      "atm": 25800.0
     }
-   ]
+   ],
+   "stale": true
   },
   "banknifty": {
    "spot": 63723.4,
@@ -4007,35 +4009,36 @@
      "straddle": 1657.9,
      "atm": 63700.0
     }
-   ]
+   ],
+   "stale": true
   }
  },
  "intraday": {
   "nifty": {
    "name": "Nifty 50",
    "session": "2026-12-16",
-   "last_bar": "09:30",
-   "price": 25814.35,
+   "last_bar": "09:40",
+   "price": 25750.85,
    "prev_close": 25939.55,
-   "change": -125.2,
-   "change_pct": -0.48,
+   "change": -188.7,
+   "change_pct": -0.73,
    "day_high": 25880.4,
-   "day_low": 25791.15,
+   "day_low": 25750.1,
    "or_high": 25880.4,
    "or_low": 25791.15,
-   "supertrend": 25912.08,
-   "rsi": 27.0,
+   "supertrend": 25851.82,
+   "rsi": 19.8,
    "bias": "bearish",
-   "score": -2,
+   "score": -3,
    "lines": [
     "It opened 148 points lower than yesterday's close (gap down).",
-    "It is still stuck between the high and low of the first 15 minutes (25,791 to 25,880). Nobody has won yet.",
+    "It has dropped below the low of the first 15 minutes (25,791, opening range breakdown). Sellers are in control.",
     "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,912.",
-    "It has fallen too fast in the short term (5-min RSI 27, oversold). A small bounce often comes."
+    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,852.",
+    "It has fallen too fast in the short term (5-min RSI 20, oversold). A small bounce often comes."
    ],
-   "seller_note": "Today's move so far is 89 pts (27% of a normal day). Fine for sellers, but stay alert.",
-   "buyer_note": "Some direction, but not strong. If you buy, buy small and in the direction of the move, and exit fast if it reverses.",
+   "seller_note": "Price is trending down. If you sold puts (PE) near the market, watch them closely. The other side is safer today.",
+   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 25,852, the move is likely over.",
    "bars": [
     {
      "t": "09:15",
@@ -4064,38 +4067,54 @@
     {
      "t": "09:30",
      "o": 25812.2,
-     "h": 25817.35,
+     "h": 25826.9,
      "l": 25805.35,
-     "c": 25814.35,
-     "e": 25896.93
+     "c": 25811.1,
+     "e": 25896.64
+    },
+    {
+     "t": "09:35",
+     "o": 25802.8,
+     "h": 25813.05,
+     "l": 25750.1,
+     "c": 25751.05,
+     "e": 25883.4
+    },
+    {
+     "t": "09:40",
+     "o": 25750.85,
+     "h": 25750.85,
+     "l": 25750.85,
+     "c": 25750.85,
+     "e": 25871.35
     }
    ]
   },
   "banknifty": {
    "name": "Bank Nifty",
    "session": "2026-12-16",
-   "last_bar": "09:30",
-   "price": 63714.05,
+   "last_bar": "09:40",
+   "price": 63512.1,
    "prev_close": 64231.4,
-   "change": -517.35,
-   "change_pct": -0.81,
+   "change": -719.3,
+   "change_pct": -1.12,
    "day_high": 64008.95,
-   "day_low": 63703.15,
+   "day_low": 63512.1,
    "or_high": 64008.95,
    "or_low": 63703.95,
-   "supertrend": 64025.57,
-   "rsi": 23.0,
+   "supertrend": 63818.87,
+   "rsi": 17.6,
    "bias": "bearish",
-   "score": -2,
+   "score": -3,
    "lines": [
     "It opened 403 points lower than yesterday's close (gap down).",
-    "It is still stuck between the high and low of the first 15 minutes (63,704 to 64,009). Nobody has won yet.",
+    "It has dropped below the low of the first 15 minutes (63,704, opening range breakdown). Sellers are in control.",
     "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 64,026.",
-    "It has fallen too fast in the short term (5-min RSI 23, oversold). A small bounce often comes."
+    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 63,819.",
+    "It has fallen too fast in the short term (5-min RSI 18, oversold). A small bounce often comes."
    ],
-   "seller_note": "Today's move so far is 306 pts (30% of a normal day). Fine for sellers, but stay alert.",
-   "buyer_note": "Some direction, but not strong. If you buy, buy small and in the direction of the move, and exit fast if it reverses.",
+   "seller_note": "Price is trending down. If you sold puts (PE) near the market, watch them closely. The other side is safer today.",
+   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 63,819, the move is likely over.",
    "bars": [
     {
      "t": "09:15",
@@ -4124,10 +4143,26 @@
     {
      "t": "09:30",
      "o": 63705.5,
-     "h": 63737.1,
-     "l": 63703.15,
-     "c": 63714.05,
-     "e": 64065.22
+     "h": 63742.7,
+     "l": 63659.25,
+     "c": 63677.75,
+     "e": 64061.92
+    },
+    {
+     "t": "09:35",
+     "o": 63677.8,
+     "h": 63685.8,
+     "l": 63526.75,
+     "c": 63526.75,
+     "e": 64013.27
+    },
+    {
+     "t": "09:40",
+     "o": 63512.1,
+     "h": 63512.1,
+     "l": 63512.1,
+     "c": 63512.1,
+     "e": 63967.71
     }
    ]
   }
@@ -4295,7 +4330,7 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 14.46,
+  "vix": 14.62,
   "percentile_1y": 55,
   "low_1y": 9.15,
   "high_1y": 27.89,
@@ -4376,8 +4411,15 @@
    "source": "news"
   }
  ],
- "brief": "The market is sideways for now. Nifty is down 0.54% at 25,791, and yesterday's hanging man candle (a sharp intraday dip after a rise, which is a warning if today closes lower) adds caution, even though the bigger trend is still up. The two news items that matter most are US rate hike worries, which pulled Asian stocks lower and could push foreign money out of India, with the concern due today on 16 Dec, and Iran's push against a US naval blockade, which can lift crude oil prices and India's import bill. Foreign investors (FIIs) were net buyers of about 1,068 in cash on 15 Dec, while domestic institutions (DIIs) were net sellers of about 2,476, and FIIs are heavily short index futures (bets on a fall), so a quick short covering (buying back those bets) could cause a sudden jump. Watch 25,804 (S1 support) and 26,053 (R1 resistance) for the day, since a close outside that band will likely set the direction. On options, the largest call open interest (open contracts) and max pain (the strike where most options expire worthless) both sit at 26,000, while the largest put open interest is at 25,000. For option buyers, there is no clear direction yet, so options can lose value through time decay (daily loss of premium) while price stays in the range, and buying only makes sense on a breakout beyond 25,804 to 26,053. For option sellers, a range-bound day suits selling both sides (a strangle) outside that band, but a stop-loss (a pre-set exit) is essential if price breaks out.",
- "errors": [],
+ "brief": "Nifty is at 25,750, down 0.7%, and the mood is sideways (moving without a clear direction) for now, even though the larger trend (the broader direction over weeks) is still up. The biggest worries are global: Asian stocks fell on fears of US rate hikes (higher US interest rates) and an AI trade selloff, and that same rate-hike worry is the key event to watch today. Foreign investors (FIIs) are heavily betting on a fall through index futures (contracts on the index's future price), but they were net buyers in the cash market on 15 December, while domestic investors (DIIs) were net sellers. The first support is 25,804 and the first resistance is 26,053, and the biggest option open interest (the number of open contracts) sits at 26,000 on the resistance side and 25,800 on the support side, with max pain (the strike where most options expire worthless) at 25,900. For option buyers, a sideways market means bought options can lose value over time (time decay, the gradual erosion of an option's price), so a clear break above 26,053 or below 25,804 is what matters. For option sellers, a range-bound day suits selling options on both sides, but they should use a stop-loss (a preset exit to limit losses) in case price breaks out.",
+ "errors": [
+  "NSE option chain NIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=NIFTY",
+  "NSE option chain BANKNIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=BANKNIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=BANKNIFTY",
+  "NSE futures buildup: bhavcopy not found for the last 10 days",
+  "NSE lot sizes: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv",
+  "NSE FII/DII cash: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/fiidiiTradeReact",
+  "NSE participant OI: participant OI file not found (NSE may be blocking cloud servers)"
+ ],
  "ai_enabled": true,
  "alerts_enabled": true,
  "push_enabled": true,
@@ -4762,5 +4804,5 @@
    }
   ]
  },
- "brief_at": "2026-12-16T09:10:42.131973+05:30"
+ "brief_at": "2026-12-16T09:40:47.173497+05:30"
 }
