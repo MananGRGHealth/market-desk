@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T08:40:40.288121+05:30",
+ "updated_at": "2026-12-16T08:50:39.115043+05:30",
  "market_status": "pre",
  "market_status_label": "Pre-open session",
  "indices": {
@@ -609,9 +609,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 82.45,
-   "change_pct": -0.87,
-   "week_pct": -8.08
+   "price": 82.5,
+   "change_pct": -2.69,
+   "week_pct": -9.09
   },
   {
    "symbol": "INR=X",
@@ -625,9 +625,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 105.96,
-   "change_pct": 0.04,
-   "week_pct": 1.16
+   "price": 105.98,
+   "change_pct": 0.05,
+   "week_pct": 1.18
   },
   {
    "symbol": "^TNX",
@@ -649,9 +649,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3708.1,
-   "change_pct": -0.8,
-   "week_pct": -2.46
+   "price": 3709.8,
+   "change_pct": 0.55,
+   "week_pct": -2.3
   }
  ],
  "fii_dii": {
@@ -787,6 +787,30 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "5a4dc6aec0f8",
+   "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
+   "summary": "MSCI's broadest index of Asia-Pacific shares fell 1.9% ​to its lowest since April. Japan's Nikkei and South Korea's KOSPI fell over 2% while Taiwan's benchmark ​stock index slumped 3%",
+   "published": "2026-12-16T08:36:05+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "IT",
+    "Banks",
+    "Metals"
+   ],
+   "why": "A global selloff and fears of US rate hikes can pull foreign investors out of Indian stocks, dragging the Nifty down.",
+   "event": {
+    "name": "US rate hike concerns",
+    "date": "2026-12-16",
+    "type": "fed"
+   },
+   "rated_by": "claude",
+   "first_seen": "2026-12-16T08:50:39.115043+05:30",
+   "tries": 1
+  },
   {
    "id": "a266a901f3ce",
    "title": "Top security official: Steps underway by Iran to 'break' US blockade",
@@ -3160,25 +3184,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-16T03:44:01.606785+05:30",
    "tries": 1
-  },
-  {
-   "id": "c9c8c03f6a18",
-   "title": "Trump discusses Iran, 'superintelligence' guardrails with China; praises Israel's new PM",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON3ZNYmxLS1lVRHhMdjZiaXM5eWZ0UnhEeHNRTzNja09hZ2twRUpMX1g1NmVEYkNWV0ZfRkwxS1M1ZXpaQ0h1ZGhKU0QtclpBdlprVVZhQUtPNEZyLVRRbW9zdE9kcmdCbk9wMWZORzk3VHRyckZCZDNLZ0lKUEJ0OW5SSVl4clpFWG5tMURqbUtOVkVnX0gwUlZEdlVxbGtxbzl2S2hCOWV1c3oxN1MyREpGbEQ3UGdmMWJLXzlKdDllX2RBUm5Bd1pKUUdFcXN3?oc=5",
-   "summary": "Trump discusses Iran, 'superintelligence' guardrails with China; praises Israel's new PM &nbsp;&nbsp; ANI News",
-   "published": "2026-12-15T22:35:00+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Oil & Gas",
-    "Defence"
-   ],
-   "why": "Trump's talks with China on Iran could shape Gulf tensions, which matter for India's oil imports, but the outcome is unclear.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-16T05:14:06.080715+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3484,7 +3489,7 @@
      }
     ]
    },
-   "as_of": "2026-12-16T08:40:40.288121+05:30",
+   "as_of": "2026-12-16T08:50:39.115043+05:30",
    "pcr_today": [
     {
      "d": "2026-12-16",
@@ -3545,6 +3550,14 @@
     {
      "d": "2026-12-16",
      "t": "08:40",
+     "pcr": 0.81,
+     "spot": 25900.6,
+     "straddle": 19.55,
+     "atm": 25900.0
+    },
+    {
+     "d": "2026-12-16",
+     "t": "08:50",
      "pcr": 0.81,
      "spot": 25900.6,
      "straddle": 19.55,
@@ -3854,7 +3867,7 @@
      }
     ]
    },
-   "as_of": "2026-12-16T08:40:40.288121+05:30",
+   "as_of": "2026-12-16T08:50:39.115043+05:30",
    "pcr_today": [
     {
      "d": "2026-12-16",
@@ -3915,6 +3928,14 @@
     {
      "d": "2026-12-16",
      "t": "08:40",
+     "pcr": 0.84,
+     "spot": 64081.75,
+     "straddle": 1646.85,
+     "atm": 64100.0
+    },
+    {
+     "d": "2026-12-16",
+     "t": "08:50",
      "pcr": 0.84,
      "spot": 64081.75,
      "straddle": 1646.85,
@@ -5352,6 +5373,18 @@
  "gift_nifty": null,
  "events": [
   {
+   "id": "usratehikeconcerns-2026-12-16",
+   "date": "2026-12-16",
+   "time": null,
+   "days": 0,
+   "name": "US rate hike concerns",
+   "type": "fed",
+   "impact": "high",
+   "note": "Spotted in news: Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+   "caution": "This happens at night India time, so the market can open with a big jump or drop (gap). Positions held overnight carry that risk.",
+   "source": "news"
+  },
+  {
    "id": "sebiboardmeetingonfpidisclosur-2026-12-22",
    "date": "2026-12-22",
    "time": null,
@@ -5400,7 +5433,7 @@
    "source": "news"
   }
  ],
- "brief": "The mood is sideways: Nifty is in an uptrend (above its 20-day and 50-day moving averages), but yesterday's hanging man candle (a warning if today closes lower) leaves no clear direction. Oil near a four-month low helps India's import bill, but Iran's push to break the US blockade could send it back up, and Trump's tariff remarks on India are unconfirmed. FIIs (foreign investors) were net buyers in cash on 15 Dec while DIIs (domestic institutions) sold, but FIIs are still heavily short in index futures, so a sudden short covering (buying back bets) rally is possible. Nifty support sits at 25,804 and 25,900 (the largest put open interest, meaning the most bets on the price holding above it), and resistance at 25,950 (the largest call open interest) and 26,053; a close outside 25,804 to 26,053 will likely set the next direction, though this option data is tagged to the 15-Dec expiry, so treat those strikes with caution. For option buyers, waiting in this range means time decay (daily loss of option value) eats into premium, while for option sellers, a range suits strangle sellers (selling both a call and a put) with a stop-loss ready. Bank Nifty's range is 63,967 to 64,750, and there is no high-impact event in the next 3 days; the next one is the Sebi board meeting on FPI disclosure rules and Nifty expiry, both on 22 Dec.",
+ "brief": "The market is stuck in a sideways range. The longer trend is up, but yesterday's hanging man candle (a warning sign after a rise) and a neutral reading mean neither buyers nor sellers are in control yet. The two news items that matter most are the global selloff in Asian stocks over AI trade and US rate hike fears, which is bearish, and Oil near a four-month low, which helps India's import bill. Foreign investors (FIIs) were net buyers in the cash market on the latest day, while domestic investors (DIIs) were net sellers, but FIIs still hold heavy short bets (bets on a fall) in index futures, so a sudden short covering (closing those bets by buying back) could lift the market. For Nifty, the candle pivot range is 25,804 (support) to 26,053 (resistance), with big call writing (people selling calls) at 25,950 and 26,000, and big put writing (people selling puts) at 25,900, which is also the max pain level (the strike where most options expire worthless). Today's US rate hike worries are the one high-impact event in the next three days. Option buyers have to wait for a clean breakout beyond the range, since time decay (option value falling each day) eats into them in a sideways market. Option sellers get a range-bound setup, but they must use strict stop-losses in case price breaks out.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -5786,5 +5819,5 @@
    }
   ]
  },
- "brief_at": "2026-12-16T08:40:40.288121+05:30"
+ "brief_at": "2026-12-16T08:50:39.115043+05:30"
 }
