@@ -1,68 +1,62 @@
 {
- "updated_at": "2026-12-17T07:24:20.330925+05:30",
- "market_status": "closed",
- "market_status_label": "Market closed, opens 9:15",
+ "updated_at": "2026-12-17T08:00:53.522407+05:30",
+ "market_status": "pre",
+ "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25900.6,
-   "change": -30.9,
-   "change_pct": -0.12,
+   "price": 25666.7,
+   "change": -233.9,
+   "change_pct": -0.9,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-15",
-    "open": 26017.2,
-    "high": 26050.2,
-    "low": 25815.25,
-    "close": 25900.6,
+    "date": "2026-12-16",
+    "open": 25791.15,
+    "high": 25880.4,
+    "low": 25637.0,
+    "close": 25666.7,
     "pattern": "Red candle",
     "meaning": "A normal down day.",
-    "close_location_pct": 36.0
+    "close_location_pct": 12.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 25586.76,
-   "ema50": 24837.63,
-   "sma200": 24010.95,
-   "rsi": 61.8,
-   "atr": 324.97,
-   "hv10": 9.3,
-   "hv20": 15.8,
+   "ema20": 25594.37,
+   "ema50": 24870.14,
+   "sma200": 24011.42,
+   "rsi": 56.0,
+   "atr": 320.59,
+   "hv10": 9.4,
+   "hv20": 16.2,
    "levels": {
-    "R2": 26156.97,
-    "R1": 26028.78,
-    "P": 25922.02,
-    "S1": 25793.83,
-    "S2": 25687.07,
+    "R2": 25971.43,
+    "R1": 25819.07,
+    "P": 25728.03,
+    "S1": 25575.67,
+    "S2": 25484.63,
     "swing_high_20d": 26150.55,
     "swing_low_20d": 25104.8
    },
    "expected_range": [
-    25575.63,
-    26225.57
+    25346.11,
+    25987.29
    ],
    "next": {
     "bias": "neutral",
     "strength": "none",
-    "score": 0.5,
-    "plan": "No side is winning. Expect it to move between 25,794 (support) and 26,029 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "score": -0.5,
+    "plan": "No side is winning. Expect it to move between 25,576 (support) and 25,819 (resistance). Whichever side it closes outside of will likely decide the next move.",
     "invalidation": null,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Red candle. A normal down day."
+     "Yesterday's candle shape: Red candle. A normal down day.",
+     "It closed near the bottom of the day. Sellers were winning right till the end."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,794 to 26,029.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 25,794 to 26,029 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,576 to 25,819.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 25,576 to 25,819 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
-    {
-     "d": "2026-11-02",
-     "o": 23222.3,
-     "h": 23440.8,
-     "l": 23207.05,
-     "c": 23440.8
-    },
     {
      "d": "2026-11-03",
      "o": 23582.25,
@@ -265,14 +259,21 @@
      "h": 26050.2,
      "l": 25815.25,
      "c": 25900.6
+    },
+    {
+     "d": "2026-12-16",
+     "o": 25791.15,
+     "h": 25880.4,
+     "l": 25637.0,
+     "c": 25666.7
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-08",
-    "to": "2026-12-15",
+    "from": "2025-12-09",
+    "to": "2026-12-16",
     "up_days_pct": 50,
-    "direction_calls": 112,
+    "direction_calls": 111,
     "direction_pct": 47,
     "by_bias": {
      "bullish": {
@@ -281,12 +282,12 @@
       "pct": 49
      },
      "bearish": {
-      "calls": 61,
-      "right": 28,
-      "pct": 46
+      "calls": 60,
+      "right": 27,
+      "pct": 45
      },
      "neutral": {
-      "calls": 138,
+      "calls": 139,
       "right": 51,
       "pct": 37
      },
@@ -302,64 +303,57 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 64081.75,
-   "change": -309.9,
-   "change_pct": -0.48,
+   "price": 63250.95,
+   "change": -830.8,
+   "change_pct": -1.3,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-15",
-    "open": 64519.7,
-    "high": 64843.45,
-    "low": 63950.05,
-    "close": 64081.75,
+    "date": "2026-12-16",
+    "open": 63753.0,
+    "high": 64008.95,
+    "low": 63070.8,
+    "close": 63250.95,
     "pattern": "Red candle",
     "meaning": "A normal down day.",
-    "close_location_pct": 15.0
+    "close_location_pct": 19.0
    },
    "trend": "bullish",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 63140.8,
-   "ema50": 60665.29,
-   "sma200": 57033.61,
-   "rsi": 61.3,
-   "atr": 998.69,
-   "hv10": 11.5,
-   "hv20": 22.1,
+   "ema20": 63151.29,
+   "ema50": 60766.69,
+   "sma200": 57044.0,
+   "rsi": 55.1,
+   "atr": 999.56,
+   "hv10": 13.0,
+   "hv20": 22.4,
    "levels": {
-    "R2": 65185.15,
-    "R1": 64633.45,
-    "P": 64291.75,
-    "S1": 63740.05,
-    "S2": 63398.35,
+    "R2": 64381.71,
+    "R1": 63816.33,
+    "P": 63443.57,
+    "S1": 62878.18,
+    "S2": 62505.42,
     "swing_high_20d": 65193.4,
-    "swing_low_20d": 61488.0
+    "swing_low_20d": 61765.45
    },
    "expected_range": [
-    63083.06,
-    65080.44
+    62251.39,
+    64250.51
    ],
    "next": {
     "bias": "neutral",
     "strength": "none",
     "score": -0.5,
-    "plan": "No side is winning. Expect it to move between 63,740 (support) and 64,633 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "plan": "No side is winning. Expect it to move between 62,878 (support) and 63,816 (resistance). Whichever side it closes outside of will likely decide the next move.",
     "invalidation": null,
     "reasons": [
      "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
      "Yesterday's candle shape: Red candle. A normal down day.",
      "It closed near the bottom of the day. Sellers were winning right till the end."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 63,740 to 64,633.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 63,740 to 64,633 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 62,878 to 63,816.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 62,878 to 63,816 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
-    {
-     "d": "2026-11-02",
-     "o": 54837.2,
-     "h": 55046.35,
-     "l": 54582.0,
-     "c": 55002.2
-    },
     {
      "d": "2026-11-03",
      "o": 55435.8,
@@ -562,12 +556,19 @@
      "h": 64843.45,
      "l": 63950.05,
      "c": 64081.75
+    },
+    {
+     "d": "2026-12-16",
+     "o": 63753.0,
+     "h": 64008.95,
+     "l": 63070.8,
+     "c": 63250.95
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-08",
-    "to": "2026-12-15",
+    "from": "2025-12-09",
+    "to": "2026-12-16",
     "up_days_pct": 50,
     "direction_calls": 106,
     "direction_pct": 46,
@@ -584,7 +585,7 @@
      },
      "neutral": {
       "calls": 144,
-      "right": 61,
+      "right": 60,
       "pct": 42
      },
      "strong": {
@@ -602,17 +603,17 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 14.25,
-   "change_pct": -4.81,
-   "week_pct": -1.25
+   "price": 14.58,
+   "change_pct": 2.32,
+   "week_pct": 0.9
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 85.41,
-   "change_pct": 2.69,
-   "week_pct": -4.78
+   "price": 85.66,
+   "change_pct": 2.99,
+   "week_pct": -4.5
   },
   {
    "symbol": "INR=X",
@@ -626,9 +627,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.49,
-   "change_pct": 0.73,
-   "week_pct": 1.76
+   "price": 106.47,
+   "change_pct": 0.71,
+   "week_pct": 1.74
   },
   {
    "symbol": "^TNX",
@@ -650,9 +651,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3691.0,
-   "change_pct": -1.26,
-   "week_pct": -2.91
+   "price": 3699.4,
+   "change_pct": -1.04,
+   "week_pct": -2.69
   }
  ],
  "fii_dii": {
@@ -797,6 +798,46 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "e4ec46eb97a3",
+   "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
+   "summary": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats &nbsp;&nbsp; WSJ",
+   "published": "2026-12-17T07:30:46+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Iran hitting more ships carrying gas and goods raises oil and shipping costs, which hurts India as a major oil importer.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-17T08:00:53.522407+05:30",
+   "tries": 1
+  },
+  {
+   "id": "f852eb19d401",
+   "title": "India seals 3 trade deals in 6 days, links 30 nations accounting for 50% of global GDP: Piyush Goyal",
+   "source": "ET Economy",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal/articleshow/136806637.cms",
+   "summary": "India concluded pacts with Canada, America and the European Union within six days, Goyal said. The agreements covered 30 countries, nearly 2.5 billion people, and half of global GDP combined. Canada talks were substantially completed December 12, followed by an initial US trade agreement tranche. In",
+   "published": "2026-12-17T07:19:45+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "IT",
+    "Auto",
+    "Pharma"
+   ],
+   "why": "New trade pacts with the US, EU and Canada can lift export-heavy sectors by lowering tariffs on Indian goods and services.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-17T08:00:53.522407+05:30",
+   "tries": 1
+  },
   {
    "id": "58e878238baf",
    "title": "Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping",
@@ -2725,23 +2766,42 @@
    "tries": 1
   },
   {
-   "id": "6dfd016053f2",
-   "title": "Stock Market LIVE: GIFT Nifty gains 100 pts on interim India-US trade deal; Asia markets decline",
-   "source": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
-   "summary": "Sensex Today | Stock Market LIVE Updates Tuesday: The GIFT Nifty indicated that the Nifty50 may open sharply higher. Asian markets were trading lower",
-   "published": "2026-12-15T07:45:52+05:30",
-   "impact": "high",
-   "direction": "bullish",
+   "id": "4e14f10e5b72",
+   "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+   "summary": "Oil prices climbed Thursday as tanker attacks across the Middle East revived fears of crude supply disruptions. Brent and U.S. crude futures extended Wednesday’s gains after rebounding from four-month lows. Iran said four tankers were burning in the Strait of Hormuz, while vessels near Iraq’s Basra ",
+   "published": "2026-12-17T07:33:15+05:30",
+   "impact": "medium",
+   "direction": "bearish",
    "sectors": [
-    "IT",
-    "Auto",
-    "Textiles"
+    "OMCs",
+    "Aviation",
+    "Paints"
    ],
-   "why": "A new interim India-US trade deal can ease tariff worries, which helps exporters and lifts the broader market.",
+   "why": "Costlier crude oil squeezes oil marketing companies (OMCs) and raises fuel costs for airlines and paint makers.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-15T08:00:59.166228+05:30",
+   "first_seen": "2026-12-17T08:00:53.522407+05:30",
+   "tries": 1
+  },
+  {
+   "id": "7ac20e704277",
+   "title": "Indian businessman helped relay messages between US and Iran: report",
+   "source": "PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzV2YzBjUHlxcmxMcXVKb3hsdnRGeFNRWGJOTkhsdTlqZ0NHcjhTVTRKRE1DTHJFTXpLWkZneFpIN3FTS0l5SDBIMHJ4cFpmcE5oTkRIZ01kcHBnckpmMmgwTDF4aW5pcVNWYWkzNnUzQ0Z2cHN4THVXSEhPc0VDLVdkaTBScnFYQkRJ?oc=5",
+   "summary": "Indian businessman helped relay messages between US and Iran: report &nbsp;&nbsp; PRESS Insider",
+   "published": "2026-12-17T07:30:00+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "Defence",
+    "OMCs"
+   ],
+   "why": "Back-channel US-Iran talks could ease tensions and oil fears, but this is an unconfirmed report.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-17T08:00:53.522407+05:30",
    "tries": 1
   },
   {
@@ -3125,63 +3185,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-16T19:16:13.224667+05:30",
    "tries": 1
-  },
-  {
-   "id": "8b23d3e059e8",
-   "title": "Canadian Dollar hovers near 21-month lows amid hawkish Fed outlook",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2RPSFVRWlJDSnlvY1dYeUJkcXF3eHRzOTM3OWRKQ2pZajBhc1Z6ZkVQNEpvN1MzYzg0ci1ackdyajJfMHJsaS1Rb19ZNDNtYy1WS3dBZDhEWFN6QW12bTl2dlZZLW9KMVVlcmozWl8zRmpEenpaaG8xcVFYTm9iRGYwRDYzMVJkVE0zMnFDOEwwaUxMc2ZjMVJsN1ZjYnp6TEFhRmRRNG1ac0pvX3c?oc=5",
-   "summary": "Canadian Dollar hovers near 21-month lows amid hawkish Fed outlook &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-16T18:25:57+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "IT",
-    "Banks"
-   ],
-   "why": "A hawkish US Fed outlook means higher US rates, which can pull foreign investors' money out of Indian stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-16T19:41:56.444790+05:30",
-   "tries": 1
-  },
-  {
-   "id": "40595730c4ac",
-   "title": "Indian bonds fall, hit by higher oil prices, US yields",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
-   "summary": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the newly issued 2036 bond yield ticked up. Brent gained after US inventory data, and the ten-year Treasur",
-   "published": "2026-12-16T18:25:19+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "OMCs"
-   ],
-   "why": "Higher oil and US yields push Indian bond yields up, which can squeeze bank bond holdings and raise India's import bill.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-16T18:40:47.362791+05:30",
-   "tries": 1
-  },
-  {
-   "id": "40ec3cb25f3d",
-   "title": "India-US trade deal to benefit LNG, LPG imports more than crude oil flows",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTJkQkNjNHg4RjJVcXpOZEZzdHBkLVVZX2pIREVhb2NiY1BFWjV0LU9yTDJ1X3F5eTVLYnE5MjBoRWhYLU9RVHpialhyUy1UMmdoVnBXeExid2VhWnhJR0ZuR1pUUzNNdWwxVl9LR3cxR3VMS0ZONGRGeVFzUlEyaEg5X2NEME9DZXJoWEdsSmQ1Z3FfY2llNGt0WkU4Q0FJajRaLWEyZ2p2TTlmLUxZdUlGNEJQbk04dHgtekVaUEZDTHo4dmdjRThyWTVJM2wzakotbUlR0gHbAUFVX3lxTE5SVmFLLWI1V0xYNmdtbkdvZmJTLWFqZzd0SG83VXFrX0xEczJjZXNwQk52Y2thNVBKZEoxN09SRU9ScDhVcEVnTTdPNkJ1WWQyRlhkSjM5TGdBTHRfQ19YeDh4TVRIZjEwM1VSdGktcENBMmpscUxISmlTOWNQNkRRaUpzWXotbHB5NHo3ZWhGSDV2c0lZM2hXWFZZWG9nNFJSaUNiaWU5R0pPV1p0OVN2cy1zUl9qZ0Z6UmR2aE5YNndtb1lUVGNZenlRMDY2OFV3Qng1VGVuQlc0VQ?oc=5",
-   "summary": "India-US trade deal to benefit LNG, LPG imports more than crude oil flows &nbsp;&nbsp; Business Standard",
-   "published": "2026-12-16T17:40:32+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Oil & Gas",
-    "OMCs"
-   ],
-   "why": "A US trade deal may shift India's energy imports toward gas, which can change costs for fuel companies.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-16T18:00:50.185430+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3487,7 +3490,7 @@
      }
     ]
    },
-   "as_of": "2026-12-17T07:24:20.330925+05:30",
+   "as_of": "2026-12-17T08:00:53.522407+05:30",
    "pcr_today": [
     {
      "d": "2026-12-17",
@@ -3516,6 +3519,14 @@
     {
      "d": "2026-12-17",
      "t": "07:24",
+     "pcr": 0.6,
+     "spot": 25666.7,
+     "straddle": 359.5,
+     "atm": 25650.0
+    },
+    {
+     "d": "2026-12-17",
+     "t": "08:00",
      "pcr": 0.6,
      "spot": 25666.7,
      "straddle": 359.5,
@@ -3825,7 +3836,7 @@
      }
     ]
    },
-   "as_of": "2026-12-17T07:24:20.330925+05:30",
+   "as_of": "2026-12-17T08:00:53.522407+05:30",
    "pcr_today": [
     {
      "d": "2026-12-17",
@@ -3854,6 +3865,14 @@
     {
      "d": "2026-12-17",
      "t": "07:24",
+     "pcr": 0.75,
+     "spot": 63250.95,
+     "straddle": 1660.0,
+     "atm": 63300.0
+    },
+    {
+     "d": "2026-12-17",
+     "t": "08:00",
      "pcr": 0.75,
      "spot": 63250.95,
      "straddle": 1660.0,
@@ -5283,8 +5302,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 14.25,
-  "percentile_1y": 52,
+  "vix": 14.58,
+  "percentile_1y": 56,
   "low_1y": 9.15,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
@@ -5352,7 +5371,7 @@
    "source": "news"
   }
  ],
- "brief": "Nifty is moving sideways (no clear direction), slipping 0.12% to 25,900.6, but it still sits above its 20-day and 50-day moving averages (average prices over those periods), so the bigger trend is up. The biggest news is crude oil (raw petrol and diesel fuel) rising as Iran attacks shipping near the Strait of Hormuz (a key oil route), which raises India's import bill. A strong US dollar after hawkish Fed signals (signs of higher interest rates) can also weaken the rupee and pull money out of Indian stocks. Foreign investors (FIIs) are heavily betting on a fall through index futures, so a sudden short covering (buying back those bets) could lift the market quickly, while domestic investors (DIIs) were net sellers. Watch the pivot (a calculated central level) at 25,922, with support at 25,794 and resistance at 26,029. Heavy open interest (open positions) at 26,000 and 27,000 marks overhead resistance, while 25,200 and 25,000 mark support, and max pain (the strike where most options expire worthless) is 25,800. For option buyers, a clear break outside 25,794 to 26,029 is needed, or time decay (options losing value as expiry nears) will eat into the premium. For option sellers, the range suits them, but a stop-loss (a preset exit to limit losses) is essential if the index breaks out. No high-impact event falls within the next 3 days; the nearest is the Sebi board meeting on foreign investor rules and the Nifty expiry, both on 22 December, five days away.",
+ "brief": "Nifty closed at 25,666.7, down 0.9%, with a red candle (a down day) that finished near its low, so sellers held control to the close. The bigger trend still points up, so the mood is sideways for now. The two news items that matter most are Iran widening attacks on tankers and Gulf shipping, which lifts crude (Brent is up 2.99% at 85.66) and hurts India, a big oil importer, and a stronger dollar after hawkish Fed signals, which can weaken the rupee. FIIs (foreign investors) net bought in the cash market, while DIIs (domestic institutions) net sold, but FIIs are heavily short index futures (betting on a fall), so a sudden short covering (closing those bets) could cause a sharp bounce. Support sits at 25,576 (S1) and 25,485 (S2), with the big put OI (open put contracts, bets on a fall) at 25,200. Resistance sits at 25,819 (R1), 25,971 (R2) and the big call OI (open call contracts) at 26,000, with max pain (the strike where option writers lose least) at 25,800. No high-impact event falls in the next 3 days, and the next ones, the Sebi (market regulator) meeting on FPI (foreign investor) disclosure rules and Nifty expiry (contract settlement day), are both on 22 Dec, five days away. For option buyers, the lack of direction means bought options can lose value just by waiting (time decay), so a clean break outside 25,576 to 25,819 is what matters. For option sellers, a range-bound market suits strangle-style selling (selling both a call and a put), but a breakout needs a stop-loss (a preset exit point to limit losses).",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -5814,5 +5833,5 @@
    }
   ]
  },
- "brief_at": "2026-12-17T07:24:20.330925+05:30"
+ "brief_at": "2026-12-17T08:00:53.522407+05:30"
 }
