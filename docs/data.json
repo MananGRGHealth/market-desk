@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:45:58.896003+05:30",
+ "updated_at": "2026-12-18T18:50:58.002939+05:30",
  "market_status": "closed",
  "market_status_label": "Market closed",
  "indices": {
@@ -610,9 +610,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 87.33,
-   "change_pct": -2.6,
-   "week_pct": 3.02
+   "price": 87.32,
+   "change_pct": -2.61,
+   "week_pct": 3.01
   },
   {
    "symbol": "INR=X",
@@ -627,8 +627,8 @@
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
    "price": 106.17,
-   "change_pct": 0.11,
-   "week_pct": 0.62
+   "change_pct": 0.12,
+   "week_pct": 0.63
   },
   {
    "symbol": "^TNX",
@@ -650,9 +650,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3672.1,
-   "change_pct": -1.67,
-   "week_pct": -1.91
+   "price": 3671.3,
+   "change_pct": -1.69,
+   "week_pct": -1.93
   }
  ],
  "fii_dii": {
@@ -3469,16 +3469,8 @@
      }
     ]
    },
-   "as_of": "2026-12-18T18:45:58.896003+05:30",
+   "as_of": "2026-12-18T18:50:58.002939+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-18",
-     "t": "10:40",
-     "pcr": 0.71,
-     "spot": 25699.2,
-     "straddle": 263.15,
-     "atm": 25700.0
-    },
     {
      "d": "2026-12-18",
      "t": "10:50",
@@ -3790,6 +3782,14 @@
      "spot": 25728.55,
      "straddle": 215.6,
      "atm": 25750.0
+    },
+    {
+     "d": "2026-12-18",
+     "t": "18:50",
+     "pcr": 0.93,
+     "spot": 25728.55,
+     "straddle": 215.6,
+     "atm": 25750.0
     }
    ]
   },
@@ -4095,16 +4095,8 @@
      }
     ]
    },
-   "as_of": "2026-12-18T18:45:58.896003+05:30",
+   "as_of": "2026-12-18T18:50:58.002939+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-18",
-     "t": "10:40",
-     "pcr": 0.78,
-     "spot": 63445.05,
-     "straddle": 1379.9,
-     "atm": 63400.0
-    },
     {
      "d": "2026-12-18",
      "t": "10:50",
@@ -4412,6 +4404,14 @@
     {
      "d": "2026-12-18",
      "t": "18:45",
+     "pcr": 0.89,
+     "spot": 63909.6,
+     "straddle": 1262.3,
+     "atm": 63900.0
+    },
+    {
+     "d": "2026-12-18",
+     "t": "18:50",
      "pcr": 0.89,
      "spot": 63909.6,
      "straddle": 1262.3,
@@ -5681,157 +5681,157 @@
    "symbol": "NIFTY",
    "name": "Nifty fut",
    "index": true,
-   "ltp": 25706.5,
-   "pchg": -0.1,
-   "oi_pchg": -0.74,
+   "ltp": 25821.1,
+   "pchg": 0.45,
+   "oi_pchg": -1.22,
    "expiry": "2026-12-29",
-   "tag": "Long unwinding",
-   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Short covering",
+   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "BANKNIFTY",
    "name": "Bank Nifty fut",
    "index": true,
-   "ltp": 63799.0,
-   "pchg": 0.46,
-   "oi_pchg": -3.9,
+   "ltp": 64111.6,
+   "pchg": 0.49,
+   "oi_pchg": -5.16,
    "expiry": "2026-12-29",
    "tag": "Short covering",
    "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "RELIANCE",
    "name": "Reliance",
    "index": false,
-   "ltp": 1244.8,
-   "pchg": -0.07,
-   "oi_pchg": -2.47,
+   "ltp": 1251.3,
+   "pchg": 0.52,
+   "oi_pchg": -1.82,
    "expiry": "2026-12-29",
-   "tag": "Long unwinding",
-   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Short covering",
+   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank",
    "index": false,
-   "ltp": 876.2,
-   "pchg": -0.26,
-   "oi_pchg": 0.34,
+   "ltp": 880.6,
+   "pchg": 0.5,
+   "oi_pchg": -1.94,
    "expiry": "2026-12-29",
-   "tag": "Short buildup",
-   "meaning": "Price down and new bets added. Fresh sellers are coming in. Bad sign.",
-   "as_of": "2026-12-17"
+   "tag": "Short covering",
+   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "ICICIBANK",
    "name": "ICICI Bank",
    "index": false,
-   "ltp": 1659.9,
-   "pchg": 1.09,
-   "oi_pchg": -0.32,
+   "ltp": 1646.9,
+   "pchg": -0.78,
+   "oi_pchg": -0.79,
    "expiry": "2026-12-29",
-   "tag": "Short covering",
-   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Long unwinding",
+   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "INFY",
    "name": "Infosys",
    "index": false,
-   "ltp": 1101.1,
-   "pchg": -2.35,
-   "oi_pchg": -0.04,
+   "ltp": 1107.0,
+   "pchg": 0.54,
+   "oi_pchg": -0.18,
    "expiry": "2026-12-29",
-   "tag": "Long unwinding",
-   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Short covering",
+   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "TCS",
    "name": "TCS",
    "index": false,
-   "ltp": 2495.7,
-   "pchg": -3.13,
-   "oi_pchg": -3.54,
+   "ltp": 2528.8,
+   "pchg": 1.33,
+   "oi_pchg": -1.05,
    "expiry": "2026-12-29",
-   "tag": "Long unwinding",
-   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Short covering",
+   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "SBIN",
    "name": "SBI",
    "index": false,
-   "ltp": 1089.1,
-   "pchg": 0.91,
-   "oi_pchg": -1.37,
+   "ltp": 1110.6,
+   "pchg": 1.97,
+   "oi_pchg": 0.45,
    "expiry": "2026-12-29",
-   "tag": "Short covering",
-   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Long buildup",
+   "meaning": "Price up and new bets added. Fresh buyers are coming in. Good sign.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "BHARTIARTL",
    "name": "Bharti Airtel",
    "index": false,
-   "ltp": 2038.7,
-   "pchg": 0.77,
-   "oi_pchg": 0.13,
+   "ltp": 2006.6,
+   "pchg": -1.57,
+   "oi_pchg": -1.24,
    "expiry": "2026-12-29",
-   "tag": "Long buildup",
-   "meaning": "Price up and new bets added. Fresh buyers are coming in. Good sign.",
-   "as_of": "2026-12-17"
+   "tag": "Long unwinding",
+   "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "LT",
    "name": "L&T",
    "index": false,
-   "ltp": 4297.0,
-   "pchg": 0.13,
-   "oi_pchg": -1.64,
+   "ltp": 4344.3,
+   "pchg": 1.1,
+   "oi_pchg": 2.43,
    "expiry": "2026-12-29",
-   "tag": "Short covering",
-   "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "tag": "Long buildup",
+   "meaning": "Price up and new bets added. Fresh buyers are coming in. Good sign.",
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "ITC",
    "name": "ITC",
    "index": false,
-   "ltp": 304.3,
-   "pchg": 1.72,
-   "oi_pchg": -2.3,
+   "ltp": 304.8,
+   "pchg": 0.16,
+   "oi_pchg": -3.93,
    "expiry": "2026-12-29",
    "tag": "Short covering",
    "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "AXISBANK",
    "name": "Axis Bank",
    "index": false,
-   "ltp": 1432.5,
-   "pchg": -0.7,
-   "oi_pchg": -1.56,
+   "ltp": 1414.6,
+   "pchg": -1.25,
+   "oi_pchg": -2.09,
    "expiry": "2026-12-29",
    "tag": "Long unwinding",
    "meaning": "Price down but bets closing. Buyers are leaving, not new sellers coming. The fall may not last.",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "KOTAKBANK",
    "name": "Kotak Bank",
    "index": false,
-   "ltp": 521.4,
-   "pchg": 0.39,
-   "oi_pchg": -1.15,
+   "ltp": 524.25,
+   "pchg": 0.55,
+   "oi_pchg": -0.19,
    "expiry": "2026-12-29",
    "tag": "Short covering",
    "meaning": "Price up but bets closing. Sellers are running away, not new buyers coming. The rise may not last.",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   }
  ],
  "lot_sizes": {
