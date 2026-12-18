@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:21:00.720493+05:30",
+ "updated_at": "2026-12-18T18:30:58.077836+05:30",
  "market_status": "closed",
  "market_status_label": "Market closed",
  "indices": {
@@ -610,9 +610,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 87.3,
-   "change_pct": -2.63,
-   "week_pct": 2.98
+   "price": 87.24,
+   "change_pct": -2.7,
+   "week_pct": 2.91
   },
   {
    "symbol": "INR=X",
@@ -626,9 +626,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.15,
-   "change_pct": 0.09,
-   "week_pct": 0.61
+   "price": 106.14,
+   "change_pct": 0.08,
+   "week_pct": 0.6
   },
   {
    "symbol": "^TNX",
@@ -650,9 +650,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3674.7,
-   "change_pct": -1.6,
-   "week_pct": -1.84
+   "price": 3675.9,
+   "change_pct": -1.57,
+   "week_pct": -1.81
   }
  ],
  "fii_dii": {
@@ -3461,16 +3461,8 @@
      }
     ]
    },
-   "as_of": "2026-12-18T18:21:00.720493+05:30",
+   "as_of": "2026-12-18T18:30:58.077836+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-18",
-     "t": "10:10",
-     "pcr": 0.67,
-     "spot": 25666.3,
-     "straddle": 271.2,
-     "atm": 25650.0
-    },
     {
      "d": "2026-12-18",
      "t": "10:20",
@@ -3782,6 +3774,14 @@
      "spot": 25728.55,
      "straddle": 215.6,
      "atm": 25750.0
+    },
+    {
+     "d": "2026-12-18",
+     "t": "18:30",
+     "pcr": 0.93,
+     "spot": 25728.55,
+     "straddle": 215.6,
+     "atm": 25750.0
     }
    ]
   },
@@ -4087,16 +4087,8 @@
      }
     ]
    },
-   "as_of": "2026-12-18T18:21:00.720493+05:30",
+   "as_of": "2026-12-18T18:30:58.077836+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-18",
-     "t": "10:10",
-     "pcr": 0.79,
-     "spot": 63506.2,
-     "straddle": 1400.75,
-     "atm": 63500.0
-    },
     {
      "d": "2026-12-18",
      "t": "10:20",
@@ -4404,6 +4396,14 @@
     {
      "d": "2026-12-18",
      "t": "18:21",
+     "pcr": 0.89,
+     "spot": 63909.6,
+     "straddle": 1262.3,
+     "atm": 63900.0
+    },
+    {
+     "d": "2026-12-18",
+     "t": "18:30",
      "pcr": 0.89,
      "spot": 63909.6,
      "straddle": 1262.3,
@@ -5901,7 +5901,9 @@
   }
  ],
  "brief": "Nifty closed at 25,728.55, up 0.27%, after a dragonfly doji (a candle where sellers pushed prices down but buyers pulled them back up), so the trend is bullish but weak. Foreign investors (FIIs) are heavily short index futures (betting on a fall), so a sudden short covering (closing those bets) could lift the market quickly. The biggest worry is oil, since Iran's tanker attacks in the Strait of Hormuz pushed Brent to 87.16 and raise India's import costs, while Trump's claimed trade deal with India is a positive that still needs official confirmation. Support is at 25,575 and 25,421, resistance at 25,851 and 25,973, with heavy call open interest (OI, open contracts) at 26,000 and heavy put OI at 25,000, max pain (the strike where most options expire worthless) at 25,750, and an expected range of 25,513 to 25,944. For option buyers, calls (CE, bets on a rise) only make more sense if Nifty holds above 25,575 and then crosses 25,851, while for option sellers, puts (PE, bets on a fall) below 25,575 are the safer side and calls near the market are best avoided. No high-impact event falls within the next three days, as the Sebi meeting on foreign investor disclosure rules and the Nifty expiry are both on 22 December, four days away.",
- "errors": [],
+ "errors": [
+  "Claude news rating: Unterminated string starting at: line 1 column 203 (char 202) (stop: end_turn)"
+ ],
  "ai_enabled": true,
  "alerts_enabled": true,
  "push_enabled": true,
