@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:11:58.677042+05:30",
+ "updated_at": "2026-12-22T18:01:01.609977+05:30",
  "market_status": "closed",
  "market_status_label": "Market closed",
  "indices": {
@@ -609,9 +609,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 89.72,
-   "change_pct": -0.98,
-   "week_pct": 7.88
+   "price": 90.01,
+   "change_pct": -0.66,
+   "week_pct": 8.22
   },
   {
    "symbol": "INR=X",
@@ -625,9 +625,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.11,
-   "change_pct": -0.05,
-   "week_pct": 0.37
+   "price": 106.13,
+   "change_pct": -0.03,
+   "week_pct": 0.39
   },
   {
    "symbol": "^TNX",
@@ -649,9 +649,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3603.3,
-   "change_pct": -0.9,
-   "week_pct": -3.61
+   "price": 3606.5,
+   "change_pct": -0.81,
+   "week_pct": -3.52
   }
  ],
  "fii_dii": {
@@ -754,12 +754,21 @@
     "dii_buy": 21493.93,
     "dii_sell": 13839.29,
     "dii_net": 7654.64
+   },
+   {
+    "date": "22-Dec-2026",
+    "fii_buy": 11542.58,
+    "fii_sell": 14076.89,
+    "fii_net": -2534.31,
+    "dii_buy": 15436.64,
+    "dii_sell": 12105.2,
+    "dii_net": 3331.44
    }
   ],
   "mtd": {
-   "fii": 2411.7699999999986,
-   "dii": 10185.35,
-   "days": 9
+   "fii": -122.54000000000133,
+   "dii": 13516.79,
+   "days": 10
   },
   "participant_oi": {
    "date": "2026-12-21",
@@ -823,6 +832,46 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "54f873dc2cbe",
+   "title": "US to persuade China to play 'more active role' in resolving Iran war crisis during Trump-Xi talks: Rubio",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRGZHUVZLNC1vaGg2MkltNllKcHlMZEFMZ0xpcUNIU256R2t6Z1diLW1xM0dOQllyOTVHM3A4blVROFptb3JBUzV6RDdXMm5nSkRnbVpJWmRGSVYxTmJYQzN2WF8tQ3YtWC1KNDliTnllUUttLW5fUVhrQXVlNW1ZT2NpbmVuYm1UenVPWG5jRERCbk94eFRsQXdOSWRiQ3UwcXNmOFZ1VzZQNVNQZmhFZzYtYVllT3RMTEd5akh5Nm9UbmxnRXZ4c3p0UWE0WjhUTkwzNkMwRlh5U21GSDNPa1hNcUJTSzByT1FCWnMxTXNGNXZEeEdDM0Eza2N6cnPSAYYCQVVfeXFMUDV4SG51QVlkTk84RHpxN2oyNTdhdVRrejJrQmRVMGRJbmE0a1Q0M0p4aEYtRXlHamJPNjZoU3VsSXVQSHNKdnpXMDZpdUdPY3ZZZmxQb056UTZHUkZFY3BLVDRRbkpHUDlWdDRlRjlXODJNanczMWNDODBBcjJleHgwZWNwZTJyckgzSkRfdDFsdjVOZzJ1T1d2anlPNzVYdENlMm1CVkdvWFhBNTBMRjdSNFBNbmNxUWVYWFkwaDBRc01lSmtrTlRENHh5aW91SzlucFBqd1BOcW1jRWtpdFYxdEt1di1YQmJLVlhtbldabVFoaWhENjg5QWh4UG8zVUpjTDR1dw?oc=5",
+   "summary": "US to persuade China to play 'more active role' in resolving Iran war crisis during Trump-Xi talks: Rubio &nbsp;&nbsp; BusinessLine",
+   "published": "2026-12-22T16:28:45+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "If the US and China cooperate to end the Iran war, oil could ease, which lowers costs for India's oil importers.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T18:01:01.609977+05:30",
+   "tries": 1
+  },
+  {
+   "id": "306b02499285",
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU1raUN1UkdpN1Z3ZGZZNTdaTG83NWtTRE1mSFVQMW1nNlhjWjhlTVJoSUdZU21ZeWI1Z21ZM1VubkpCc0Vqd1ZfTnRYVDdYZ3hVLVlFUjBDR1p4Q1IzUWNpdlFRVU14OXNZVDE1MEJZYXluemExMVpfeng0MFdWUkFyVW1kaGFBakM3SWY5ald1SF9OdHF3U212aTgzNkE2eWxXajZDNWp3ZDdfREFtONIBtgFBVV95cUxNR2xSUldWT0pLdlRaX1ZHXzZKOWFNZkJwR2k4cjVDN0lRSHdISFJ6c3dxYW1BMHNOZUQ3Vlc2c3hPQXQtOHh4ODRCcjZ1X2NNcnFUYnE2ckFiMkl3ZHpzQ2lyNmtvM1kyMmVyVGNpWVZkMDhsa0daQXNKamRwUEZmcWYxSGZvOGFjaUUtM2NKd0l6SFNQRVNJZHpVTW9rVlBnUVQ2Q2ZhWlV6cE9lUldPMlJ4V0Nndw?oc=5",
+   "summary": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi &nbsp;&nbsp; Al Jazeera",
+   "published": "2026-12-22T16:24:31+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "A new US strike in Iraq raises Gulf tensions, which can push crude higher and hurt India's oil-importing economy.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T18:01:01.609977+05:30",
+   "tries": 1
+  },
   {
    "id": "489d102944c3",
    "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
@@ -2229,23 +2278,41 @@
    "tries": 1
   },
   {
-   "id": "ba3aea2db662",
-   "title": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFNUDkxdVM2MkdKVDRpR3JWSlVfWlVneXRWUHhoTm96NldBM0NKbVlYb3lDS28yb3hlcDd0YmRsaHNvU19EQXhkelNLdkNwZnhodWFQekdmYW9YRFBnVnlhVVQ2VDhwdnVUNEFVTFlPRk5Kai1RN0FMX05RTDFtNVRVYUJpczB5UE5VZ0t5RFlsMDkyRjNUNVJXT3AwVFctNU9UOGd3?oc=5",
-   "summary": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz &nbsp;&nbsp; WSJ",
-   "published": "2026-12-20T16:26:17+05:30",
-   "impact": "high",
+   "id": "28c099162113",
+   "title": "US Markets Today: Nasdaq futures fall 1% as chip stocks slide on China curbs, crude oil fuels inflation worries",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-futures-fall-1-as-chip-stocks-slide-on-china-curbs-crude-oil-fuels-inflation-worries-11797936098448.html",
+   "summary": "US stock futures fell as the House approved tighter restrictions on chip exports to China, weighing on semiconductor shares. Rising oil prices renewed inflation concerns, while investors awaited US economic data, including November core PCE inflation, for clues on the Federal Reserve’s rate path.",
+   "published": "2026-12-22T16:26:37+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
+    "IT"
    ],
-   "why": "Attacks on tankers in the Strait of Hormuz threaten oil supply, and costlier crude hurts India, which imports most of its oil.",
+   "why": "Falling US tech stocks and tighter chip curbs can drag global sentiment, which often spills into Indian tech stocks.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-20T18:18:09.000975+05:30",
+   "first_seen": "2026-12-22T18:01:01.609977+05:30",
+   "tries": 1
+  },
+  {
+   "id": "d2b0016ce732",
+   "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
+   "summary": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening at 92.42, it reached 92.80 before closing provisionally at 92.79. Brent crude traded at USD 91.62, wh",
+   "published": "2026-12-22T16:22:05+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "IT",
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "A weaker rupee makes imports like oil costlier and can pull foreign investors out of Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T18:01:01.609977+05:30",
    "tries": 1
   },
   {
@@ -3134,62 +3201,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-22T10:11:01.349000+05:30",
    "tries": 1
-  },
-  {
-   "id": "1a8143767602",
-   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "summary": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications &nbsp;&nbsp; Reuters",
-   "published": "2026-12-22T02:05:27+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Banks"
-   ],
-   "why": "Changes to how the US Fed talks about interest rates can move global bond yields, which affect foreign fund flows into India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-22T02:46:20.199484+05:30",
-   "tries": 1
-  },
-  {
-   "id": "c2046625a117",
-   "title": "Iran vows to break US blockade in Strait of Hormuz",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFFETjYxcUNKMmNFQ2xrQ3dVWFVGN2tKeUZmNFpVVDV3ZTJBZGdDcXJKdWVkX251LTBCUUY4OXRpMHVib011RC0zamMxM090alhBZzhERV9tLVV0bUZfNVAtZm44azg2bEdaV3lNY0ZtSmQwU0RuQlI1SS1zSk1CVHF1OEYwazIxZzJlSTEzZkgzWkJJcWc?oc=5",
-   "summary": "Iran vows to break US blockade in Strait of Hormuz &nbsp;&nbsp; Anadolu Ajansı",
-   "published": "2026-12-22T01:57:14+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iran's vow to break the US blockade keeps Hormuz tensions alive, which can keep crude prices elevated.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-22T02:46:20.199484+05:30",
-   "tries": 1
-  },
-  {
-   "id": "503f18d4a3fe",
-   "title": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
-   "source": "www.thenationalnews.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNEpwNi11SGFOMGtUbTNjOC1kWjg1Y2tSNC13VzdhREl6UXAtd3dPck85QTFZZXdhSVhJQkgxR0tpa2V6Tm1vclJDd2dOSk9fVkdHQUd4TXUtS3pGYzZkNXNVYkRQc1dhalUtUXhyZTg4ZHpfZnlHbVB5NFRSZDA?oc=5",
-   "summary": "Trump again declares Iran is on brink of defeat as Democrats block defence bill &nbsp;&nbsp; www.thenationalnews.com",
-   "published": "2026-12-22T01:02:01+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Defence",
-    "OMCs"
-   ],
-   "why": "US political fights over the Iran war can shift expectations for the conflict, which affects oil prices and defence stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-22T04:02:46.824580+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3495,16 +3506,8 @@
      }
     ]
    },
-   "as_of": "2026-12-22T16:11:58.677042+05:30",
+   "as_of": "2026-12-22T18:01:01.609977+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-22",
-     "t": "09:10",
-     "pcr": 0.56,
-     "spot": 25570.9,
-     "straddle": 151.7,
-     "atm": 25550.0
-    },
     {
      "d": "2026-12-22",
      "t": "09:21",
@@ -3816,6 +3819,14 @@
      "spot": 25465.2,
      "straddle": 23.2,
      "atm": 25450.0
+    },
+    {
+     "d": "2026-12-22",
+     "t": "18:01",
+     "pcr": 0.68,
+     "spot": 25465.2,
+     "straddle": 23.2,
+     "atm": 25450.0
     }
    ]
   },
@@ -4072,7 +4083,7 @@
      {
       "k": 63800.0,
       "ltp": 160.75,
-      "p_otm": 80.1,
+      "p_otm": 80.2,
       "oi": 6026.0,
       "dist": 1061.0,
       "target": 80
@@ -4121,16 +4132,8 @@
      }
     ]
    },
-   "as_of": "2026-12-22T16:11:58.677042+05:30",
+   "as_of": "2026-12-22T18:01:01.609977+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-22",
-     "t": "09:10",
-     "pcr": 0.75,
-     "spot": 62873.85,
-     "straddle": 1189.8,
-     "atm": 62900.0
-    },
     {
      "d": "2026-12-22",
      "t": "09:21",
@@ -4438,6 +4441,14 @@
     {
      "d": "2026-12-22",
      "t": "16:11",
+     "pcr": 0.77,
+     "spot": 62739.0,
+     "straddle": 999.45,
+     "atm": 62700.0
+    },
+    {
+     "d": "2026-12-22",
+     "t": "18:01",
      "pcr": 0.77,
      "spot": 62739.0,
      "straddle": 999.45,
@@ -5993,7 +6004,7 @@
    "source": "news"
   }
  ],
- "brief": "Nifty closed at 25,465.2, down 0.38%, and the mood is sideways (no clear direction), with yesterday's hanging man candle (a candle that dips sharply after a rise, a warning if the next day closes lower). The biggest news is Iran's attacks and mines in the Strait of Hormuz (the narrow sea lane for oil tankers), which can push crude higher and hurt oil marketing companies (OMCs) and airlines, while today's Trump meeting with Israel's PM on Iran could affect that risk. Foreign investors (FIIs) net sold heavily and are heavily short index futures (bets on a fall), so a sudden short covering (closing of those bets) could cause a sharp jump, while domestic investors (DIIs) net bought, and Sebi's board meeting today on FPI rules is also on the calendar. Watch 25,272 (S1) and 25,634 (R1) as the nearby range edges, with the pivot (P) at 25,441. In options, 25,400 has the largest put open interest (OI, open contracts) as support, 25,500 has the largest call OI as resistance, and max pain (the strike where most options expire worthless) is 25,450. Since today is Nifty expiry, option buyers face fast time decay (options losing value as expiry nears) while price waits, and option sellers, who see a 25,442 to 25,488 expected range, have a range-bound day to work with, but a breakout is the main risk.",
+ "brief": "Nifty closed at 25,465, down 0.38%, in a sideways mood with no clear direction, and the main worry is the Iran war, where tanker attacks in the Strait of Hormuz keep Brent crude near $90, which hurts India's oil importers. Foreign investors (FIIs) sold a net Rs 2,534 crore in cash while domestic institutions (DIIs) bought Rs 3,331 crore, and FIIs are heavily short index futures (bets on a fall), so a sudden short covering (buying back those bets) could cause a quick jump. Watch support at 25,272 and resistance at 25,634, along with the big 25,400 put base (where many people have bet on a fall, which can act as a floor) and the 25,500 call cap, with max pain (the expiry level where option writers pay least) at 25,450 as today is Nifty expiry. Sebi's board meets today on FPI (foreign investor) rules, and Trump meets Israel's PM on the Iran war. Option buyers (people paying for options) only have a clear case if price breaks above 25,634 or below 25,272, since time decay (value lost each day) eats their premium while price stays in the range. Option sellers (people writing options) get a range-friendly day between those levels, but they need a stop-loss (a preset exit) in case price breaks out.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -6553,5 +6564,5 @@
    }
   ]
  },
- "brief_at": "2026-12-22T16:11:58.677042+05:30"
+ "brief_at": "2026-12-22T18:01:01.609977+05:30"
 }
