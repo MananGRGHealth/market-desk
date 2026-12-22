@@ -1,68 +1,62 @@
 {
- "updated_at": "2026-12-22T04:02:46.824580+05:30",
- "market_status": "closed",
- "market_status_label": "Market closed, opens 9:15",
+ "updated_at": "2026-12-22T08:00:58.335674+05:30",
+ "market_status": "pre",
+ "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25728.55,
-   "change": 68.3,
-   "change_pct": 0.27,
+   "price": 25562.55,
+   "change": -166.0,
+   "change_pct": -0.65,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-18",
-    "open": 25709.6,
-    "high": 25819.6,
-    "low": 25543.3,
-    "close": 25728.55,
-    "pattern": "Dragonfly doji",
-    "meaning": "Sellers pushed it down hard, but buyers brought it all the way back. Buyers are defending this level.",
-    "close_location_pct": 67.0
+    "date": "2026-12-21",
+    "open": 25730.15,
+    "high": 25761.15,
+    "low": 25532.85,
+    "close": 25562.55,
+    "pattern": "Bearish engulfing",
+    "meaning": "Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward.",
+    "close_location_pct": 13.0
    },
-   "trend": "bullish",
+   "trend": "sideways",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 25612.82,
-   "ema50": 24933.57,
-   "sma200": 24012.68,
-   "rsi": 57.2,
-   "atr": 311.0,
-   "hv10": 9.4,
-   "hv20": 15.6,
+   "ema20": 25608.04,
+   "ema50": 24958.24,
+   "sma200": 24013.08,
+   "rsi": 52.9,
+   "atr": 305.09,
+   "hv10": 8.6,
+   "hv20": 15.2,
    "levels": {
-    "R2": 25973.45,
-    "R1": 25851.0,
-    "P": 25697.15,
-    "S1": 25574.7,
-    "S2": 25420.85,
+    "R2": 25847.15,
+    "R1": 25704.85,
+    "P": 25618.85,
+    "S1": 25476.55,
+    "S2": 25390.55,
     "swing_high_20d": 26150.55,
     "swing_low_20d": 25343.85
    },
    "expected_range": [
-    25417.55,
-    26039.55
+    25257.46,
+    25867.64
    ],
    "next": {
-    "bias": "bullish",
-    "strength": "weak",
-    "score": 2.5,
-    "plan": "More likely to go up while it stays above 25,575 (support). If it crosses 25,851, the next stop is around 25,973. If it closes below 25,575, forget this view.",
-    "invalidation": 25574.7,
+    "bias": "bearish",
+    "strength": "moderate",
+    "score": -3.0,
+    "plan": "More likely to go down while it stays below 25,705 (resistance). If it breaks 25,477, the next stop is around 25,391. If it closes above 25,705, forget this view.",
+    "invalidation": 25704.85,
     "reasons": [
-     "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Dragonfly doji. Sellers pushed it down hard, but buyers brought it all the way back. Buyers are defending this level."
+     "No clear bigger direction (trend: sideways). Price is tangled around its 20-day and 50-day averages.",
+     "Yesterday's candle shape: Bearish engulfing. Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward.",
+     "It closed near the bottom of the day. Sellers were winning right till the end."
     ],
-    "buyer": "Buyers: calls (CE) have the better chance tomorrow if price holds above 25,575. Wait for it to cross yesterday's high before buying; don't buy just because it opens up.",
-    "seller": "Sellers: puts (PE) below 25,575 are the safer side to sell. Avoid selling calls (CE) close to the market."
+    "buyer": "Buyers: puts (PE) have the better chance tomorrow if price stays below 25,705. Wait for it to break yesterday's low before buying.",
+    "seller": "Sellers: calls (CE) above 25,705 are the safer side to sell. Avoid selling puts (PE) close to the market."
    },
    "candles": [
-    {
-     "d": "2026-11-05",
-     "o": 24378.05,
-     "h": 24579.9,
-     "l": 24296.3,
-     "c": 24536.6
-    },
     {
      "d": "2026-11-06",
      "o": 24538.2,
@@ -265,20 +259,27 @@
      "h": 25819.6,
      "l": 25543.3,
      "c": 25728.55
+    },
+    {
+     "d": "2026-12-21",
+     "o": 25730.15,
+     "h": 25761.15,
+     "l": 25532.85,
+     "c": 25562.55
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-11",
-    "to": "2026-12-18",
+    "from": "2025-12-12",
+    "to": "2026-12-21",
     "up_days_pct": 50,
     "direction_calls": 110,
-    "direction_pct": 47,
+    "direction_pct": 46,
     "by_bias": {
      "bullish": {
       "calls": 51,
-      "right": 25,
-      "pct": 49
+      "right": 24,
+      "pct": 47
      },
      "bearish": {
       "calls": 59,
@@ -302,64 +303,57 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 63909.6,
-   "change": 329.85,
-   "change_pct": 0.52,
+   "price": 62906.95,
+   "change": -1002.65,
+   "change_pct": -1.57,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-18",
-    "open": 63697.2,
-    "high": 64037.0,
-    "low": 63229.0,
-    "close": 63909.6,
-    "pattern": "Hanging man",
-    "meaning": "After rising, it dipped sharply during the day (hanging man). A warning sign if the next day closes lower.",
-    "close_location_pct": 84.0
+    "date": "2026-12-21",
+    "open": 63796.15,
+    "high": 63918.45,
+    "low": 62876.5,
+    "close": 62906.95,
+    "pattern": "Bearish marubozu",
+    "meaning": "Sellers pushed it down from open to close without a break (marubozu). Very strong selling.",
+    "close_location_pct": 3.0
    },
-   "trend": "bullish",
+   "trend": "sideways",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 63260.43,
-   "ema50": 60995.93,
-   "sma200": 57069.89,
-   "rsi": 58.8,
-   "atr": 975.46,
-   "hv10": 10.9,
-   "hv20": 21.7,
+   "ema20": 63226.76,
+   "ema50": 61070.87,
+   "sma200": 57079.21,
+   "rsi": 51.5,
+   "atr": 980.21,
+   "hv10": 13.2,
+   "hv20": 20.5,
    "levels": {
-    "R2": 64533.2,
-    "R1": 64221.4,
-    "P": 63725.2,
-    "S1": 63413.4,
-    "S2": 62917.2,
+    "R2": 64275.92,
+    "R1": 63591.43,
+    "P": 63233.97,
+    "S1": 62549.48,
+    "S2": 62192.02,
     "swing_high_20d": 65193.4,
     "swing_low_20d": 62546.2
    },
    "expected_range": [
-    62934.14,
-    64885.07
+    61926.74,
+    63887.16
    ],
    "next": {
-    "bias": "neutral",
-    "strength": "none",
-    "score": 1.5,
-    "plan": "No side is winning. Expect it to move between 63,413 (support) and 64,221 (resistance). Whichever side it closes outside of will likely decide the next move.",
-    "invalidation": null,
+    "bias": "bearish",
+    "strength": "moderate",
+    "score": -3.0,
+    "plan": "More likely to go down while it stays below 63,591 (resistance). If it breaks 62,549, the next stop is around 62,192. If it closes above 63,591, forget this view.",
+    "invalidation": 63591.43,
     "reasons": [
-     "The bigger direction is up (trend: bullish). Price is above its 20-day and 50-day average prices (moving averages).",
-     "Yesterday's candle shape: Hanging man. After rising, it dipped sharply during the day (hanging man). A warning sign if the next day closes lower.",
-     "It closed near the top of the day. Buyers were winning right till the end."
+     "No clear bigger direction (trend: sideways). Price is tangled around its 20-day and 50-day averages.",
+     "Yesterday's candle shape: Bearish marubozu. Sellers pushed it down from open to close without a break (marubozu). Very strong selling.",
+     "It closed near the bottom of the day. Sellers were winning right till the end."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 63,413 to 64,221.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 63,413 to 64,221 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: puts (PE) have the better chance tomorrow if price stays below 63,591. Wait for it to break yesterday's low before buying.",
+    "seller": "Sellers: calls (CE) above 63,591 are the safer side to sell. Avoid selling puts (PE) close to the market."
    },
    "candles": [
-    {
-     "d": "2026-11-05",
-     "o": 57102.8,
-     "h": 57847.65,
-     "l": 56718.2,
-     "c": 57773.65
-    },
     {
      "d": "2026-11-06",
      "o": 57812.9,
@@ -562,20 +556,27 @@
      "h": 64037.0,
      "l": 63229.0,
      "c": 63909.6
+    },
+    {
+     "d": "2026-12-21",
+     "o": 63796.15,
+     "h": 63918.45,
+     "l": 62876.5,
+     "c": 62906.95
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-11",
-    "to": "2026-12-18",
+    "from": "2025-12-12",
+    "to": "2026-12-21",
     "up_days_pct": 50,
-    "direction_calls": 105,
-    "direction_pct": 48,
+    "direction_calls": 104,
+    "direction_pct": 47,
     "by_bias": {
      "bullish": {
-      "calls": 58,
-      "right": 27,
-      "pct": 47
+      "calls": 57,
+      "right": 26,
+      "pct": 46
      },
      "bearish": {
       "calls": 47,
@@ -583,7 +584,7 @@
       "pct": 49
      },
      "neutral": {
-      "calls": 145,
+      "calls": 146,
       "right": 61,
       "pct": 42
      },
@@ -602,33 +603,33 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 13.39,
-   "change_pct": -5.44,
-   "week_pct": -9.83
+   "price": 13.62,
+   "change_pct": 1.72,
+   "week_pct": -9.02
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.73,
-   "change_pct": -1.43,
-   "week_pct": 4.66
+   "price": 88.38,
+   "change_pct": -1.82,
+   "week_pct": 4.25
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 92.36,
-   "change_pct": 0.07,
-   "week_pct": -0.02
+   "price": 92.3,
+   "change_pct": 0.01,
+   "week_pct": -0.08
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.14,
-   "change_pct": -0.14,
-   "week_pct": 0.21
+   "price": 106.25,
+   "change_pct": -0.03,
+   "week_pct": 0.32
   },
   {
    "symbol": "^TNX",
@@ -650,9 +651,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3634.6,
-   "change_pct": -1.18,
-   "week_pct": -1.49
+   "price": 3633.3,
+   "change_pct": -1.21,
+   "week_pct": -1.53
   }
  ],
  "fii_dii": {
@@ -824,6 +825,86 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "42467084b499",
+   "title": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
+   "summary": "Brent ​crude futures rose 12 cents, or 0.13%, to $90.73 a barrel by 0100 ‌GMT, while US West Texas Intermediate crude futures rose 2 cents, or 0.02%, to $81.69 a barrel",
+   "published": "2026-12-22T07:38:03+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Attacks near the Strait of Hormuz keep oil prices high, and costlier crude hurts India, which imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "47f31b6f218f",
+   "title": "Iran claims attack on US base in Kuwait as Gulf tensions escalate again",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdF8zVk9obnhSN3hEXzJvNVFTRHlhTmEtTEJ4VDltenpyV2U4TVpCeU5BNExVczJUalcwVmU2OWs1alNwVkhUdEVGOUJiOHVKMGQ4X1Rfam9xWDVNdndqN0Foa0hjLWNHNks5ZTF4TFJhNEYyNmY4V1gwa1Q2N3kwOGJBcEhJTWpLdjhjVUdhejZ6MVJrMjJ0b3VoRmpXd1VaSDZNVkRuNkxOcGl1c19hLVgzcmMzNHl6WkZOWUc3SlZVemFvblVZbHpicm9aRXJyMGfSAdcBQVVfeXFMT0I2OTdKZEpCMkd1d05FNC1yWnhWQkNjQWJHUDFhaUd1ZUpoTGFFelozcmlZUVMwRDc4NXNjcEJHYm1MV0N4eDk2QU81Q0RaYnhjM0o1TU5GWkotek5jbFJ6dnBoMk8zdThjWGV0TV9yQTdlREZTNkdzOFlXa09IYzNadHdDcVFYTG1JVHNVYV9pSFY1NHY0TEZVLUd1NXVQczVzRXpVbG1reDZlLVJTR3VlWl9IM3I0ZFVKSE9HdGhuVWduSGtsMjNEdXJlRWtPTWk2bHRlN00?oc=5",
+   "summary": "Iran claims attack on US base in Kuwait as Gulf tensions escalate again &nbsp;&nbsp; Business Standard",
+   "published": "2026-12-22T07:28:45+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Renewed Iran attacks on US bases raise the risk of higher oil prices, which hurts India's import bill and market sentiment.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "a915848ee7da",
+   "title": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted",
+   "source": "The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWQ3NDN2b2FnQTNFZHE0akRYSXBrRDM0SXJDSHhXeTRETnBPMllKUjVzTnpyM2g3QWFVWjU2YkJlamVFbVgtSzdnQ1hDSm1pZk1ocDVoQWJ5QnIxWC04VFRBcU40M3c4ZnNPcmQ5T3dOaGRkSDI0U19wQmFrVnpFSnZvSHN6MGUwWUJZRE1ZRW1zWmFVc2VGNDZadGxCVWlWRl9aWEVCelNaczdtTXEtMUl2cWN5dXoxcnRzZHBWWTVtMXPSAcoBQVVfeXFMTW9kV01FZVJyenV3allfXzdsUVBWLUh2MzBhUDQzRGtOTWNBaWhfeFk4ZWRCcXdNc0xEU2V5aXNlYUE3d2hGOGlIblJMeDFDNkgybXBmaDRrOFBfSXdKTVhGNzdES0NXSURMdWdnUXl4N0cxTHBvenpkamZPdm9UN25xWGs3YXE4YXVDUW1hVnNfRWdsQldoTE1hWHFldDQ4VVRGaXhIbHh0dGl3YlJ0eEZGR3pRUjhaSlI4STZBaHNOYVh1T0VDd25hUQ?oc=5",
+   "summary": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted &nbsp;&nbsp; The Indian Express",
+   "published": "2026-12-22T06:12:04+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "An Iran attack on a US base raises fears of higher oil prices, which hurt India's oil importers, airlines and paint makers.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "59d92aea5183",
+   "title": "Bitcoin Falls Below $45,000 as Iran Signals Move to Break US Maritime Blockade",
+   "source": "bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBS2tSZ19YbmlwWjJQZ1VpZTVIOTRjNjdtbDhLbW1jVndkOEVxMXhqOG9lZ3pCbzlXSnEzZ1JxZkVVWEFXc204LWJXMEpBbW5HQWJBdw?oc=5",
+   "summary": "Bitcoin Falls Below $45,000 as Iran Signals Move to Break US Maritime Blockade &nbsp;&nbsp; bloomingbit",
+   "published": "2026-12-22T05:14:23+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Iran breaking a US naval blockade could disrupt oil flows, making crude costlier for India's imports.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
   {
    "id": "bbdaa7a6f86b",
    "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping",
@@ -1647,23 +1728,157 @@
    "tries": 1
   },
   {
-   "id": "9f87868eff9c",
-   "title": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVm0wOEdRSzJxaEhsNzYxMVN5cVRvYUpRQ2NPWVZtY0t0TlRnZWNiLTBUbnI5d2JDR0ZiejJveDBYa2JLRjR4RTdET19sZEtyVC1iV3E1US1ZOHVGUUt3OEpQVHdwY0prLVoydGlKRUxPUXBlbXloanlfTU5ETFpjN0pCMnFwZkJ1UFBTbDFhY0UtaTRvdWR5RTFYNDNNcG1hMnBUbVF4MHpnUElGbzE1Q2JVU0hSSnZ3UW9JU1N3MmpiVXlRT0ZkNzAwNklWYzkwbXJtRmxvNnlmM0lCVmZ2YzRTQnJoVXFnTkNJ0gHwAUFVX3lxTE9JdE9hakk0REczcVptbzlva0tRdHJ6NDRpMW5RQ3hFUGtKTkRKcXBRd0hJM3BDazM3Nk1DZEVxa3ZhTGxjSW8xSWtxODNWMDBIbXZiSV9TZjhtNFI1NUo4eXlJTXhkQjhTV1hRcXFjNk1UbGVTdzRDOGpYRVhfXzJDdl9uX3ZjLTNzLVFiWGFWNHVmeVFBcXUzRWVIMk1iTXBWYnFSRFJnalZsdnNYV00tNXJuRzN3eTJzaFUyUVVMRXUtRVd1MWhMUkxKSUtDQmNSSHU5bUZfaFZNcHJ5N1NxWXZtZ2RreHRFSEdUUGE3Nw?oc=5",
-   "summary": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims &nbsp;&nbsp; The Times of India",
-   "published": "2026-12-20T06:30:02+05:30",
-   "impact": "high",
+   "id": "ae8c24fa9876",
+   "title": "GIFT Nifty gains, signals mildly positive start for Sensex, Nifty; Asian markets fall, Brent above $90",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeGdsNzlocER0MzFGQi1NTkVMRTRZNC1JTjVNTnhINXRhMndYXzNiN2lEdmVoelEtSzRvZjVDTDhOekQ2QzNmenJNY1d5b2JWR3BfTkc5STdnYm1BYW1aby1kYmpuOU1fY3JyV3IxTjVHREpDS1h1T1Z6RWx6clA0SThyc2RwczRqU29zWTRWV2otS2dxZ05STExJdXI3RFhtalZVN3dEbkdLMUY2WXlFMFlWVEZnNnZESlljMkFUckFHSUJaYVhfcV9pU04yNzVaRnJzQ1pFU3RGc1lWY2s2RHd6b0tpVFpjTHF2TTczZF8xTXRH0gH6AUFVX3lxTE1ZMVk5VVZXY2hlb0tOUG4zUUxwdUtOMWZnbjRyQ3RzZm5QWi1GYjNsSmFteG5PSGExTVNyOW1IVTQ1VS1yRXNSaXJjcHlLRVNzWm9WNndjN1gtSlhNZkl1MmdzNE50T19WMDRVMEQtemZkTnF2T1U1eTN6Nktqc1RtVWJwS3UwSmVCbllEQTMtZ1IxbERobndSUXRVOTBrMWd3SWpQaFJ0WmJfeVAxTjBHeGMtM2R6UzFPVmJ0Rm56X1RwYmlaQjdtRVhtakxuUl94X2xwRDZOTXZaYVNTRGkzRmI5TVRFY2dSWXRxbU5SeUI4dHVYRzZRY1E?oc=5",
+   "summary": "GIFT Nifty gains, signals mildly positive start for Sensex, Nifty; Asian markets fall, Brent above $90 &nbsp;&nbsp; Moneycontrol.com",
+   "published": "2026-12-22T07:52:54+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "OMCs",
     "Aviation",
-    "Paints"
+    "Broader market"
    ],
-   "why": "Tankers on fire in Hormuz threaten oil supply, pushing crude up and raising India's import bill and inflation worries.",
+   "why": "Brent crude above $90 raises India's import bill, pressuring oil marketing companies (OMCs) and airlines, while Asian markets fall.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-20T11:04:18.265208+05:30",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "05abeec1fc14",
+   "title": "Gold hits near three-week low; US inflation data in focus",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+   "summary": "Gold prices slid to a nearly three-week low on Tuesday as traders priced in the prospect of more Federal Reserve rate hikes. Spot gold and US futures each lost 0.1%, with markets assigning an 85% chance to a January increase. Elevated Treasury yields weighed on bullion, while investors awaited Wedne",
+   "published": "2026-12-22T07:50:56+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "NBFCs"
+   ],
+   "why": "Traders expect more US rate hikes, which pulls money away from emerging markets like India and can weigh on stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "508f18383890",
+   "title": "Dollar holds ground ahead of key US inflation reading",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+   "summary": "After profit-taking, the dollar steadied near a 21-month high as investors awaited US inflation data. The euro and pound rose slightly, while the dollar index recovered after falling in the prior session. Markets still anticipated further Federal Reserve rate hikes, with November core inflation fore",
+   "published": "2026-12-22T07:47:04+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "why": "A stronger dollar can weaken the rupee and hurt Indian stocks, especially importers and foreign investors' returns.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "3042bdfaec90",
+   "title": "Asian shares drift as US chip curbs revive concerns over AI trade",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html",
+   "summary": "MSCI's broadest index of Asia-Pacific ​shares outside Japan was down 0.8%, pulling back from a one-week high",
+   "published": "2026-12-22T07:39:01+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "IT",
+    "Semiconductors"
+   ],
+   "why": "New US chip curbs revive worries about AI stocks, which can drag global tech and sentiment in Indian IT names.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "4096efe2b835",
+   "title": "Key facts: Kotak Mahindra Bank gets RBI nod; Saha CEO approved; UPI affected",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa1lXbFo0RmZaNC0yeUtYazVfVTR3VlNFUUd0c3ZNdTd4NW9WVkFMdWNLN215bTVpOXhWc0lEc0k1eUJyQjVCb3ltdFJuN2syYnlBSURpczl0cnFzSE94T3RXcEF4MS1KLW1WMHRFMlVTV0VFaS1HZ1ZxNTJzdWc4QVFHWmhfX21ENlZuRW16M0RVTW1ud1RBeE4yNGFZYk1DRHJwSkZibVdSSWRxbnFqSWE0SVFEVVBXdE02eWJGdk5iX0VyMy1VN3c2QUgyTHJR?oc=5",
+   "summary": "Key facts: Kotak Mahindra Bank gets RBI nod; Saha CEO approved; UPI affected &nbsp;&nbsp; TradingView",
+   "published": "2026-12-22T07:30:00+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "Banks",
+    "Fintech"
+   ],
+   "why": "RBI approval for Kotak Mahindra Bank's CEO matters for the large private bank, and UPI disruption could affect payment apps.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "2f13a6dd08a0",
+   "title": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran",
+   "source": "Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CZnkxOFNqM3ctZ1d0WFFFQzdZQml2SmZBVXNoMlBodHpfVFNDUFFrR0dPWmNtVzVsaWlDUTdLczJqRG5hN0xQa3ZEVWJEbE5oUXc?oc=5",
+   "summary": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran &nbsp;&nbsp; Iran International",
+   "published": "2026-12-22T06:55:22+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Threats of retaliation between Iran and Gulf states raise the chance of a wider conflict that pushes oil prices up.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "c954e74c3206",
+   "title": "Eisenkot Meets Trump as Iran Decision Looms",
+   "source": "الحرة",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wdnJDOWV5eEJzN0didjJfaFRhVThYcDVLQUJhdTB4VFdyRzNCbTBycEZvU3Z0cjhoV2xHTW9kVjI1Zw?oc=5",
+   "summary": "Eisenkot Meets Trump as Iran Decision Looms &nbsp;&nbsp; الحرة",
+   "published": "2026-12-22T06:50:37+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "OMCs",
+    "Defence"
+   ],
+   "why": "A pending Iran decision after a US meeting could either calm or escalate Gulf tensions, moving oil prices in either direction.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
+   "tries": 1
+  },
+  {
+   "id": "660df29b230d",
+   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "summary": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks &nbsp;&nbsp; Bloomberg.com",
+   "published": "2026-12-22T06:02:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Paints",
+    "Aviation"
+   ],
+   "why": "Rising crude oil prices raise fears of higher inflation, which can hurt stocks sensitive to costs and interest rates.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T08:00:58.335674+05:30",
    "tries": 1
   },
   {
@@ -2947,213 +3162,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-21T08:00:56.986619+05:30",
    "tries": 1
-  },
-  {
-   "id": "7a0700119230",
-   "title": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNm5TdFJFSTJUcGFlVUY4a0Y1aEZkaVBiamJHSF9qOHZNMDBYVHk1LUUtRXYzX01RQVhieFgxT1NFakZzRDEzUkJIaXRDNU9ud0VZRUdOTGkzSmJuX2tneFBvZFJObDRmYWI4TDhyX0lGNUdQX0lhazlLR3RaUVNXblFQVVMxd3gxMkVocXZUQkc2S0N3NVZhT0dDUkhqU1NvaXhJNmxxYmI4S3dGcjhHaDY2cGZFQzVNTjVrNWRETUVoTndoLTlCZWlleFJHZWNLVkRtMVBIdEVFSzNld0hNQWlXanA2T25jeEFrNjJMekM1RDYyaC1MTWl30gH_AUFVX3lxTE9mNzZ1TTQ3Q2dVVng1NXRhV0hkVnVPcHAyczJwZVlrSzhSU05DYXhxSEZvWGtSSi1EUGpwMkluMXRCUmZucTRjdHJpSnlYa3VVdEhDOUxlNmFRNnpzVU9hS0R3MmhhZUlTUV9TUWl2Szlyc3piUkF2aWhHTXZSM2sxNUNjVzM3cFozS0pITHFiX1BCd1BNTGRnYWxmQWotUWR0NlhNSERsRllMajJNOG1TVG82d0ZVcVh4WXYxdWh6b24wRFBFcGpZV3lPa3Z4WVY5UHRwSXc2OURVWkZhUWFEXzY3VlVDN0dQZzhreG9TRXp5dFhtNDdmckdvbkcxOA?oc=5",
-   "summary": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets &nbsp;&nbsp; CNBC TV18",
-   "published": "2026-12-21T06:38:02+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Brent near $91 plus Houthi strikes on Saudi targets raise fears of a wider oil supply shock for India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T08:00:56.986619+05:30",
-   "tries": 1
-  },
-  {
-   "id": "38e6ec5d2538",
-   "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0NzaE9yNUE3WndENkpVTUpkX3lfdnVWSHJVQmZGMWVwOGcxR3JIbHpkSml6MjVvd2ctSDZUcGFmVS1GWXdqSmJ0aFUwaUdFc0w0NGxlV0tRS3BSUzBwUmU1eFBvQ3k2b0ZYM21abHFtNFpQeTJlZXZxem9KUU1TaGk4N2JqQS12TTE4LUJadDVZLTJLQTVxVVJGZU1fa2d6QnFReVRqOXdXcGdHdHpGZzFiOS1rRDNrMkp5Y1A4ckFLOUk?oc=5",
-   "summary": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations &nbsp;&nbsp; WSJ",
-   "published": "2026-12-21T06:32:00+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "IT"
-   ],
-   "why": "Expected US rate hikes can pull foreign investors away from emerging markets like India and weaken the rupee.",
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T08:30:59.093988+05:30",
-   "tries": 2,
-   "event": null
-  },
-  {
-   "id": "7b87c70ce418",
-   "title": "SEBI rethinks the broker’s error account",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFd4ZlNPS2VSbDhkenVCZURPUHl2MExsOVVvWFd4SFFLaHNUUlhNQ0U3RHN6RXFDcUtWUWlGTGV4STlyQ0I3Rnk1enhHWHlBQ2ZjMFZqamdwTWM2d2Z1N3RlZFpWUE5BbVMtZ05BMFZtOWNWcHJQLWpvYWI4TnpWVllVRU9WdW4tMjU2WGdYWGdHc0ljbkl0YkZCTzdFRnhOSk5qdFRqUdIBrgFBVV95cUxObmxUNURyUFctQS1FdTBOYzJ3aEllMy12REV3dThydHdfYUZrSlZIUE5vb0pFNTZHTTVtN3BuaVVOSkJhOGR5MTZMT3gzWE9XSFpTSXBKX1VhUkhKcmRPd0RGTWQ5OS1iTGRHUUs0ekZ2Z29YUXg0YVJGa0lZb3ZKMXpCRkxEWVpSU2tnNzFZd3BOczdZUkZzczBteGJGSjdqRF9TeUFLai0wYl9IT3c?oc=5",
-   "summary": "SEBI rethinks the broker’s error account &nbsp;&nbsp; BusinessLine",
-   "published": "2026-12-21T06:10:00+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Brokerages"
-   ],
-   "why": "A SEBI (market regulator) rethink of broker error accounts could change how brokerage firms handle trading mistakes.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T08:00:56.986619+05:30",
-   "tries": 1
-  },
-  {
-   "id": "27b0743e7e82",
-   "title": "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0FCeEJwTmxRckVZLTlHS1RnTGFueFVpbzNjTGEtaF9ScDJwR0ZwRUFQS0lnRlFpSkZnUURPTXhBcFlVbk1kUC1haTZoTTJKYWJMdzRYU1RxVmxSWndLbFgtbmMzU3FNWVpUdWhhSV9JR0lhcHNSMTNzYlJCM1NidFVPVGlxM0FrYV8yRjc4MGxORDk5M3BBdE5uUkV4VkV5T2lKRVVrek5IVDVLbXRCbjNYbURPeWZUN1F4bFowbGE3X05jTk9FY0NBcXBFcENrZVQ0?oc=5",
-   "summary": "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM &nbsp;&nbsp; ANI News",
-   "published": "2026-12-21T06:01:00+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "A US blockade of Iran keeps oil supply tight, which can push crude prices up and pressure Indian oil importers.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T06:10:22.237784+05:30",
-   "tries": 1
-  },
-  {
-   "id": "0cb697969e10",
-   "title": "Saudi-led coalition says Iran-backed Houthis strike Jeddah gas company",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa21VQWV1ZmIwcVFqX1RvcVhybXZTb3VyRjZuZFR0cUFoSEw3NDZPRFpYY2tnVUxmcjIzUlhscGVkMnZIMFJwS0VMc3hBWHZwMGRhekpuaGNGWEVEQkJXbUdEczR4TVJfVzZtbGhMc2xtVldOZ1AzeDFIbjBOUjJqaEJya2pSRlJHNUw0aDdMM2ZrRV9DSWNLOElxOVFybE1ZZXUtaVNEeUYyZGxKQXA0Y2Jfdw?oc=5",
-   "summary": "Saudi-led coalition says Iran-backed Houthis strike Jeddah gas company &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-21T05:08:40+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Houthi attacks on Saudi energy assets raise oil supply worries, and higher crude prices add to India's import bill.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T06:10:22.237784+05:30",
-   "tries": 1
-  },
-  {
-   "id": "678f1ca5f0a2",
-   "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0dmWUwwd3BwNlI2aGxTMmliY2RicTUzRks2LWZzLU5vdjFTc1J3RGtleTYtQThDSjRlTS1qRlE1djc0SklzcnRDUTNBZTBYOG9lY3JIcHNQWmVURmdpLW55VURzbTJvODRwUHFXOGhJYmZ2cUtKYUp3ckxURncxYVhQVVpQQlh6N3FxZ3ZjOEFqN2pwOEtTSTZ4Zm16YUpWeGtHeXhsTWZKZ0g4Mm54VHZ1NnpKU1lKLVZZTWJxR1AwRElweXJsd0JmLW5Gc281d1o3QWlPcw?oc=5",
-   "summary": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz &nbsp;&nbsp; Anadolu Ajansı",
-   "published": "2026-12-21T03:06:25+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Another tanker fire near Hormuz keeps oil supply risk high, which can raise crude costs for India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T08:00:56.986619+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9e40bb51cd35",
-   "title": "RBI rate hike: Should you sell debt funds or pause your SIP?",
-   "source": "Value Research",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkhjYkFRb2FFLTBwWjFJMzZKQW80TVRNR2xWeFBKQnhFclcwY3lpeGt0Z0FzMmFhVWU5VzV3dWV1U3JkekxZTEFWeEJucU0zYVUycHpyX0EzbWxyUFhTSWxxWXB2OG5ubGpOSDU3YVpZbDVoSlQ3cUVPOW5aLW1Ld0VqanoxVjlrVzZLNHZ0NnppeWNjZldib2gwc3hmVzBmTnJlNVladXE?oc=5",
-   "summary": "RBI rate hike: Should you sell debt funds or pause your SIP? &nbsp;&nbsp; Value Research",
-   "published": "2026-12-21T00:00:45+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "Auto",
-    "Real Estate"
-   ],
-   "why": "Higher RBI rates make borrowing costlier, which can slow loan growth and weigh on rate-sensitive stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T01:02:45.911007+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6f91d8a16215",
-   "title": "Iran orders another nationwide shutdown as energy shortages deepen",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nc09HQ19iMG43dExiWjJCdnMtamVldzNFdUNOWHNXRVVac3c2al9iOF9BWVJ5X285RG5sMHRSbG5lZjIzS2tET2pyNmcxT3ZjbVE?oc=5",
-   "summary": "Iran orders another nationwide shutdown as energy shortages deepen &nbsp;&nbsp; Iran International",
-   "published": "2026-12-20T23:56:00+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "OMCs"
-   ],
-   "why": "Iran's energy shortages may cut its oil output and exports, which tightens global supply and can lift crude prices.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T06:10:22.237784+05:30",
-   "tries": 1
-  },
-  {
-   "id": "5d0e65cbc710",
-   "title": "Amid liquidity crunch, banks want RBI to free up funds under FERR",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWFkd0ZlLWRYTDkxaE5KcTlGWmhVSjZnRG5vanFCT0lBVnJVMzVZNmlLOUMxM3dFWlFiektYY2pjeTUxVjJZQjVqYl9fOEVvSWhWZy1FZWNjOS0zc1ZyNXdKb2trMlNWbFZsUlR1LTNlTDc3YWVGc0c5VWFabmhqMkJXeHAzWEQxOTJHMnNraFppcDBLZWpiTVlZMUc2SzdTSnhBc1JKYmJRRmNwdk1qdWJzRW5nU3QyV2UwcXE0elh5TExnbUtBXzM2NHRBakV6Qk14TzB5SjdtbWd5bFY1ZDYyTTVpQdIB6wFBVV95cUxPMUpZQ2Z1U0cxeUVVc0wtdGF4cElia21GMnk3Q2NJSnVkUW9VZ0J0aEozVlJkdjF0Z2xyQVpaamstTkN2V3Y0c2E2X1U1TFRBQ3lJNEF2MUtBZkxka29tMmt4RXZuYlllbmh5TGJRRF9ubk9iSHZKLW40YUl6eDdqTEVQQzltcmhzcTEtTko3YnlFOUZpX0FtR2JvTWw5ZzRJUDlQOHBLRlBQdk1Wd1RnTHcxTTNnTWRkQlBGZEY1OVAwUG1aSzY1dURhRzBqZzBWQTJfY3lVbG56NC1NMGg1MlFIZk1pcXpDZTFz?oc=5",
-   "summary": "Amid liquidity crunch, banks want RBI to free up funds under FERR &nbsp;&nbsp; The Economic Times",
-   "published": "2026-12-20T23:46:11+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Banks"
-   ],
-   "why": "Banks want RBI to free up locked funds because cash is tight, so the outcome affects lending capacity and bank shares.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T01:02:45.911007+05:30",
-   "tries": 1
-  },
-  {
-   "id": "a6854f235c24",
-   "title": "Greater risk, higher price? Iran targets American troops with chilling warning as Trump arms Israel",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV3kxR2dvVVVpWmdHU1M2eklEMHl0N3dBY1BwZTFsNm5jZXZiaWM1dl9NZ25sc1pHX0tZTkJSTUxNVUJDcXZxcnBya01TUmpVSlJFdzhZYmYwUC1pQ2t1UDdxNmZsQnNvSGxBZFl4bTU4NmFueE15SmZKcFdpQ2U4QTBGanN5bU1Ldk5BbkFPaHVSVWtpQ3ZUeEx2TXdldFVrcjhmOHZLc0FORXlrZnF1RDF4b2J5bmsyN0ZzajdNX0lTZHZfaG5jSVdqUktCc3VKWGlQM1B6LVlrNmx3MmhUcWwwSGR2LWtCN0tzclZmdWJXZzZmc29NWHpRTQ?oc=5",
-   "summary": "Greater risk, higher price? Iran targets American troops with chilling warning as Trump arms Israel &nbsp;&nbsp; Hindustan Times",
-   "published": "2026-12-20T23:16:43+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iran threatening US troops while the US arms Israel raises the risk of wider conflict and higher oil prices.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T01:02:45.911007+05:30",
-   "tries": 1
-  },
-  {
-   "id": "0576b34983fb",
-   "title": "Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian",
-   "source": "ET Auto",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM2UwUXFQTEZnX2huSlM3bmNndHQ2bDlMM09WMHZ3alZCMl9oZXUxd3U2a0pWdEhnWURyZWxDQWxmMTlVNnVSTHZGeU1IQUh3eXpSTnA2dTRBeDF3c3U5dnBMWlpEcUlDeHU1cFZJZFhrODZQTEFFM2xSWk0wcS1wVHQzaGhPY0hqYnpkSW5DV0VTeTZiZk45d25Md2Q2a0JjbEZxNXBYWGIyR081RTdvamNWYTFNU1BOTGZLcFdIRzlNeGo2TjEzOXVPcFpuZk9XdkItZ2xBNkpLanpWU3hJQnlGQ0FwZGNQbzRpNkl30gHzAUFVX3lxTFAtVTB3Y0d5cXdqVWF1WlZ3ZGh5Nm9xMUpPTW1EWGpyZi1NY1hDc043ZHhxam1JY2RpQ0liYkpsYjdNNnJaeE1acHJHMVBVN0tqbjl6TlVlUzZKMnIweVd1Q1FGVmVpY3pLLTRBc251dV9ndi1jellOR2VyRmJ1N1ZjMGFGVVFwbUluVEZIbW0xQjVKN1oxYmlCWnRIRndweEwzcVl0dzQ1aUhnMGdZckhrbHRVbm42b0RTYXBGOGV2T2dHYWpqS2ItWTc4b3ZXVTBSSXdva2RBaEliX3kyNkNZQkY1eTlacWh4UDJJWVpjcF9ibw?oc=5",
-   "summary": "Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian &nbsp;&nbsp; ET Auto",
-   "published": "2026-12-20T21:50:08+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "OMCs"
-   ],
-   "why": "Iran finding ways around sanctions to keep selling oil may limit a supply shortage, which eases pressure on India's oil costs.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T01:02:45.911007+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3459,7 +3467,7 @@
      }
     ]
    },
-   "as_of": "2026-12-22T04:02:46.824580+05:30",
+   "as_of": "2026-12-22T08:00:58.335674+05:30",
    "pcr_today": [
     {
      "d": "2026-12-22",
@@ -3492,6 +3500,14 @@
      "spot": 25562.55,
      "straddle": 151.7,
      "atm": 25550.0
+    },
+    {
+     "d": "2026-12-22",
+     "t": "08:00",
+     "pcr": 0.56,
+     "spot": 25562.55,
+     "straddle": 151.7,
+     "atm": 25550.0
     }
    ]
   },
@@ -3514,7 +3530,7 @@
     61717.0,
     64097.0
    ],
-   "atm_iv": 15.98,
+   "atm_iv": 17.1,
    "pcr": 0.75,
    "chg_pcr": -0.03,
    "max_pain": 63500.0,
@@ -3746,58 +3762,58 @@
    "seller_strikes": {
     "ce": [
      {
-      "k": 64100.0,
-      "ltp": 206.9,
-      "p_otm": 80.4,
-      "oi": 5320.0,
-      "dist": 1193.0,
+      "k": 64200.0,
+      "ltp": 184.75,
+      "p_otm": 80.6,
+      "oi": 7185.0,
+      "dist": 1293.0,
       "target": 80
      },
      {
-      "k": 64400.0,
-      "ltp": 147.35,
-      "p_otm": 85.6,
-      "oi": 7149.0,
-      "dist": 1493.0,
+      "k": 64500.0,
+      "ltp": 132.2,
+      "p_otm": 85.3,
+      "oi": 24603.0,
+      "dist": 1593.0,
       "target": 85
      },
      {
-      "k": 64800.0,
-      "ltp": 94.2,
-      "p_otm": 90.6,
-      "oi": 8774.0,
-      "dist": 1893.0,
+      "k": 64900.0,
+      "ltp": 84.9,
+      "p_otm": 90.0,
+      "oi": 4233.0,
+      "dist": 1993.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 61600.0,
-      "ltp": 160.45,
+      "k": 61500.0,
+      "ltp": 147.95,
       "p_otm": 80.9,
-      "oi": 1506.0,
-      "dist": 1307.0,
+      "oi": 17037.0,
+      "dist": 1407.0,
       "target": 80
      },
      {
-      "k": 61300.0,
-      "ltp": 122.15,
-      "p_otm": 85.3,
-      "oi": 1768.0,
-      "dist": 1607.0,
+      "k": 61200.0,
+      "ltp": 107.65,
+      "p_otm": 85.2,
+      "oi": 2429.0,
+      "dist": 1707.0,
       "target": 85
      },
      {
-      "k": 60800.0,
-      "ltp": 70.9,
-      "p_otm": 91.1,
-      "oi": 2060.0,
-      "dist": 2107.0,
+      "k": 60700.0,
+      "ltp": 68.6,
+      "p_otm": 90.1,
+      "oi": 1244.0,
+      "dist": 2207.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-22T04:02:46.824580+05:30",
+   "as_of": "2026-12-22T08:00:58.335674+05:30",
    "pcr_today": [
     {
      "d": "2026-12-22",
@@ -3826,6 +3842,14 @@
     {
      "d": "2026-12-22",
      "t": "04:02",
+     "pcr": 0.75,
+     "spot": 62906.95,
+     "straddle": 1189.8,
+     "atm": 62900.0
+    },
+    {
+     "d": "2026-12-22",
+     "t": "08:00",
      "pcr": 0.75,
      "spot": 62906.95,
      "straddle": 1189.8,
@@ -4485,7 +4509,7 @@
     "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 63,054.",
     "In the last hour, every bounce stopped lower and every fall went lower (lower highs, lower lows). That is a downtrend."
    ],
-   "seller_note": "Today's move (1,025 pts) is already bigger than a normal day (975 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
+   "seller_note": "Today's move (1,025 pts) is already bigger than a normal day (980 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
    "buyer_note": "The big move has already happened today. Buying now is chasing; late buyers often get trapped when price snaps back. Only buy on a fresh breakout, with a tight stop-loss. It's late in the day: bought options lose value fastest now, especially near expiry.",
    "bars": [
     {
@@ -5254,8 +5278,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 13.39,
-  "percentile_1y": 40,
+  "vix": 13.62,
+  "percentile_1y": 45,
   "low_1y": 9.15,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
@@ -5347,7 +5371,7 @@
    "source": "news"
   }
  ],
- "brief": "The market leans slightly bullish (trend is up) because Nifty rose 0.27% and sits above its 20-day and 50-day moving averages (average prices over those periods), but the mood is weak. The biggest worry is the Strait of Hormuz shipping attacks, which push crude oil higher, and India imports most of its oil, so costs rise for Indian companies. Foreign investors (FIIs) net sold 9,429.67 on 21 Dec, while domestic investors (DIIs) net bought 7,654.64, and a sudden short covering (traders closing bets against the market) could cause a sharp jump. Support sits at 25,575 and then 25,421, and resistance at 25,851 and then 25,973, with the biggest call open interest (contracts betting on a rise) at 26,000 and the biggest put open interest (contracts betting on a fall) at 25,500. For option buyers, time decay (options losing value as expiry nears) is a risk if the market stays range-bound, while for option sellers the expected range of 25,411 to 25,714 looks workable, but a breakout would hurt them. Sebi's board meets today on FPI (foreign investor) rules and SME IPO limits, and Nifty expires today too, so expect sharp moves near the close.",
+ "brief": "Nifty closed at 25,562.55, down 0.65%, after a bearish engulfing candle (sellers swallowed the previous green day), so the mood leans bearish, though the wider trend is still sideways. The main news is Iran's attacks and shipping threats around the Strait of Hormuz, which keep crude oil high and hurt India, since it imports most of its oil. Foreign investors (FIIs) net sold 9,429.67 while domestic investors (DIIs) net bought 7,654.64, and FIIs are heavily short index futures (betting on a fall), so a sudden short covering (buying back to close those bets) could cause a sharp bounce. Key levels are resistance at 25,705 and support at 25,477, then 25,391; the biggest call open interest (OI, open contracts) sits at 26,000 and 25,600, the largest put OI is at 25,500, and today's expiry (the day contracts end) has max pain (the strike where most options expire worthless) at 25,600. For option buyers, puts (PE) look better only while price stays below 25,705 and breaks 25,477, while for option sellers, calls (CE) above 25,705 are the side the data favours, and selling puts (PE) close to the market is risky. Sebi's board meets today on FPI rules and SME IPO limits, and the next Nifty expiry is on 29 December.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -5909,5 +5933,5 @@
    }
   ]
  },
- "brief_at": "2026-12-22T04:02:46.824580+05:30"
+ "brief_at": "2026-12-22T08:00:58.335674+05:30"
 }
