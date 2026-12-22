@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T13:10:50.303866+05:30",
+ "updated_at": "2026-12-22T13:20:48.027969+05:30",
  "market_status": "open",
  "market_status_label": "Market open",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25269.45,
-   "change": -293.1,
-   "change_pct": -1.15,
+   "price": 25318.0,
+   "change": -244.55,
+   "change_pct": -0.96,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-21",
@@ -27,8 +27,8 @@
    "sma200": 24013.08,
    "rsi": 52.9,
    "atr": 305.09,
-   "hv10": 9.9,
-   "hv20": 14.4,
+   "hv10": 9.4,
+   "hv20": 14.2,
    "levels": {
     "R2": 25847.15,
     "R1": 25704.85,
@@ -303,9 +303,9 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 62033.0,
-   "change": -873.95,
-   "change_pct": -1.39,
+   "price": 62255.65,
+   "change": -651.3,
+   "change_pct": -1.04,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-21",
@@ -324,8 +324,8 @@
    "sma200": 57079.21,
    "rsi": 51.5,
    "atr": 980.21,
-   "hv10": 14.5,
-   "hv20": 17.7,
+   "hv10": 13.8,
+   "hv20": 17.4,
    "levels": {
     "R2": 64275.92,
     "R1": 63591.43,
@@ -603,17 +603,17 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 13.74,
-   "change_pct": 0.9,
-   "week_pct": -3.56
+   "price": 13.63,
+   "change_pct": 0.07,
+   "week_pct": -4.35
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.54,
-   "change_pct": -2.28,
-   "week_pct": 6.46
+   "price": 88.63,
+   "change_pct": -2.19,
+   "week_pct": 6.56
   },
   {
    "symbol": "INR=X",
@@ -627,9 +627,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.3,
-   "change_pct": 0.13,
-   "week_pct": 0.55
+   "price": 106.28,
+   "change_pct": 0.11,
+   "week_pct": 0.53
   },
   {
    "symbol": "^TNX",
@@ -651,9 +651,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3612.9,
-   "change_pct": -0.63,
-   "week_pct": -3.35
+   "price": 3611.0,
+   "change_pct": -0.68,
+   "week_pct": -3.4
   }
  ],
  "fii_dii": {
@@ -825,6 +825,26 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "d1ed2c4dd68f",
+   "title": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz",
+   "source": "Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
+   "summary": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz &nbsp;&nbsp; Anadolu Ajansı",
+   "published": "2026-12-22T13:10:04+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "A mined tanker in Hormuz threatens oil supply, and costlier crude hurts India's import-heavy economy and fuel-using businesses.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-22T13:20:48.027969+05:30",
+   "tries": 1
+  },
   {
    "id": "5269ee4a8d7f",
    "title": "Iran claims attack on US-linked Patriot system in Kuwait as regional conflict widens",
@@ -3159,26 +3179,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-21T15:00:53.959841+05:30",
    "tries": 1
-  },
-  {
-   "id": "0fd6664b30a0",
-   "title": "Oil shock: West Asia conflict adds $25 bn to India’s crude oil import bill in just 7 months",
-   "source": "Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeV9EYUM2M3RHUzRaVXNsU3dqQWZGQkFSSXBsdGJ2NWhERkMzSElFQ3RGcmU4ZElDTWhXNlc3dVAtYnF6NUU0YTN1MlR1dGdVWjY2X2dWOXA4YWJNUGZDczZhTjJMNmFtVjQwVVhmaXR0T2lGRVQwQ2tVNC1sSGdqa0tTamZITTMtZGJoUk8tRTJWR1F5QVpkZlRyLWpOOVpXaWxNSy1uRFJodmRIUVhvME1oZnRHZGZJSURpVGluN05KQXA5UzRWb2I1RnJGWkdjclI0MzdaaERIQmwyOVY5eHBB?oc=5",
-   "summary": "Oil shock: West Asia conflict adds $25 bn to India’s crude oil import bill in just 7 months &nbsp;&nbsp; Upstox",
-   "published": "2026-12-21T14:39:22+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Costlier crude oil raises India's import bill, weakens the rupee, and squeezes fuel-heavy firms like oil marketing companies (OMCs).",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-21T14:50:46.652239+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3766,7 +3766,8 @@
      "straddle": 74.1,
      "atm": 25300.0
     }
-   ]
+   ],
+   "stale": true
   },
   "banknifty": {
    "spot": 62047.1,
@@ -4352,31 +4353,31 @@
      "straddle": 1099.6,
      "atm": 62000.0
     }
-   ]
+   ],
+   "stale": true
   }
  },
  "intraday": {
   "nifty": {
    "name": "Nifty 50",
    "session": "2026-12-22",
-   "last_bar": "13:10",
-   "price": 25269.45,
+   "last_bar": "13:20",
+   "price": 25318.0,
    "prev_close": 25553.7,
-   "change": -284.25,
-   "change_pct": -1.11,
+   "change": -235.7,
+   "change_pct": -0.92,
    "day_high": 25609.05,
    "day_low": 25247.95,
    "or_high": 25609.05,
    "or_low": 25449.25,
-   "supertrend": 25331.51,
-   "rsi": 25.1,
+   "supertrend": 25332.47,
+   "rsi": 45.6,
    "bias": "bearish",
    "score": -3,
    "lines": [
     "It has dropped below the low of the first 15 minutes (25,449, opening range breakdown). Sellers are in control.",
     "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,332.",
-    "It has fallen too fast in the short term (5-min RSI 25, oversold). A small bounce often comes."
+    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,332."
    ],
    "seller_note": "Today's move (361 pts) is already bigger than a normal day (305 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
    "buyer_note": "The big move has already happened today. Buying now is chasing; late buyers often get trapped when price snaps back. Only buy on a fresh breakout, with a tight stop-loss.",
@@ -4759,37 +4760,54 @@
     },
     {
      "t": "13:10",
-     "o": 25269.45,
-     "h": 25269.45,
-     "l": 25269.45,
-     "c": 25269.45,
-     "e": 25319.99
+     "o": 25277.2,
+     "h": 25283.1,
+     "l": 25263.05,
+     "c": 25268.55,
+     "e": 25319.91
+    },
+    {
+     "t": "13:15",
+     "o": 25268.5,
+     "h": 25316.2,
+     "l": 25267.3,
+     "c": 25301.6,
+     "e": 25318.24
+    },
+    {
+     "t": "13:20",
+     "o": 25318.0,
+     "h": 25318.0,
+     "l": 25318.0,
+     "c": 25318.0,
+     "e": 25318.22
     }
    ]
   },
   "banknifty": {
    "name": "Bank Nifty",
    "session": "2026-12-22",
-   "last_bar": "13:10",
-   "price": 62033.0,
+   "last_bar": "13:20",
+   "price": 62256.15,
    "prev_close": 62923.5,
-   "change": -890.5,
-   "change_pct": -1.42,
+   "change": -667.35,
+   "change_pct": -1.06,
    "day_high": 63051.6,
    "day_low": 61823.25,
    "or_high": 63051.6,
    "or_low": 62535.15,
-   "supertrend": 62086.8,
-   "rsi": 38.2,
-   "bias": "bearish",
-   "score": -3,
+   "supertrend": 62007.9,
+   "rsi": 59.5,
+   "bias": "sideways",
+   "score": 1,
    "lines": [
     "It has dropped below the low of the first 15 minutes (62,535, opening range breakdown). Sellers are in control.",
-    "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 62,087."
+    "Price keeps crossing its short-term average line (21 EMA). It is moving up and down without direction (choppy).",
+    "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 62,008.",
+    "In the last hour, every rise went higher and every dip stopped higher (higher highs, higher lows). That is an uptrend."
    ],
    "seller_note": "Today's move (1,228 pts) is already bigger than a normal day (980 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
-   "buyer_note": "The big move has already happened today. Buying now is chasing; late buyers often get trapped when price snaps back. Only buy on a fresh breakout, with a tight stop-loss.",
+   "buyer_note": "Bad day to buy options so far. When the market goes nowhere, bought options lose value every hour (time decay, theta). Better to wait for a clear breakout.",
    "bars": [
     {
      "t": "09:15",
@@ -5169,11 +5187,27 @@
     },
     {
      "t": "13:10",
-     "o": 62033.0,
-     "h": 62033.0,
-     "l": 62033.0,
-     "c": 62033.0,
-     "e": 62089.04
+     "o": 62047.85,
+     "h": 62077.75,
+     "l": 62020.45,
+     "c": 62033.3,
+     "e": 62089.06
+    },
+    {
+     "t": "13:15",
+     "o": 62033.85,
+     "h": 62239.75,
+     "l": 62023.35,
+     "c": 62194.8,
+     "e": 62098.68
+    },
+    {
+     "t": "13:20",
+     "o": 62256.15,
+     "h": 62256.15,
+     "l": 62256.15,
+     "c": 62256.15,
+     "e": 62112.99
     }
    ]
   }
@@ -5341,8 +5375,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 13.75,
-  "percentile_1y": 46,
+  "vix": 13.62,
+  "percentile_1y": 45,
   "low_1y": 9.15,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
@@ -5458,8 +5492,15 @@
    "source": "news"
   }
  ],
- "brief": "Nifty slipped 0.75% to 25,370 and is moving sideways, but yesterday's bearish engulfing (a red day that fully swallowed the green day before it) leans slightly negative. The main worry is the Iran-Kuwait conflict, which keeps crude above $90 and raises India's import costs, though crude fell 2.6% today and Sebi's board meeting on easier foreign investor (FPI) rules could bring some relief. Foreign investors (FIIs) net sold about ₹9,430 crore while domestic institutions (DIIs) bought about ₹7,655 crore, and FIIs are heavily short index futures (bets on a fall), so a sudden short covering (buying back to close bets) jump is possible. Watch the pivot at 25,619, resistance at 25,705 and support at 25,477 and 25,391, with big call open interest (OI, contracts still open) at 25,500 and 25,400, and max pain (the strike where most options expire worthless) at 25,400, on today's expiry. Option buyers (people paying premium) have the better odds on puts only while Nifty stays below 25,705 and breaks yesterday's low of 25,533, and even then it is only a tentative view. Option sellers (people collecting premium) are favouring calls above 25,705 over puts near the market.",
- "errors": [],
+ "brief": "Nifty is at 25,318, down 0.96%, after yesterday's bearish engulfing candle (a red candle that fully covered the previous green one), so the mood is bearish with a sideways trend. The biggest worry is the Iran-Gulf conflict, since a mined tanker in the Strait of Hormuz and fresh strike claims in Kuwait threaten oil supply, and Brent crude (a global oil benchmark) at 88.63 still raises India's import costs. Foreign investors (FIIs) were net sellers and are heavily short index futures (bets on a fall), so a sudden short covering (closing those bets) rally is possible, while domestic institutions (DIIs) were net buyers. Key levels are pivot 25,618.85, resistance 25,704.85, and support at 25,476.55 and 25,390.55, with the biggest open interest (OI, open option contracts) at the 25,300 and 25,400 calls and put support at 25,200 and 25,250, while the max pain (strike where most options lose value) sits at 25,300. Today is Nifty expiry, and Sebi (the market regulator) meets today on easier rules for foreign investors, which could bring in more money. Option buyers would have the better odds with puts (PE, bets on a fall) only if price stays below 25,705 and breaks yesterday's low, while option sellers would find calls (CE, bets on a rise) above 25,705 the safer side to sell, and selling puts close to the market riskier.",
+ "errors": [
+  "NSE option chain NIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=NIFTY",
+  "NSE option chain BANKNIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=BANKNIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=BANKNIFTY",
+  "NSE futures buildup: bhavcopy not found for the last 10 days",
+  "NSE lot sizes: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv",
+  "NSE FII/DII cash: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/fiidiiTradeReact",
+  "NSE participant OI: participant OI file not found (NSE may be blocking cloud servers)"
+ ],
  "ai_enabled": true,
  "alerts_enabled": true,
  "push_enabled": true,
@@ -6060,5 +6101,5 @@
    }
   ]
  },
- "brief_at": "2026-12-22T12:00:54.847002+05:30"
+ "brief_at": "2026-12-22T13:20:48.027969+05:30"
 }
