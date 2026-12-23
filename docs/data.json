@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T16:17:31.556769+05:30",
+ "updated_at": "2026-12-23T18:00:55.409204+05:30",
  "market_status": "closed",
  "market_status_label": "Market closed",
  "indices": {
@@ -611,9 +611,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.58,
-   "change_pct": -5.67,
-   "week_pct": 2.78
+   "price": 88.73,
+   "change_pct": -5.51,
+   "week_pct": 2.96
   },
   {
    "symbol": "INR=X",
@@ -627,9 +627,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.26,
-   "change_pct": 0.1,
-   "week_pct": 0.52
+   "price": 106.32,
+   "change_pct": 0.15,
+   "week_pct": 0.57
   },
   {
    "symbol": "^TNX",
@@ -651,9 +651,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3620.8,
-   "change_pct": 0.37,
-   "week_pct": -0.49
+   "price": 3617.0,
+   "change_pct": 0.27,
+   "week_pct": -0.6
   }
  ],
  "fii_dii": {
@@ -765,12 +765,21 @@
     "dii_buy": 15436.64,
     "dii_sell": 12105.2,
     "dii_net": 3331.44
+   },
+   {
+    "date": "23-Dec-2026",
+    "fii_buy": 10367.89,
+    "fii_sell": 10353.56,
+    "fii_net": 14.33,
+    "dii_buy": 12905.22,
+    "dii_sell": 12744.72,
+    "dii_net": 160.5
    }
   ],
   "mtd": {
-   "fii": -122.54000000000133,
-   "dii": 13516.79,
-   "days": 10
+   "fii": -108.21000000000133,
+   "dii": 13677.29,
+   "days": 11
   },
   "participant_oi": {
    "date": "2026-12-22",
@@ -834,6 +843,46 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "696953670521",
+   "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
+   "source": "Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
+   "summary": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz &nbsp;&nbsp; Anadolu Ajansı",
+   "published": "2026-12-23T17:50:32+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Tankers burning near Hormuz could push crude oil higher, raising costs for India, which imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-23T18:00:55.409204+05:30",
+   "tries": 1
+  },
+  {
+   "id": "7c2ac81ff41b",
+   "title": "Oil Drops as Trump Turns Softer on Iran",
+   "source": "Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUEzeVJXc3lsQ0l2MXV4WUxBS0E2S1pXU0VsalI1WjVXcEIxUF9fRHNvVThHbkF3UEdXaXNrMVpYdHBFYlZTUVZtT243czl6ZlUxdDVzbTlnYjNTNG5CT2R0VEpJNTVmUTRxbnhpMDlKaks5OHRGemhSYnY1czJja0FKWVF2cVFqN0UyeFdLNDE0cDJPNXdoWVFKd20?oc=5",
+   "summary": "Oil Drops as Trump Turns Softer on Iran &nbsp;&nbsp; Rigzone",
+   "published": "2026-12-23T16:52:00+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Softer US stance on Iran cuts oil prices, which lowers India's import bill and helps oil-heavy sectors.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-23T18:00:55.409204+05:30",
+   "tries": 1
+  },
   {
    "id": "40641e259d8f",
    "title": "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran",
@@ -2694,23 +2743,22 @@
    "tries": 1
   },
   {
-   "id": "45f39b410cf0",
-   "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
-   "source": "Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aekdhZjhlVmhJVE9keFIwUjQxbGVHakhPV2pGVTNFbDFudGZGb1NiaFNUWGhVeW93Q1l6Q1cySkRfUVg0YTZtaGhIVnN2U1NHYUNwaTc5dHhMaUFPNURQcnFWNVJ1UjJPQWNyNFlleERwZXlLTnfSAXhBVV95cUxQb3RQeE9HUjdVY19EQ3I0TW9PMnA5VVlHYmN3NnBkOHJaUFc1UXgxOUVOUjlnT2V4a2lPNDFZODBHZUp2enhwMUlqNDctSGhBWkJLeEdsQ0xGOVB3a1ZVbzRJTVJWRGxuZG5NMWpBWll5MC11cjlBX2E?oc=5",
-   "summary": "Iran Presses UAE Over Ex-Commander's Air Raid Claims &nbsp;&nbsp; Radio Free Europe/Radio Liberty",
-   "published": "2026-12-21T16:42:04+05:30",
-   "impact": "high",
-   "direction": "bearish",
+   "id": "94d91a06a524",
+   "title": "Why India’s balancing act on Iran just got easier with Netanyahu out",
+   "source": "South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUxvNDJ4LTRHLWdqMkxSSXQ1c0gyN2pBcmllbGwwcjhuWTdCRHpLVDAxMnhQOF9LQkwtbmtxNjJxSmxZRlUza3FNMXZBTmtEbjNScW9wS0huZm1wdUFLYVRTUEVHOUpXWDE0dmtxYmNMZlBab1VGc1pmN2FxTW45THYxV1VoQ2N2OGEyZFZtX254MUpHWUJfd0x5OUV5Q2h5cGlQNUFlZmpGcE1jY29Ra2I4S1RTUdIBtgFBVV95cUxPa1Q1ZEVZb1Y3TnRmaXJRaW85dnhRSTFLV3Y1YmZzVmsyNmdPSlloU0llWVRTR2pyOFhHYllvRjBYR21lVUsyblhXOHZrUVlwSVZJa19TVXhTZktIbm9LUmFHWGVMbTFReWlBc1NzeW1XWmtRMnZhX1NZbWExZ05HWjVQSkFpQmt0UEVuN253YURwWEZ0ZGMwOVdCYk5TdzJTZGpzWFRSNWdiSDdhRlE4RU9kSjRaQQ?oc=5",
+   "summary": "Why India’s balancing act on Iran just got easier with Netanyahu out &nbsp;&nbsp; South China Morning Post",
+   "published": "2026-12-23T16:30:06+05:30",
+   "impact": "medium",
+   "direction": "neutral",
    "sectors": [
     "OMCs",
-    "Aviation",
-    "Paints"
+    "Aviation"
    ],
-   "why": "Gulf tensions can push up crude prices, raising costs for India, which imports most of its oil.",
+   "why": "Easier Iran diplomacy for India could ease oil supply worries, but this is analysis rather than a concrete new action.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-21T18:10:46.006898+05:30",
+   "first_seen": "2026-12-23T18:00:55.409204+05:30",
    "tries": 1
   },
   {
@@ -3171,43 +3219,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-23T09:30:55.057221+05:30",
    "tries": 1
-  },
-  {
-   "id": "6230b988294e",
-   "title": "SEBI eases additional disclosure norms for Foreign Portfolio Investors",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSEFiZTVWS1k1YWZVNHdXVzY2elhPYU9VeEVqRUdBR3VhY0oyR2l3T0ZCNDI3ZFBNeGtvZXAtaHpUU2QxVmhkVXlqYjRCSEhUeWFiSFYwbkhXWmpvWWo3Yy1pNVcyam5ERWpZUG9mVnp6LUJpODBuVjRiaVdQVE9TM0hPNEVscmNrMjdnX3RkSG5Lb1NCLVdCczNFMWc?oc=5",
-   "summary": "SEBI eases additional disclosure norms for Foreign Portfolio Investors &nbsp;&nbsp; News On AIR",
-   "published": "2026-12-23T08:50:45+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Banks"
-   ],
-   "why": "Easier disclosure rules for foreign investors may make it simpler for overseas funds to invest in Indian stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-23T09:00:56.602410+05:30",
-   "tries": 1
-  },
-  {
-   "id": "13b4069fb67f",
-   "title": "No immediate Iran plan: Trump says after meeting new Israeli Prime Minister Gadi Eisenkot",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORk9zWWNfNF9NMTZIbTZIbkcyTzV5RXVtdVdBazM5TmZVbThvcjdLZ2h6RHNVSmNEaEk1UlBBNkdBdk1qUG1sem41ckwwWk1iVWltc2l6NU5NVDdZbGo5MFRpOUlDWDNMcXYzM1JjbDBmenRCZGhaZFB3eWx6eG9LT2RyTVctMUc4QWR2U2pxdFRXd2QxRV9fVjRLMHBISzFKMjd6eThRaXBZMlFYTFh2bFhJa2ljaEl50gG_AUFVX3lxTFAwS19mNVZNQ2NpSzRENWh6bnotb3RDSF9jaG9RckYxajVhdm1RQy1tTjU4aHBTS2NMTGpnN0paZTFDNHhaanVYREkySW1pN0p6dDdKcEtlRWpwU3dyNHYxYTRCZFFtVDUzX0JjNi15Tm5wVmQwM2Q0MklER0hYNkUxQ3cxTEZtcUpKeDBFNGt1ZjFRVnBXNnQzWTVOV2o3aWNOTlVPVjJueGVCU1JnaFo5LVFpbnJZYVlYRjdab2Zj?oc=5",
-   "summary": "No immediate Iran plan: Trump says after meeting new Israeli Prime Minister Gadi Eisenkot &nbsp;&nbsp; The Indian Express",
-   "published": "2026-12-23T08:20:44+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Trump's signal of no immediate Iran action eases fears of a wider conflict, which can calm oil prices and markets.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-23T08:40:58.593878+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3472,7 +3483,7 @@
      {
       "k": 25850.0,
       "ltp": 24.65,
-      "p_otm": 86.5,
+      "p_otm": 86.6,
       "oi": 34974.0,
       "dist": 324.0,
       "target": 85
@@ -3513,16 +3524,8 @@
      }
     ]
    },
-   "as_of": "2026-12-23T16:17:31.556769+05:30",
+   "as_of": "2026-12-23T18:00:55.409204+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-23",
-     "t": "09:30",
-     "pcr": 0.83,
-     "spot": 25448.9,
-     "straddle": 301.2,
-     "atm": 25450.0
-    },
     {
      "d": "2026-12-23",
      "t": "09:40",
@@ -3834,6 +3837,14 @@
      "spot": 25526.0,
      "straddle": 260.2,
      "atm": 25550.0
+    },
+    {
+     "d": "2026-12-23",
+     "t": "18:00",
+     "pcr": 0.83,
+     "spot": 25526.0,
+     "straddle": 260.2,
+     "atm": 25550.0
     }
    ]
   },
@@ -3856,7 +3867,7 @@
     62160.0,
     63821.0
    ],
-   "atm_iv": 12.87,
+   "atm_iv": 12.86,
    "pcr": 0.84,
    "chg_pcr": null,
    "max_pain": 63000.0,
@@ -4139,16 +4150,8 @@
      }
     ]
    },
-   "as_of": "2026-12-23T16:17:31.556769+05:30",
+   "as_of": "2026-12-23T18:00:55.409204+05:30",
    "pcr_today": [
-    {
-     "d": "2026-12-23",
-     "t": "09:30",
-     "pcr": 0.79,
-     "spot": 62677.4,
-     "straddle": 978.9,
-     "atm": 62700.0
-    },
     {
      "d": "2026-12-23",
      "t": "09:40",
@@ -4456,6 +4459,14 @@
     {
      "d": "2026-12-23",
      "t": "16:17",
+     "pcr": 0.84,
+     "spot": 62990.5,
+     "straddle": 830.4,
+     "atm": 63000.0
+    },
+    {
+     "d": "2026-12-23",
+     "t": "18:00",
      "pcr": 0.84,
      "spot": 62990.5,
      "straddle": 830.4,
@@ -6000,7 +6011,7 @@
    "source": "news"
   }
  ],
- "brief": "The market is sideways with a weak positive tilt. Nifty closed at 25,526, near the day's high, but it is still moving around its 20-day and 50-day averages (average prices over the last 20 and 50 sessions). Crude oil fell about 5.7% after Trump ruled out immediate strikes on Iran, which eases India's import bill, though tankers hitting sea mines in the Strait of Hormuz is still a risk. Foreign investors (FIIs) were net sellers of 2,534 in cash on 22 Dec while domestic investors (DIIs) bought 3,331, and FIIs are heavily short index futures (bets on a fall), so a sudden short covering (buying back to close those bets) could cause a sharp jump. Nifty support is at 25,384 and then 25,241, resistance at 25,597 and then 25,668, with a pivot (a reference midpoint) at 25,455. On options, 25,500 has the most put open interest (support) and 26,000 has the most call open interest (resistance), and max pain (the strike where most options expire worthless) is 25,500. US inflation data (CPI) comes out today, and a hot reading could revive rate hike fears and pull money out of India, while a cool one would lift risk appetite. For option buyers, calls look better only while Nifty holds above 25,384 and crosses 25,597, and for option sellers, puts below 25,384 are the safer side while selling calls near the market is risky.",
+ "brief": "Nifty closed at 25,526 after a green candle (an up day) that finished right at its high, so buyers held on to the end, but the trend is sideways, so the mood is only weakly bullish. Oil is the big news: Iran tanker incidents near Hormuz push crude up, while Trump ruling out immediate strikes pulled Brent down 5.5% to 88.73, and cheaper oil helps India since it imports most of its crude. Foreign investors (FIIs) are heavily short index futures (betting on a fall), so a sudden jump could come from short covering (buying back to close those bets), while domestic investors (DIIs) were net buyers. Support is at 25,384 (the first pivot support, S1), with resistance at 25,597 and 25,668 above, and max pain (the strike where most options expire worthless) sits at 25,500. Call open interest (OI, the number of open contracts) is heaviest at 26,000 and 25,700, while put OI is stacked at 25,500 and 25,400. For option buyers, calls have a better case only if Nifty holds above 25,384 and then clears yesterday's high, while for option sellers, puts below 25,384 are the safer side and selling calls near the market is riskier. The one high-impact event in the next three days is today's US inflation (CPI) data, where a hot print could revive Fed rate hike fears and pull money out of India, while a cool one would lift risk appetite.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -6558,5 +6569,5 @@
    }
   ]
  },
- "brief_at": "2026-12-23T16:17:31.556769+05:30"
+ "brief_at": "2026-12-23T18:00:55.409204+05:30"
 }
