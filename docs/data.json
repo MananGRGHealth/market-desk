@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-28T09:00:55.342819+05:30",
+ "updated_at": "2026-12-28T09:10:47.131675+05:30",
  "market_status": "pre",
  "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25280.4,
-   "change": -245.6,
-   "change_pct": -0.96,
-   "live_candle_forming": false,
+   "price": 25280.8,
+   "change": 0.4,
+   "change_pct": 0.0,
+   "live_candle_forming": true,
    "candle": {
     "date": "2026-12-24",
     "open": 25490.45,
@@ -27,8 +27,8 @@
    "sma200": 24016.73,
    "rsi": 46.1,
    "atr": 300.22,
-   "hv10": 8.8,
-   "hv20": 12.5,
+   "hv10": 7.2,
+   "hv20": 12.0,
    "levels": {
     "R2": 25586.47,
     "R1": 25433.43,
@@ -303,10 +303,10 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 62977.1,
-   "change": -13.4,
-   "change_pct": -0.02,
-   "live_candle_forming": false,
+   "price": 62871.75,
+   "change": -105.35,
+   "change_pct": -0.17,
+   "live_candle_forming": true,
    "candle": {
     "date": "2026-12-24",
     "open": 62907.85,
@@ -324,8 +324,8 @@
    "sma200": 57114.96,
    "rsi": 52.0,
    "atr": 952.81,
-   "hv10": 13.2,
-   "hv20": 15.7,
+   "hv10": 11.3,
+   "hv20": 15.5,
    "levels": {
     "R2": 63528.97,
     "R1": 63253.03,
@@ -610,25 +610,25 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 87.89,
-   "change_pct": -3.2,
-   "week_pct": -2.37
+   "price": 87.79,
+   "change_pct": -3.31,
+   "week_pct": -2.48
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 92.89,
-   "change_pct": 0.04,
-   "week_pct": 0.64
+   "price": 92.93,
+   "change_pct": 0.08,
+   "week_pct": 0.69
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.25,
-   "change_pct": 0.18,
-   "week_pct": -0.04
+   "price": 106.26,
+   "change_pct": 0.19,
+   "week_pct": -0.03
   },
   {
    "symbol": "^TNX",
@@ -650,9 +650,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3603.1,
-   "change_pct": -1.2,
-   "week_pct": -2.03
+   "price": 3606.0,
+   "change_pct": -1.12,
+   "week_pct": -1.95
   }
  ],
  "fii_dii": {
@@ -2492,6 +2492,24 @@
    "tries": 1
   },
   {
+   "id": "6c00e53a6da6",
+   "title": "IRCTC dividend 2026: Board to meet today to announce cash reward for shareholders; record date this week",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-to-meet-today-to-announce-cash-reward-for-shareholders-record-date-this-week-11798427169302.html",
+   "summary": "IRCTC dividend 2026: IRCTC's board will meet today to consider an interim dividend for FY27. The railway PSU has fixed January 1 as the record date for the payout, if declared",
+   "published": "2026-12-28T09:06:00+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [
+    "Railways"
+   ],
+   "why": "A railway PSU (state-owned company) dividend affects only IRCTC shareholders, with little effect on the wider Nifty.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-28T09:10:47.131675+05:30",
+   "tries": 1
+  },
+  {
    "id": "a0b58d92e308",
    "title": "Bank Nifty: At ~64K, is the actual PE 15 or 85?",
    "source": "Investing.com India",
@@ -2580,6 +2598,25 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-12-28T08:50:47.448090+05:30",
+   "tries": 1
+  },
+  {
+   "id": "312da28c7699",
+   "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+   "summary": "Six Nifty200 stocks, including Mphasis, United Spirits, Wipro and Godrej Properties, closed below their respective 200-day moving averages (DMA) on December 24, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.",
+   "published": "2026-12-28T08:35:47+05:30",
+   "impact": "low",
+   "direction": "neutral",
+   "sectors": [
+    "IT",
+    "FMCG"
+   ],
+   "why": "Stocks falling below their 200-day average is a past technical signal, so it rarely moves the market much now.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-28T09:10:47.131675+05:30",
    "tries": 1
   },
   {
@@ -3083,45 +3120,11 @@
    "rated_by": "claude",
    "first_seen": "2026-12-28T08:20:47.107685+05:30",
    "tries": 1
-  },
-  {
-   "id": "552199d46ea1",
-   "title": "Five PE-VC-backed firms join India's growing IPO pipeline",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
-   "summary": "Vertis Infrastructure Trust, Straive, Quest Global, Acko and Scripbox have filed draft IPO papers, adding to a strong pipeline of companies looking to tap India's public markets in 2027.",
-   "published": "2026-12-28T06:30:04+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [
-    "IPOs"
-   ],
-   "why": "New IPO filings add to the pipeline of listings, which has only a small effect on the broader market in the short term.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T07:06:18.859871+05:30",
-   "tries": 1
-  },
-  {
-   "id": "8728df9b4be9",
-   "title": "Nifty, gold, silver, interest rates: How 2026 changed your money and what to expect in 2027",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTldZSWJRQWNYYmdMRThsUnVRUk51dEItejlZTzQ3TERMU0lrdHJwLTJIUHp0XzF1QURwd1lQbkJMR2d1N2ZVM3ozT1lPRTJuY0FETGRpZ2l0SjFOaHhNTUVyRC1fWEFPMjlTOUxDeTdjaXdIMTlBUkZWZllyTjladTFVSGtxYjVUcGtfZkZCTjd2ZGx2ZlZfbXBFRDdxVEJlZ25kN1VYMTZ0NGdSbFlyakxaS2UxVWg2OHBUU2lQcmxRYXZjdXlEMVhhM3VnMU5JQzRxTGh1UTBidElSdHlxMmg5NVdvelpwNWFyb3ZYMNIB9AFBVV95cUxOeTllSnFhVjZhUGYyWkFnNmh6MklwYXN1bk9jS0JRVUhyU2NXMFlVQ3h2bk5xdUNyWDJzcEZSRmd3QjAwQ3N3UV9fMU5ZaTlCdTJYNWhZUEVyYk5jSVg4OW1kUjhzWnFkNnFlcjg0ZDlzcERvenNDWGlBMFprSkVCSHpiZEp1RU1CWWllTFZBUVBUNVUtREgwTkEzWE1SbU1XTnhGN0hIWHY3WVBFNEQyN0FKRXJaZWNUTlVBOXRRWlB3OFB3T2lxMWlRcjZrN1haOFc3anREeFZzWHhvTUlFSzlEcThYWXFGSGJWQU0yb1JBWndK?oc=5",
-   "summary": "Nifty, gold, silver, interest rates: How 2026 changed your money and what to expect in 2027 &nbsp;&nbsp; The Economic Times",
-   "published": "2026-12-28T06:30:00+05:30",
-   "impact": "low",
-   "direction": "neutral",
-   "sectors": [],
-   "why": "A year-end explainer on how 2026 went and what may come next, with no new market-moving facts.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T07:06:18.859871+05:30",
-   "tries": 1
   }
  ],
  "options": {
   "nifty": {
-   "spot": 25263.9,
+   "spot": 25280.8,
    "expiry": "29-Dec-2026",
    "expiry_date": "2026-12-29",
    "days_to_expiry": 1,
@@ -3133,13 +3136,13 @@
     "25-Jan-2027",
     "02-Feb-2027"
    ],
-   "atm": 25250.0,
-   "straddle": 211.7,
+   "atm": 25300.0,
+   "straddle": 215.45,
    "expected_range": [
-    25052.0,
-    25476.0
+    25065.0,
+    25496.0
    ],
-   "atm_iv": 18.32,
+   "atm_iv": 20.38,
    "pcr": 0.64,
    "chg_pcr": 0.02,
    "max_pain": 25400.0,
@@ -3172,15 +3175,6 @@
     }
    ],
    "ladder": [
-    {
-     "k": 24750.0,
-     "ce": 294.0,
-     "pe": 29715.0,
-     "ce_chg": -3.0,
-     "pe_chg": 12891.0,
-     "ce_ltp": 530.75,
-     "pe_ltp": 4.35
-    },
     {
      "k": 24800.0,
      "ce": 4107.0,
@@ -3360,12 +3354,21 @@
      "pe_chg": -1528.0,
      "ce_ltp": 9.0,
      "pe_ltp": 485.8
+    },
+    {
+     "k": 25800.0,
+     "ce": 161709.0,
+     "pe": 43872.0,
+     "ce_chg": 43788.0,
+     "pe_chg": -10009.0,
+     "ce_ltp": 7.15,
+     "pe_ltp": 532.9
     }
    ],
    "read": [
     "Call writers are defending 26,000 (ceiling) and put writers 25,000 (floor).",
     "PCR 0.64 is low: heavy call writing, a bearish tilt, though extreme lows can precede short covering.",
-    "The ATM straddle costs 212, so options price in roughly 25,052 to 25,476 by expiry.",
+    "The ATM straddle costs 215, so options price in roughly 25,065 to 25,496 by expiry.",
     "Today's biggest additions: 25,400 CE (+135,003) and 24,850 PE (+37,344)."
    ],
    "seller_strikes": {
@@ -3373,25 +3376,25 @@
      {
       "k": 25550.0,
       "ltp": 24.8,
-      "p_otm": 83.2,
+      "p_otm": 83.7,
       "oi": 79280.0,
-      "dist": 286.0,
+      "dist": 269.0,
       "target": 80
      },
      {
       "k": 25600.0,
       "ltp": 19.0,
-      "p_otm": 86.6,
+      "p_otm": 87.2,
       "oi": 149559.0,
-      "dist": 336.0,
+      "dist": 319.0,
       "target": 85
      },
      {
-      "k": 25700.0,
-      "ltp": 11.1,
-      "p_otm": 91.7,
-      "oi": 123525.0,
-      "dist": 436.0,
+      "k": 25650.0,
+      "ltp": 13.6,
+      "p_otm": 90.3,
+      "oi": 73573.0,
+      "dist": 369.0,
       "target": 90
      }
     ],
@@ -3399,30 +3402,30 @@
      {
       "k": 25000.0,
       "ltp": 22.2,
-      "p_otm": 84.8,
+      "p_otm": 84.2,
       "oi": 165507.15384615384,
-      "dist": 264.0,
+      "dist": 281.0,
       "target": 80
      },
      {
       "k": 24950.0,
       "ltp": 15.45,
-      "p_otm": 86.9,
+      "p_otm": 88.1,
       "oi": 43062.0,
-      "dist": 314.0,
+      "dist": 331.0,
       "target": 85
      },
      {
       "k": 24900.0,
       "ltp": 10.8,
-      "p_otm": 91.8,
+      "p_otm": 91.2,
       "oi": 85219.0,
-      "dist": 364.0,
+      "dist": 381.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-28T09:00:55.342819+05:30",
+   "as_of": "2026-12-28T09:10:47.131675+05:30",
    "pcr_today": [
     {
      "d": "2026-12-28",
@@ -3495,11 +3498,19 @@
      "spot": 25263.9,
      "straddle": 211.7,
      "atm": 25250.0
+    },
+    {
+     "d": "2026-12-28",
+     "t": "09:10",
+     "pcr": 0.64,
+     "spot": 25280.8,
+     "straddle": 215.45,
+     "atm": 25300.0
     }
    ]
   },
   "banknifty": {
-   "spot": 62909.6,
+   "spot": 62871.75,
    "expiry": "29-Dec-2026",
    "expiry_date": "2026-12-29",
    "days_to_expiry": 1,
@@ -3514,10 +3525,10 @@
    "atm": 62900.0,
    "straddle": 657.0,
    "expected_range": [
-    62253.0,
-    63567.0
+    62215.0,
+    63529.0
    ],
-   "atm_iv": 24.84,
+   "atm_iv": 25.02,
    "pcr": 0.84,
    "chg_pcr": null,
    "max_pain": 63000.0,
@@ -3743,7 +3754,7 @@
    "read": [
     "Call writers are defending 65,000 (ceiling) and put writers 60,000 (floor).",
     "PCR 0.84: calls outweigh puts, a cautious tilt.",
-    "The ATM straddle costs 657, so options price in roughly 62,253 to 63,567 by expiry.",
+    "The ATM straddle costs 657, so options price in roughly 62,215 to 63,529 by expiry.",
     "Today's biggest additions: 64,300 CE (+3,167) and 63,000 PE (+6,709)."
    ],
    "seller_strikes": {
@@ -3751,25 +3762,25 @@
      {
       "k": 63600.0,
       "ltp": 100.45,
-      "p_otm": 81.0,
+      "p_otm": 80.1,
       "oi": 6021.0,
-      "dist": 690.0,
+      "dist": 728.0,
       "target": 80
      },
      {
       "k": 63800.0,
       "ltp": 71.85,
-      "p_otm": 86.0,
+      "p_otm": 85.1,
       "oi": 7660.0,
-      "dist": 890.0,
+      "dist": 928.0,
       "target": 85
      },
      {
-      "k": 64000.0,
-      "ltp": 49.8,
-      "p_otm": 90.0,
-      "oi": 37984.0,
-      "dist": 1090.0,
+      "k": 64100.0,
+      "ltp": 42.1,
+      "p_otm": 90.7,
+      "oi": 5406.0,
+      "dist": 1228.0,
       "target": 90
      }
     ],
@@ -3777,30 +3788,30 @@
      {
       "k": 62100.0,
       "ltp": 82.4,
-      "p_otm": 80.8,
+      "p_otm": 81.6,
       "oi": 3589.0,
-      "dist": 810.0,
+      "dist": 772.0,
       "target": 80
      },
      {
       "k": 61900.0,
       "ltp": 57.0,
-      "p_otm": 85.7,
+      "p_otm": 86.5,
       "oi": 4568.0,
-      "dist": 1010.0,
+      "dist": 972.0,
       "target": 85
      },
      {
-      "k": 61600.0,
-      "ltp": 33.95,
-      "p_otm": 90.9,
-      "oi": 3805.0,
-      "dist": 1310.0,
+      "k": 61700.0,
+      "ltp": 40.2,
+      "p_otm": 90.1,
+      "oi": 7006.0,
+      "dist": 1172.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-28T09:00:55.342819+05:30",
+   "as_of": "2026-12-28T09:10:47.131675+05:30",
    "pcr_today": [
     {
      "d": "2026-12-28",
@@ -3871,6 +3882,14 @@
      "t": "09:00",
      "pcr": 0.84,
      "spot": 62909.6,
+     "straddle": 657.0,
+     "atm": 62900.0
+    },
+    {
+     "d": "2026-12-28",
+     "t": "09:10",
+     "pcr": 0.84,
+     "spot": 62871.75,
      "straddle": 657.0,
      "atm": 62900.0
     }
