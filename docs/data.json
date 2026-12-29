@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T05:39:45.605870+05:30",
- "market_status": "closed",
- "market_status_label": "Market closed, opens 9:15",
+ "updated_at": "2026-12-29T08:00:58.603404+05:30",
+ "market_status": "pre",
+ "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
@@ -610,9 +610,9 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.07,
-   "change_pct": -3.01,
-   "week_pct": -2.17
+   "price": 88.52,
+   "change_pct": -2.51,
+   "week_pct": -1.67
   },
   {
    "symbol": "INR=X",
@@ -626,9 +626,9 @@
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.42,
-   "change_pct": 0.34,
-   "week_pct": 0.12
+   "price": 106.4,
+   "change_pct": 0.32,
+   "week_pct": 0.1
   },
   {
    "symbol": "^TNX",
@@ -650,9 +650,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3616.3,
-   "change_pct": -0.83,
-   "week_pct": -1.67
+   "price": 3611.9,
+   "change_pct": -0.95,
+   "week_pct": -1.79
   }
  ],
  "fii_dii": {
@@ -861,6 +861,46 @@
  },
  "news": [
   {
+   "id": "5724bb9b5f14",
+   "title": "Oil edges up as Hormuz attacks stoke supply concern",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+   "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop. Traders shrugged off the earlier rally tied to US strikes on Havana. Iran rejected talks w",
+   "published": "2026-12-29T07:37:57+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Attacks on Hormuz shipping threaten oil supply, and costlier crude hurts India, which imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
+   "id": "c3f4f664c6b5",
+   "title": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLVp6bkZiNWN3WkJCWXJuaE1xeTl6NVBmc1RleFU1OXB3YndydjJPTU9NajVXMnhuRWV5c2tOWTJRX3ZXQ19FOXNrdGNVYkdfY0lDc19fU1RzNUtlR0NiMmdaOWlnZ05FZXZSYjVRbXplVWJiXzdpVjdqTHFDTWM4SDk1TlE1YnhXb1AtNHRRNDZ4c1cxUmdRN1VTUUI0cV8yZXhpYWZUNThPUUtGSGhPUDdCSGNoSEVTQXNKbGdNUnNFSUxhdEo0ZHozWVM1V1pyR1VIQjZvNXJuZlpsVnFLNjRfbGtOTjlKdktoQjZRVERRZ1BYMzBn0gH8AUFVX3lxTE5haGVjdUxHR19EQ2MzQld5Z1VncDVBZ3I4UU9oWk04dDByNjcxLTRwOFBodm1TTG5ldTZXUUxpcjlRc29tR2wxdkRBVmtNQzJIQ3I5a0dyZkJjZnpZRVpKdGVHV2FfbEdYNnQyUkRhQTN1TmlnVkxqS1pXekFDMzJBMHhIeXltd0pBZTROZEY4MzNyZS02MUVjWXRKUjg2a0k2dVloMzN0NnV3SEplWkk3OThwRm9sa21FX0F2cHJWRFRtSFl0ZF9rWjlPSFdTTlR0STFVRWJLc054WmtsUFZWaWJhdTFZS084M3ZxWVFGYklyZkhkOUdxZDBOYg?oc=5",
+   "summary": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz &nbsp;&nbsp; The Economic Times",
+   "published": "2026-12-29T07:02:36+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "Aviation",
+    "Paints",
+    "OMCs"
+   ],
+   "why": "If the Iran war really is ending, lower oil prices would ease costs for Indian companies that import fuel.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
    "id": "2e94e6334a9f",
    "title": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026",
    "source": "CMB News",
@@ -878,6 +918,26 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-12-29T04:55:23.591195+05:30",
+   "tries": 1
+  },
+  {
+   "id": "c5a0b1fbfa0f",
+   "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
+   "source": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjZNNnFkb3hDZ0pkeVFzYU5makdjSXVmSGZUbnJuYmgwMV8wVjQ5RU1IelFqLXlwRDZxVVhiZTBIeXVBSzVteWV4dVVMU1Z4SV9ZSEcwM0VRY1RVcXprTUJRVjZYYkpVeTBGcEtYcTdHbmdiTW9MYmYtLTBsOWhPaFp2QVNsWVhHS200aHQxQXpCTG1BNGRsUUl4bV9INUtiQllGZEYtUVl4QjhxS2lCQXB3NA?oc=5",
+   "summary": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm &nbsp;&nbsp; investingLive",
+   "published": "2026-12-29T04:43:01+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Tanker attacks in the Strait of Hormuz can push up crude prices, and India imports most of its oil, so costlier oil hurts markets.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
    "tries": 1
   },
   {
@@ -1677,6 +1737,109 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-12-27T11:55:01.678371+05:30",
+   "tries": 1
+  },
+  {
+   "id": "bc192f025f89",
+   "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
+   "summary": "The dollar remained near a 21-month high as strikes in Cuba and ongoing conflicts bolstered demand. The yen hovered around 162.58 per dollar after touching 162.91 on Monday, with officials monitoring moves. Investors also watched a US proposal on AI chip exports to China, while markets priced an 83%",
+   "published": "2026-12-29T07:40:02+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "why": "A stronger dollar and weak yen can pressure the rupee and raise import costs, weighing on Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
+   "id": "3df49fd2d4b6",
+   "title": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzY2SnFtcHYzSFdMM1pkLXd5MHVhcE9uSURFQXp2NHBsZklhd21qWnVoX3AxeGp6WlgzM010cmdDcXNFLUxjVFh1NFNzbmZaUTcyemFKNzlZRm45ZWhoQnVSVUhReFhJRGF1NGxEQms3ZTF3MXNWTHFKR3ZEQTRncU1Xd1VXdWdTUzRJZnNlVmx1Z3lhWGlSUnMzMm9fLWtqUDgyWHlHaFlpbUsweUFNeDlUbjhOR2JaVU5iM0pHN1Y?oc=5",
+   "summary": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research &nbsp;&nbsp; TradingView",
+   "published": "2026-12-29T07:22:00+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [
+    "Banks",
+    "Auto",
+    "Real Estate"
+   ],
+   "why": "A view that the RBI may keep rates unchanged for longer affects loan-linked stocks like banks and autos.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
+   "id": "56c20e8ede67",
+   "title": "Gold advances beyond $3,600 as USD softens, Fed hike bets cap upside",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNS1fR3R3NTk3d0NLcHZMZTduNlBDS055YzllQmt6V3hfeGEybHpSMkgzRnJvV1VXUWZoa3NwZFlQb1dZeWpxZDZxWXZWWHh3X2dSNGlNdTVPaGVZcXpWTV9QQTIwNlFqWkJaOXVzTkZVWFE2ZHA1cGpJNnQwS3dlcVMyRTYxbnhtbGpkc1lsaUFJUmI5eU5XSHJvczJRUVd5WHJaQXpSbmtlNjNVMzFDVg?oc=5",
+   "summary": "Gold advances beyond $3,600 as USD softens, Fed hike bets cap upside &nbsp;&nbsp; FXStreet",
+   "published": "2026-12-29T07:20:04+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "NBFCs",
+    "IT"
+   ],
+   "why": "Bets on a US Fed rate hike pull money away from risky assets like Indian stocks and push up global yields.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
+   "id": "2c3dbf1d76d2",
+   "title": "Stock Market Today: Gift Nifty, IIP Data To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 29",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaktxQ0prZDF6cjJObVJoRzdYb19zMTd0MEJYa3FhYU5tMUsxVmpjYi1rSkRyYnJBbmdHRjc3dERWb1B4d0xJLThPVEwwcExEekN3cGRJbGdIeDRBSUZDVFJXRDhjcHVDWWtZbjg1ZFhRaHZxOWpFU2Nuc0pzaGR5MEdxaE9pcDF2TkVYZFV0Q2d1SVd3N19CSkxYSG1SODU1LU9abjNKcHdKWV9hMW11ZmxsaUlWMTFnbUVsazhqOHdtTWJrYmkyb2RVSlE3N0Y5d216MkY1TEt0dTdzeDdVVTBNb2thRm9MS2xXWmtZR07SAfgBQVVfeXFMUEs1LU00S0M2Z3FhSzZQQ1gzR0VwcTR3N21FSERHekVIc1hWeWFiSGI1OUFvbzRIdTZIVTZmMy1pdTJsN2VLSjJJN19ickNJdWxxOTVhSk1SaE9QM1Rwa0czOUV6RGxTeGJneVZ2bWpiZjdWMzdZTlRzZ1d5cWxWakIxREstMkI3SE9YY2phdHdrOHppM0dWMXVwVnc5d25aQ2JzWmMyRzJuUGlKTFhsa1Nzb0Zid2RLUFE0WXFqTmNiSGJNUS1NUlotZVdET09CVjRoem1ZMGRWRGhrTW1pdTBwMTlSd2lIazVZZkl4SWZLMDJrajJSNGs?oc=5",
+   "summary": "Stock Market Today: Gift Nifty, IIP Data To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 29 &nbsp;&nbsp; NDTV Profit",
+   "published": "2026-12-29T06:57:30+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [
+    "Metals",
+    "Auto",
+    "FMCG"
+   ],
+   "why": "Today's industrial production (IIP) data gives a read on India's factory output and can shift market sentiment.",
+   "event": {
+    "name": "IIP data release",
+    "date": "2025-12-29",
+    "type": "data"
+   },
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
+   "tries": 1
+  },
+  {
+   "id": "01d1138a67bb",
+   "title": "Oil steadies as US-Iran talks remain deadlocked, West Asia shipping risks persist",
+   "source": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNE4yVGdDSW14ekpWODVRcl9nV2hPNDR6TVlpUGpJM0diWmVPbklKV2JZc3otcThEZEowMTg0OFFfYkJOeXU4QmcyNjdFQVV1UDdKOHhxdmFJZ29hR21ObzBzQTJjcmdYRFVSRHBqYTA4QXotLUNHWXBGS19LYXZ4QjlBdHZhLWlfc3h6X3YzREtxaUtHTzY3WXJ0UWtnS2J0Rnc3UUpNbmJDM1QyY2h0SnBJYVRPUFRIVmFiZ1ZwN1VJSFk3VlgtY0VYbkRjbGtrR3hXMmt5bTVDUdIB3wFBVV95cUxNMzREbm5CR2ZjcWlndXdkMmZSOGJRUWlyNDJEY2g0bjZSNVBYLXdzMFJ0aWliS2p1MjFjLVRzTDdobTdYbjh3TUhub2VOWUE3TWlxNmFaMEpaU0FYOWwybGVQa2RYdjZzZ25la3owTS1QQTFzWHktcmhRcVpla0g0eXpfRWxrTERGdzRIdllCYl9HR3daTkNJQmpRcGtoaEcyZjVJS2lqZ2hqRGFsbnJnZ1RvMlFfbTJscFpZcV9KSTNkNUlrblM0RzFueUt5YmFRMUpfd2JxU2tZUXk1THdr?oc=5",
+   "summary": "Oil steadies as US-Iran talks remain deadlocked, West Asia shipping risks persist &nbsp;&nbsp; CNBC TV18",
+   "published": "2026-12-29T06:28:20+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Stalled US-Iran talks keep oil supply risk alive, and costlier crude hurts India, which imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T08:00:58.603404+05:30",
    "tries": 1
   },
   {
@@ -3023,159 +3186,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-28T07:06:18.859871+05:30",
    "tries": 1
-  },
-  {
-   "id": "26219e7f290b",
-   "title": "US sent Iran offer for 'direct talks' in 'secret' letter from JD Vance and Scott Bessent: Report | Hindustan Times",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYV8yNFdIMFdtWWg2WFBVektJRDJRVnFkR3ByUjdrc1BCNGFWSnVKeWdFY1NrQkdVbVFNRDVwVmRrLXRtNkZ3NjNLRUwxTVZLanhmM08xQm5kUmlycHp5Qm96S1htcHJOeFpvdEJTaFUwaF9uWVpaTlhaR18yc0otWlBxVEZPeDhBcVNqWktaOHQ1ejc2V0x0Vkw4bHZMWjZpUUFkOV8zVG1hN1FmOVQtVWJqRlVzX0F0M3FoX04zRHJsTGhsZDF6cF9fQlc0Tm5wSlNZSFVoU3BaSzhCd0JBbTJCdTRZd1hwdzlrVHRaRjQ5TFNnV2NR0gH8AUFVX3lxTE05YVBxQS1MMU9jZnBvYjdncm1EN0k0UlNrci05Tk04blpEeW9CYXlfaXN0OGVyRXRlVVFQVm9HV0tXMDNCS1pNazFLWDB3SlBldk9jdFp3MnJfMjhGUjB0RTlZeWkxSmhPS0lmZG5OYW9FSWFRTEd4NWFXcE1mcW5MNE9KWHBNYWhDUE9BMmNNTEFhM2pkajU2NmdHcUx2U3JlOVFENU1CbWZ3SDBsQjNsTTNIbTRQWkM5MUQwam9TeUxfQkVkQXFuMXRrMzUwT2F4R19QV3JRUV9DcnMwd2h1dzQ0TXlVREFkb0RfN18xdkJNdEdFZkM2b2V0UA?oc=5",
-   "summary": "US sent Iran offer for 'direct talks' in 'secret' letter from JD Vance and Scott Bessent: Report | Hindustan Times &nbsp;&nbsp; Hindustan Times",
-   "published": "2026-12-28T01:17:52+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "A reported US offer of direct talks with Iran could ease fears of conflict, lowering oil prices and helping India's fuel importers.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
-  },
-  {
-   "id": "086df70b99cb",
-   "title": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkp0Q2hNMmJIWS1RLTBFWUNVZnlydF9NemhEVEVhcWJzV29TX1huZGlNUUpFRFMxSkljQkY0RUxlVmxKUThDWlJHRFJXcXdVdVF5a2hINlV5NlEtSG1rR05zMGtUb2VUbEJoTUFZUERJRE1Oc1hIUmlzU3l5UEpSeG5Xc1BVNUI1TFFUekVfVGdqcDhvQ2VfOXZhbXR0OTExNGJJRF9oOHdqbUpKZGc?oc=5",
-   "summary": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally &nbsp;&nbsp; EnergyNow.com",
-   "published": "2026-12-28T00:16:46+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Restarting oil loadings at a major UAE port eases supply worries, which helps India's fuel importers and airlines.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T08:10:49.146040+05:30",
-   "tries": 1
-  },
-  {
-   "id": "399d3e1d1fef",
-   "title": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
-   "source": "The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn?oc=5",
-   "summary": "US sent secret letter to Iran proposing direct talks within days to avert war – report &nbsp;&nbsp; The Times of Israel",
-   "published": "2026-12-28T00:00:03+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "A reported US push for direct talks with Iran could ease war fears and lower oil prices, which helps oil-importing India.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9b4eb9949ef8",
-   "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
-   "summary": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" &nbsp;&nbsp; Axios",
-   "published": "2026-12-27T23:35:16+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Senior US officials pressing Iran for talks to avoid escalation could lower the odds of an oil-supply shock.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
-  },
-  {
-   "id": "21e6d6e7ee41",
-   "title": "Domestic demand, manufacturing to drive 6.7% GDP growth in FY27: RBI",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEtrMGdQV1lvaGFFYWJteThIZmNEOGZXS2RsQ05RblFsalExcllVdzJkU2RHYU1tU0s5Sm1PNnNFVmVzMS1EYUhpRU9wdU9EY1Z6MEtFd1RsNldhZXZ2SVpTWVVFNS14bjdENGZYM1BLbzFnNnJtZnQ0b0dOdC1xZVYxSml1d2ZSTHlJRmpkOUY0LVMxN2c?oc=5",
-   "summary": "Domestic demand, manufacturing to drive 6.7% GDP growth in FY27: RBI &nbsp;&nbsp; DD News",
-   "published": "2026-12-27T23:07:35+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Banks",
-    "Auto",
-    "Infra"
-   ],
-   "why": "RBI expects faster growth next year, which supports loan demand and factory-linked stocks like banks and autos.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T07:06:18.859871+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6912c204026d",
-   "title": "RBI Bulletin Flags Persistent Inflation and Global Liquidity Risks; Says Indian Economy Remains Resilient",
-   "source": "Indian Masterminds",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0pTZ0VPQndKN01FVHlEQ19JeEdUSUtBRnp3TDJTLTJpaWFETl9rOHR4c0pHYXNhc0t6NWtZeDJ0dFpUVmNyUUxDd3VFSmxKb2I3R3M0SzM5UzBiN2xYOVlSSklPMEZfNGNmTkJCRnAwdEFUZ1ZEZ0FkWVE5c04xRVJ3MnVRaUFfel9URm9ENjJ3Z0FVYS1hTGZvYTVySS1VQ3lfX2tic0Rzemp0aXNhag?oc=5",
-   "summary": "RBI Bulletin Flags Persistent Inflation and Global Liquidity Risks; Says Indian Economy Remains Resilient &nbsp;&nbsp; Indian Masterminds",
-   "published": "2026-12-27T21:31:02+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Banks",
-    "Auto"
-   ],
-   "why": "RBI warns inflation may stay high, which could delay rate cuts and weigh on rate-sensitive stocks, but it also calls the economy resilient.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
-  },
-  {
-   "id": "b86f9d2eeeb8",
-   "title": "Iran Vows to Expand Nuclear Activities ‘Stronger Than Before’ Amid Rising Tensions",
-   "source": "Modern Diplomacy",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHFINWYzaTlfNTZFY2ZxbzdxeVQ2NElQMkZuV05mWW1ETkZ6dUVoVnRaRzl6SDVLbWFUbkVTV0tPaXNxVGRvYW0yenlvUDNxUHc0QkxOblFxOEE1Q1JocXM0WjhVOVJicjI4RlNnUUM2S0h0NDJmZFVJd3hpd1JDR0p6V0VkdHJxN0x3Q1pJUC00N2ZsRThLNDBnZlNKMnFzTnczdF9KSERrblB6elFHQktHbkFGVlJtQ2lZ?oc=5",
-   "summary": "Iran Vows to Expand Nuclear Activities ‘Stronger Than Before’ Amid Rising Tensions &nbsp;&nbsp; Modern Diplomacy",
-   "published": "2026-12-27T21:14:40+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iran expanding its nuclear work keeps Gulf tension high, which can lift oil prices and pressure India's import-heavy sectors.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
-  },
-  {
-   "id": "d899c407b444",
-   "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
-   "summary": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
-   "published": "2026-12-27T20:56:17+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "IT"
-   ],
-   "why": "Bets on a US rate hike can pull global money out of riskier Indian stocks (FPIs, foreign investors, sell).",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T01:28:02.068674+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3481,7 +3491,7 @@
      }
     ]
    },
-   "as_of": "2026-12-29T05:39:45.605870+05:30",
+   "as_of": "2026-12-29T08:00:58.603404+05:30",
    "pcr_today": [
     {
      "d": "2026-12-29",
@@ -3502,6 +3512,14 @@
     {
      "d": "2026-12-29",
      "t": "05:39",
+     "pcr": 0.93,
+     "spot": 25390.65,
+     "straddle": 137.75,
+     "atm": 25400.0
+    },
+    {
+     "d": "2026-12-29",
+     "t": "08:00",
      "pcr": 0.93,
      "spot": 25390.65,
      "straddle": 137.75,
@@ -3811,7 +3829,7 @@
      }
     ]
    },
-   "as_of": "2026-12-29T05:39:45.605870+05:30",
+   "as_of": "2026-12-29T08:00:58.603404+05:30",
    "pcr_today": [
     {
      "d": "2026-12-29",
@@ -3832,6 +3850,14 @@
     {
      "d": "2026-12-29",
      "t": "05:39",
+     "pcr": 1.14,
+     "spot": 63391.75,
+     "straddle": 441.5,
+     "atm": 63400.0
+    },
+    {
+     "d": "2026-12-29",
+     "t": "08:00",
      "pcr": 1.14,
      "spot": 63391.75,
      "straddle": 441.5,
@@ -5363,7 +5389,7 @@
    "source": "news"
   }
  ],
- "brief": "Nifty is sideways with a bearish tilt after falling 0.96%, and today is its expiry (the day its contracts end), with the Bandhan Financial Services IPO (a new share sale) coming on 1 January. The biggest worries are crude oil rising on tanker attacks near the Strait of Hormuz, which raises India's oil import bill, and the rupee hitting a one-month low. Talks between Iran and the US could ease oil fears, but Iran has not yet responded to the proposal. Foreign investors (FIIs) are still heavily betting on a fall, so a sudden short covering (closing those bets) could cause a sharp jump, while domestic institutions (DIIs) were net sellers on 28 December. Watch 25,433 as resistance (a price ceiling) and 25,190 as support (a price floor), with big call open interest (OI, open contracts) at 25,400 and 25,500, big put OI at 25,300 and 25,200, and max pain (the strike where most options expire worthless) at 25,350. For option buyers, puts (bets on a fall) look better only if price breaks below yesterday's low, and sideways days let bought options lose value through time decay (value erosion as expiry nears). For option sellers, calls above 25,433 are the safer side to sell, while selling puts close to the market is risky.",
+ "brief": "The Nifty is sideways with a mild bearish lean, since it fell 0.96% in the last session and closed near its low, a bearish marubozu (a candle with no wicks, showing sellers controlled the whole day). Oil is the big news: tanker attacks near the Strait of Hormuz push crude up, which raises India's import bill, while Trump's comments that the Iran war is in its \"final period\" could bring crude down. Foreign investors (FIIs) are heavily short index futures (betting on a fall), so a sudden short covering rally (them buying back to close those bets) is possible, while domestic investors (DIIs) were net sellers, and today is the Nifty expiry (the day the contracts settle). Key levels are 25,433 (resistance and the bearish view's invalidation point), 25,343 (pivot), and 25,190 then 25,100 (support), with heavy call open interest (OI, outstanding contracts) at 25,400 and 25,500 and put OI at 25,000 to 25,300, and max pain (the strike where most options expire worthless) near 25,350. Option buyers (people paying premium for a directional bet) find puts more workable while the Nifty stays below 25,433 and only after it breaks 25,190. Option sellers (people collecting premium) face the most risk near 25,400 to 25,500, where the big call OI sits, and selling puts close to the market is risky. The Bandhan Financial Services IPO (a company's first share sale to the public) opens on 1 January, three days away.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -5921,5 +5947,5 @@
    }
   ]
  },
- "brief_at": "2026-12-29T05:39:45.605870+05:30"
+ "brief_at": "2026-12-29T08:00:58.603404+05:30"
 }
