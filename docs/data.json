@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-29T11:20:45.471646+05:30",
+ "updated_at": "2026-12-29T11:31:25.974362+05:30",
  "market_status": "open",
  "market_status_label": "Market open",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25303.2,
-   "change": -87.45,
-   "change_pct": -0.34,
+   "price": 25275.65,
+   "change": -115.0,
+   "change_pct": -0.45,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-28",
@@ -27,8 +27,8 @@
    "sma200": 24021.28,
    "rsi": 48.9,
    "atr": 295.0,
-   "hv10": 7.8,
-   "hv20": 9.1,
+   "hv10": 7.9,
+   "hv20": 9.2,
    "levels": {
     "R2": 25542.05,
     "R1": 25466.35,
@@ -303,9 +303,9 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 63098.4,
-   "change": -293.35,
-   "change_pct": -0.46,
+   "price": 63006.95,
+   "change": -384.8,
+   "change_pct": -0.61,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-28",
@@ -324,8 +324,8 @@
    "sma200": 57138.14,
    "rsi": 54.9,
    "atr": 953.77,
-   "hv10": 12.3,
-   "hv20": 12.0,
+   "hv10": 12.4,
+   "hv20": 12.1,
    "levels": {
     "R2": 64044.45,
     "R1": 63718.1,
@@ -603,33 +603,33 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 12.89,
-   "change_pct": -0.48,
-   "week_pct": -5.38
+   "price": 12.95,
+   "change_pct": 0.02,
+   "week_pct": -4.9
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 88.98,
-   "change_pct": -1.3,
-   "week_pct": -1.8
+   "price": 89.05,
+   "change_pct": -1.22,
+   "week_pct": -1.72
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 93.71,
-   "change_pct": 0.94,
-   "week_pct": 1.52
+   "price": 93.7,
+   "change_pct": 0.93,
+   "week_pct": 1.51
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
-   "price": 106.45,
-   "change_pct": 0.04,
-   "week_pct": 0.27
+   "price": 106.42,
+   "change_pct": 0.02,
+   "week_pct": 0.25
   },
   {
    "symbol": "^TNX",
@@ -651,9 +651,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3618.6,
-   "change_pct": 0.43,
-   "week_pct": -0.48
+   "price": 3626.8,
+   "change_pct": 0.66,
+   "week_pct": -0.25
   }
  ],
  "fii_dii": {
@@ -861,6 +861,26 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "1d64220dd04a",
+   "title": "Crude oil prices fall as prospects of US-Iran talks offset supply risks",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html",
+   "summary": "Expectations of possible US-Iran negotiations could exert further downward pressure on oil prices, says Praveen Singh, Head of Commodities, Mirae Asset Sharekhan.",
+   "published": "2026-12-29T11:15:07+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Hopes of US-Iran talks are pulling crude lower, and cheaper oil helps India since it imports most of its oil.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-29T11:31:25.974362+05:30",
+   "tries": 1
+  },
   {
    "id": "53ed88b09cce",
    "title": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
@@ -3180,25 +3200,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-28T12:00:57.698198+05:30",
    "tries": 1
-  },
-  {
-   "id": "aa1f9a67faff",
-   "title": "Gold weakens amid Fed hike bets, elevated US bond yields and bullish USD",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFFpdTZzRkZ4bllUSWEyb25jblRHTWdQbU1Yc1JrTHlLYl95czJTNjBUamd4a19vSUwyazBVczNFTF9PWWtQRjVGbzBPZEFXdUl2OXpLYm5mb2NZMlZoV0pESFNPVkdvN09OejRnUHMxOFZBX2s2dHBDb2hGX0xRbkZfSE40MUxfN0NLeHR0b0ZMeHBTelNZLWRFTElPZy1ReGpVY01od09jS01RbV9JeWkzRFY?oc=5",
-   "summary": "Gold weakens amid Fed hike bets, elevated US bond yields and bullish USD &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-28T11:34:57+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "IT"
-   ],
-   "why": "Higher US interest rate bets and a stronger dollar can pull foreign investors out of India and weaken the rupee.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-28T11:50:42.868162+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3698,7 +3699,8 @@
      "straddle": 81.05,
      "atm": 25300.0
     }
-   ]
+   ],
+   "stale": true
   },
   "banknifty": {
    "spot": 63099.45,
@@ -4196,42 +4198,43 @@
      "straddle": 232.55,
      "atm": 63100.0
     }
-   ]
+   ],
+   "stale": true
   }
  },
  "intraday": {
   "nifty": {
    "name": "Nifty 50",
    "session": "2026-12-29",
-   "last_bar": "11:20",
-   "price": 25303.2,
+   "last_bar": "11:30",
+   "price": 25275.65,
    "prev_close": 25351.9,
-   "change": -48.7,
-   "change_pct": -0.19,
+   "change": -76.25,
+   "change_pct": -0.3,
    "day_high": 25428.85,
-   "day_low": 25293.35,
+   "day_low": 25275.65,
    "or_high": 25398.8,
    "or_low": 25293.35,
-   "supertrend": 25354.88,
-   "rsi": 37.3,
+   "supertrend": 25340.24,
+   "rsi": 31.5,
    "bias": "bearish",
-   "score": -3,
+   "score": -4,
    "lines": [
-    "It is still stuck between the high and low of the first 15 minutes (25,293 to 25,399). Nobody has won yet.",
+    "It has dropped below the low of the first 15 minutes (25,293, opening range breakdown). Sellers are in control.",
     "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,355.",
+    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 25,340.",
     "In the last hour, every bounce stopped lower and every fall went lower (lower highs, lower lows). That is a downtrend."
    ],
    "seller_note": "Price is trending down. If you sold puts (PE) near the market, watch them closely. The other side is safer today.",
-   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 25,355, the move is likely over.",
+   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 25,340, the move is likely over.",
    "bars": [
     {
      "t": "09:15",
-     "o": 25348.25,
+     "o": 25398.8,
      "h": 25398.8,
      "l": 25320.95,
      "c": 25332.45,
-     "e": 25332.82
+     "e": 25332.81
     },
     {
      "t": "09:20",
@@ -4239,7 +4242,7 @@
      "h": 25335.9,
      "l": 25306.3,
      "c": 25308.7,
-     "e": 25330.63
+     "e": 25330.62
     },
     {
      "t": "09:25",
@@ -4247,7 +4250,7 @@
      "h": 25338.1,
      "l": 25293.35,
      "c": 25330.75,
-     "e": 25330.64
+     "e": 25330.63
     },
     {
      "t": "09:30",
@@ -4255,7 +4258,7 @@
      "h": 25382.95,
      "l": 25332.25,
      "c": 25373.2,
-     "e": 25334.51
+     "e": 25334.5
     },
     {
      "t": "09:35",
@@ -4263,7 +4266,7 @@
      "h": 25387.55,
      "l": 25357.6,
      "c": 25387.55,
-     "e": 25339.33
+     "e": 25339.32
     },
     {
      "t": "09:40",
@@ -4279,15 +4282,15 @@
      "h": 25420.5,
      "l": 25381.65,
      "c": 25416.75,
-     "e": 25350.63
+     "e": 25350.62
     },
     {
      "t": "09:50",
-     "o": 25423.05,
+     "o": 25419.9,
      "h": 25428.85,
      "l": 25400.05,
-     "c": 25400.25,
-     "e": 25355.14
+     "c": 25400.2,
+     "e": 25355.13
     },
     {
      "t": "09:55",
@@ -4295,15 +4298,15 @@
      "h": 25409.9,
      "l": 25393.35,
      "c": 25404.95,
-     "e": 25359.67
+     "e": 25359.66
     },
     {
      "t": "10:00",
-     "o": 25407.15,
+     "o": 25404.9,
      "h": 25412.85,
      "l": 25371.5,
      "c": 25382.95,
-     "e": 25361.78
+     "e": 25361.77
     },
     {
      "t": "10:05",
@@ -4334,8 +4337,8 @@
      "o": 25346.65,
      "h": 25349.3,
      "l": 25334.6,
-     "c": 25336.3,
-     "e": 25360.21
+     "c": 25336.25,
+     "e": 25360.2
     },
     {
      "t": "10:25",
@@ -4343,11 +4346,11 @@
      "h": 25343.6,
      "l": 25333.9,
      "c": 25338.85,
-     "e": 25358.27
+     "e": 25358.26
     },
     {
      "t": "10:30",
-     "o": 25338.55,
+     "o": 25339.65,
      "h": 25342.7,
      "l": 25322.4,
      "c": 25323.0,
@@ -4359,7 +4362,7 @@
      "h": 25337.2,
      "l": 25321.3,
      "c": 25335.8,
-     "e": 25353.31
+     "e": 25353.3
     },
     {
      "t": "10:40",
@@ -4367,7 +4370,7 @@
      "h": 25338.2,
      "l": 25324.65,
      "c": 25332.0,
-     "e": 25351.38
+     "e": 25351.37
     },
     {
      "t": "10:45",
@@ -4382,7 +4385,7 @@
      "o": 25330.9,
      "h": 25340.65,
      "l": 25321.45,
-     "c": 25322.8,
+     "c": 25322.9,
      "e": 25346.92
     },
     {
@@ -4390,32 +4393,32 @@
      "o": 25322.9,
      "h": 25325.7,
      "l": 25310.7,
-     "c": 25321.9,
-     "e": 25344.65
+     "c": 25321.7,
+     "e": 25344.63
     },
     {
      "t": "11:00",
-     "o": 25323.1,
+     "o": 25325.0,
      "h": 25329.55,
      "l": 25308.6,
      "c": 25310.45,
-     "e": 25341.54
+     "e": 25341.52
     },
     {
      "t": "11:05",
      "o": 25310.55,
      "h": 25319.65,
      "l": 25305.35,
-     "c": 25315.15,
-     "e": 25339.14
+     "c": 25315.1,
+     "e": 25339.12
     },
     {
      "t": "11:10",
      "o": 25315.3,
      "h": 25318.85,
      "l": 25311.1,
-     "c": 25312.5,
-     "e": 25336.72
+     "c": 25312.6,
+     "e": 25336.71
     },
     {
      "t": "11:15",
@@ -4427,37 +4430,54 @@
     },
     {
      "t": "11:20",
-     "o": 25303.2,
-     "h": 25303.2,
-     "l": 25303.2,
-     "c": 25303.2,
-     "e": 25330.7
+     "o": 25303.05,
+     "h": 25307.0,
+     "l": 25279.4,
+     "c": 25281.15,
+     "e": 25328.69
+    },
+    {
+     "t": "11:25",
+     "o": 25284.7,
+     "h": 25290.7,
+     "l": 25277.05,
+     "c": 25287.45,
+     "e": 25324.94
+    },
+    {
+     "t": "11:30",
+     "o": 25288.85,
+     "h": 25291.8,
+     "l": 25275.65,
+     "c": 25275.65,
+     "e": 25320.46
     }
    ]
   },
   "banknifty": {
    "name": "Bank Nifty",
    "session": "2026-12-29",
-   "last_bar": "11:20",
-   "price": 63098.4,
+   "last_bar": "11:30",
+   "price": 63006.95,
    "prev_close": 63347.95,
-   "change": -249.55,
-   "change_pct": -0.39,
+   "change": -341.0,
+   "change_pct": -0.54,
    "day_high": 63521.85,
-   "day_low": 63086.8,
+   "day_low": 63000.7,
    "or_high": 63451.1,
    "or_low": 63134.3,
-   "supertrend": 63277.59,
-   "rsi": 37.5,
+   "supertrend": 63225.39,
+   "rsi": 33.0,
    "bias": "bearish",
-   "score": -3,
+   "score": -4,
    "lines": [
     "It has dropped below the low of the first 15 minutes (63,134, opening range breakdown). Sellers are in control.",
     "Price is below its short-term average line (21 EMA) and the line is falling. Small trend is down.",
-    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 63,278."
+    "The trend-follower indicator (Supertrend) says down. It turns to up if price rises above 63,225.",
+    "In the last hour, every bounce stopped lower and every fall went lower (lower highs, lower lows). That is a downtrend."
    ],
    "seller_note": "Price is trending down. If you sold puts (PE) near the market, watch them closely. The other side is safer today.",
-   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 63,278, the move is likely over.",
+   "buyer_note": "Clear direction today, which is what option buyers need. Puts (PE) have the better chance. Keep a stop-loss: if price rises above 63,225, the move is likely over.",
    "bars": [
     {
      "t": "09:15",
@@ -4465,15 +4485,15 @@
      "h": 63451.1,
      "l": 63176.45,
      "c": 63222.2,
-     "e": 63267.27
+     "e": 63267.23
     },
     {
      "t": "09:20",
-     "o": 63226.85,
+     "o": 63222.8,
      "h": 63244.95,
      "l": 63169.65,
      "c": 63182.75,
-     "e": 63259.59
+     "e": 63259.55
     },
     {
      "t": "09:25",
@@ -4481,7 +4501,7 @@
      "h": 63275.95,
      "l": 63134.3,
      "c": 63244.95,
-     "e": 63258.26
+     "e": 63258.22
     },
     {
      "t": "09:30",
@@ -4489,7 +4509,7 @@
      "h": 63351.95,
      "l": 63241.05,
      "c": 63319.1,
-     "e": 63263.79
+     "e": 63263.76
     },
     {
      "t": "09:35",
@@ -4497,7 +4517,7 @@
      "h": 63383.05,
      "l": 63290.1,
      "c": 63382.35,
-     "e": 63274.57
+     "e": 63274.54
     },
     {
      "t": "09:40",
@@ -4505,23 +4525,23 @@
      "h": 63439.2,
      "l": 63365.5,
      "c": 63404.75,
-     "e": 63286.4
+     "e": 63286.38
     },
     {
      "t": "09:45",
      "o": 63409.4,
      "h": 63488.0,
      "l": 63373.9,
-     "c": 63477.7,
-     "e": 63303.79
+     "c": 63479.1,
+     "e": 63303.9
     },
     {
      "t": "09:50",
      "o": 63482.0,
      "h": 63521.85,
      "l": 63404.5,
-     "c": 63406.4,
-     "e": 63313.12
+     "c": 63407.2,
+     "e": 63313.29
     },
     {
      "t": "09:55",
@@ -4529,7 +4549,7 @@
      "h": 63433.5,
      "l": 63389.5,
      "c": 63428.65,
-     "e": 63323.62
+     "e": 63323.78
     },
     {
      "t": "10:00",
@@ -4537,7 +4557,7 @@
      "h": 63450.55,
      "l": 63331.6,
      "c": 63358.3,
-     "e": 63326.77
+     "e": 63326.91
     },
     {
      "t": "10:05",
@@ -4545,7 +4565,7 @@
      "h": 63392.4,
      "l": 63345.3,
      "c": 63368.15,
-     "e": 63330.54
+     "e": 63330.66
     },
     {
      "t": "10:10",
@@ -4553,7 +4573,7 @@
      "h": 63390.45,
      "l": 63286.35,
      "c": 63300.7,
-     "e": 63327.82
+     "e": 63327.94
     },
     {
      "t": "10:15",
@@ -4561,7 +4581,7 @@
      "h": 63303.5,
      "l": 63207.4,
      "c": 63233.1,
-     "e": 63319.21
+     "e": 63319.32
     },
     {
      "t": "10:20",
@@ -4569,7 +4589,7 @@
      "h": 63237.3,
      "l": 63167.15,
      "c": 63168.85,
-     "e": 63305.54
+     "e": 63305.64
     },
     {
      "t": "10:25",
@@ -4577,7 +4597,7 @@
      "h": 63193.2,
      "l": 63156.65,
      "c": 63176.6,
-     "e": 63293.82
+     "e": 63293.91
     },
     {
      "t": "10:30",
@@ -4585,15 +4605,15 @@
      "h": 63189.8,
      "l": 63122.6,
      "c": 63126.8,
-     "e": 63278.64
+     "e": 63278.72
     },
     {
      "t": "10:35",
      "o": 63127.55,
      "h": 63194.05,
      "l": 63119.15,
-     "c": 63186.35,
-     "e": 63270.25
+     "c": 63189.35,
+     "e": 63270.59
     },
     {
      "t": "10:40",
@@ -4601,7 +4621,7 @@
      "h": 63196.95,
      "l": 63141.4,
      "c": 63172.25,
-     "e": 63261.34
+     "e": 63261.65
     },
     {
      "t": "10:45",
@@ -4609,7 +4629,7 @@
      "h": 63206.75,
      "l": 63143.95,
      "c": 63175.8,
-     "e": 63253.56
+     "e": 63253.85
     },
     {
      "t": "10:50",
@@ -4617,7 +4637,7 @@
      "h": 63202.6,
      "l": 63154.2,
      "c": 63172.0,
-     "e": 63246.15
+     "e": 63246.41
     },
     {
      "t": "10:55",
@@ -4625,7 +4645,7 @@
      "h": 63201.75,
      "l": 63139.4,
      "c": 63197.0,
-     "e": 63241.68
+     "e": 63241.92
     },
     {
      "t": "11:00",
@@ -4633,7 +4653,7 @@
      "h": 63234.2,
      "l": 63150.85,
      "c": 63154.4,
-     "e": 63233.75
+     "e": 63233.96
     },
     {
      "t": "11:05",
@@ -4641,15 +4661,15 @@
      "h": 63166.5,
      "l": 63127.35,
      "c": 63144.2,
-     "e": 63225.6
+     "e": 63225.8
     },
     {
      "t": "11:10",
      "o": 63149.05,
      "h": 63156.15,
      "l": 63110.3,
-     "c": 63119.45,
-     "e": 63215.95
+     "c": 63118.65,
+     "e": 63216.06
     },
     {
      "t": "11:15",
@@ -4657,15 +4677,31 @@
      "h": 63129.5,
      "l": 63086.8,
      "c": 63087.2,
-     "e": 63204.25
+     "e": 63204.34
     },
     {
      "t": "11:20",
-     "o": 63098.4,
-     "h": 63098.4,
-     "l": 63098.4,
-     "c": 63098.4,
-     "e": 63194.63
+     "o": 63095.4,
+     "h": 63104.75,
+     "l": 63000.7,
+     "c": 63007.65,
+     "e": 63186.46
+    },
+    {
+     "t": "11:25",
+     "o": 63036.65,
+     "h": 63056.9,
+     "l": 63004.7,
+     "c": 63045.05,
+     "e": 63173.61
+    },
+    {
+     "t": "11:30",
+     "o": 63050.75,
+     "h": 63052.75,
+     "l": 63006.95,
+     "c": 63006.95,
+     "e": 63158.46
     }
    ]
   }
@@ -4833,8 +4869,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 12.89,
-  "percentile_1y": 31,
+  "vix": 12.95,
+  "percentile_1y": 32,
   "low_1y": 9.45,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
@@ -4950,8 +4986,15 @@
    "source": "news"
   }
  ],
- "brief": "Nifty is moving sideways near 25,303 with a weak upward lean, and foreign investors (FIIs) are heavily betting on a fall, so a sudden short covering (buying back those bets) could spark a quick jump, while domestic institutions (DIIs) were small net sellers. The main worry is attacks on tankers in the Strait of Hormuz (a key oil shipping route), which push crude higher and squeeze oil marketing companies (OMCs) and airlines, while the US trade deal cutting the effective tariff on Indian exports to 11.5% is the main support. Support sits at 25,239 (the pivot-based floor) and then 25,088, while resistance is at 25,466 and 25,542, and the biggest option open interest (OI, number of open contracts) is at 25,400 on the call side and 25,300 on the put side. Nifty and Bank Nifty expiry (contract settlement) both fall today, and tomorrow's Nifty index rejig (periodic reshuffle of index stocks) may bring heavy selling in BSE, Hindalco and Adani Power. For option buyers (people paying a premium for calls or puts), calls only look better while Nifty holds above 25,239 and crosses yesterday's high, and a close below 25,239 would cancel that view. For option sellers (people collecting premium by writing contracts), puts below 25,239 are the side the data favours, while selling calls close to the market is risky.",
- "errors": [],
+ "brief": "Nifty is drifting sideways at 25,275.65, down 0.45%, and sits just below its pivot (average level) of 25,314.95, so the mood is neutral with only a weak upward lean. The biggest news is crude oil (the fuel India imports heavily) falling on hopes of US-Iran talks, which helps India, while tanker strikes in the Strait of Hormuz (a key oil shipping route) keep pushing prices back up and hurt oil companies and airlines. Foreign investors (FIIs) net bought about 1,298 in cash yesterday while domestic institutions (DIIs) net sold about 442, but FIIs are still heavily short index futures (betting on a fall), so a sudden short covering (closing those bets) could cause a sharp jump. Watch support at 25,239 and 25,200, and resistance at 25,400 and 25,466, where the largest call open interest (OI, contracts still open) sits at 25,400, while the biggest put OI is at 25,300, and max pain (the strike where most options expire worthless) is 25,350 with an expected range of 25,222 to 25,384. Today is expiry for Nifty and Bank Nifty, and the Nifty index rejig (periodic reshuffle of index stocks) on 30 December could bring heavy selling in BSE, Hindalco and Adani Power. For option buyers (people paying premium for a bet), the setup only gets stronger above 25,466 and fails below 25,239, while for option sellers (people collecting premium), puts below support are the safer side and calls near the market carry more risk.",
+ "errors": [
+  "NSE option chain NIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=NIFTY",
+  "NSE option chain BANKNIFTY: v3: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=BANKNIFTY; legacy: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-indices?symbol=BANKNIFTY",
+  "NSE futures buildup: bhavcopy not found for the last 10 days",
+  "NSE lot sizes: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv",
+  "NSE FII/DII cash: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/fiidiiTradeReact",
+  "NSE participant OI: participant OI file not found (NSE may be blocking cloud servers)"
+ ],
  "ai_enabled": true,
  "alerts_enabled": true,
  "push_enabled": true,
@@ -5548,5 +5591,5 @@
    }
   ]
  },
- "brief_at": "2026-12-29T11:20:45.471646+05:30"
+ "brief_at": "2026-12-29T11:31:25.974362+05:30"
 }
