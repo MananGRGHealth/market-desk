@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-30T09:01:06.213250+05:30",
+ "updated_at": "2026-12-30T09:10:53.020037+05:30",
  "market_status": "pre",
  "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25274.85,
-   "change": -115.8,
-   "change_pct": -0.46,
-   "live_candle_forming": false,
+   "price": 25322.3,
+   "change": 47.45,
+   "change_pct": 0.19,
+   "live_candle_forming": true,
    "candle": {
     "date": "2026-12-29",
     "open": 25401.3,
@@ -27,8 +27,8 @@
    "sma200": 24023.83,
    "rsi": 46.2,
    "atr": 294.44,
-   "hv10": 7.9,
-   "hv20": 9.2,
+   "hv10": 8.2,
+   "hv20": 8.7,
    "levels": {
     "R2": 25569.01,
     "R1": 25421.93,
@@ -302,10 +302,10 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 62849.75,
-   "change": -542.0,
-   "change_pct": -0.86,
-   "live_candle_forming": false,
+   "price": 63037.95,
+   "change": 188.2,
+   "change_pct": 0.3,
+   "live_candle_forming": true,
    "candle": {
     "date": "2026-12-29",
     "open": 63490.3,
@@ -323,8 +323,8 @@
    "sma200": 57157.11,
    "rsi": 50.6,
    "atr": 955.74,
-   "hv10": 12.7,
-   "hv20": 12.3,
+   "hv10": 12.9,
+   "hv20": 12.0,
    "levels": {
     "R2": 63952.78,
     "R1": 63401.27,
@@ -609,24 +609,24 @@
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 86.46,
-   "change_pct": -4.09,
-   "week_pct": -4.58
+   "price": 86.55,
+   "change_pct": -3.99,
+   "week_pct": -4.48
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 93.64,
-   "change_pct": 0.15,
-   "week_pct": 1.37
+   "price": 93.66,
+   "change_pct": 0.17,
+   "week_pct": 1.39
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
    "price": 106.82,
-   "change_pct": 0.4,
+   "change_pct": 0.39,
    "week_pct": 0.62
   },
   {
@@ -649,9 +649,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3562.4,
-   "change_pct": -1.13,
-   "week_pct": -2.02
+   "price": 3560.6,
+   "change_pct": -1.18,
+   "week_pct": -2.07
   }
  ],
  "fii_dii": {
@@ -859,6 +859,26 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "66eb04d141ed",
+   "title": "Oil Declines as Stockpile Surge Helps Counter Mideast Tensions",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/oil-declines-as-stockpile-surge-helps-counter-mideast-tensions-11798601419309.html",
+   "summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+   "published": "2026-12-30T09:00:18+05:30",
+   "impact": "high",
+   "direction": "mixed",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Ship attacks in the Middle East raise supply worries, but falling oil prices ease India's costly crude import bill.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-30T09:10:53.020037+05:30",
+   "tries": 1
+  },
   {
    "id": "ecdcf582b605",
    "title": "U.S. Issues Global Security Alert Over Iran Threats, Warns Americans Of Possible Attacks",
@@ -2179,6 +2199,25 @@
    "tries": 1
   },
   {
+   "id": "9b82cf9e903c",
+   "title": "RBI allows state-run oil refiners to source most dollars from open market",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2w2OHZqaVdlMWk4M21Jb1piZEE1Y1dNZXBKMFctU0F3TUZGNlVmRkFzaUtVRUF0YmwzcjRCV0hpWEhZdW1hWVNEQkhrZWxCcnd3VlVIbnZrT0RqOHB1cUVSMEc2NDJrVy1oeEM2LXowNzRxTVE1RXQ1NFVjeUlXaWp1aWo2Um1TM3BPSDY2UkI5M0owbDFkSE5rZHlrZjIwd2xUTnhwRXEzc0dsWVV0S2t5azF3SkJqcTZBUFZKVnM1dlBDMl85SlRYWXh5Rkg0d3phdkVCek1VZ3Y30gHjAUFVX3lxTFBrN3BGcDhkWk9uMzVQNFZteVZ4c0l1TnFRMU1Cb3ZyQTlZRU9BYVBMSFF0MUhJcTBGcmFFN29GemppNk9qUldFZjF6VG1lVEp5SUg1ME80eFJ6TWhYWHlzLTdZUTY3M3BDMC1aQUp6UUY4VzRQWC11ZDNHVDJFV3Z6VzFzdEhtbEZXVnZ2T01wOWRqTjQzN2lOLWdWTnFub0h6T1B0ZkpvQmpQZDJ2NHUxd2ZPUFRRaVd1bXlPR0ZScEVuN1RVNzFtb1VQRlVTZWxJSUZEYjhPbG9LUWZQcEExR3pz?oc=5",
+   "summary": "RBI allows state-run oil refiners to source most dollars from open market &nbsp;&nbsp; BusinessLine",
+   "published": "2026-12-30T08:54:37+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "OMCs",
+    "Banks"
+   ],
+   "why": "Easier access to dollars for state oil refiners can ease rupee pressure, which helps the broader market.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-30T09:10:53.020037+05:30",
+   "tries": 1
+  },
+  {
    "id": "6864a75c6104",
    "title": "RBI eases dollar curbs for oil refiners as rupee stabilises, shifts 70% buying to open market",
    "source": "The Times of India",
@@ -3180,49 +3219,11 @@
    "rated_by": "claude",
    "first_seen": "2026-12-29T12:30:57.754716+05:30",
    "tries": 1
-  },
-  {
-   "id": "8dfe189c7c51",
-   "title": "Qatari LNG tanker struck by ‘unidentified objects’ in Strait of Hormuz, crew unharmed",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEg5Undwd3dhMjdaRHdJcVFyOVZPX2FkOUlVQjBLTWtjZkNvc0NGNFBKT3pUZDBNWnQ0elRHNFJtY2twelpuQlBXYUJlT213dlNlVHY1Nk5NamFSaEJKVzE3OHY3T2pFTldfNzlCaklHUHdiRVR4RGV5RnhMWW5PRTdxRjRnWkVmLTdFRlptZ0xyTnN2UTJ2V1ZlVnkzaTZDVjUwV0FzdGlOVzAtTGs0TlVvYktHZG5kT3JET1FUU3owZ2QwUnc?oc=5",
-   "summary": "Qatari LNG tanker struck by ‘unidentified objects’ in Strait of Hormuz, crew unharmed &nbsp;&nbsp; Anadolu Ajansı",
-   "published": "2026-12-29T11:27:59+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Fertilizers"
-   ],
-   "why": "An attack on an LNG (liquefied natural gas) tanker raises gas supply worries for India, which relies on imported gas.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-29T12:10:46.798254+05:30",
-   "tries": 1
-  },
-  {
-   "id": "1d724cf90156",
-   "title": "Gold holds above $3,600 as Fed hike bets and strong USD cap gains",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNS1fR3R3NTk3d0NLcHZMZTduNlBDS055YzllQmt6V3hfeGEybHpSMkgzRnJvV1VXUWZoa3NwZFlQb1dZeWpxZDZxWXZWWHh3X2dSNGlNdTVPaGVZcXpWTV9QQTIwNlFqWkJaOXVzTkZVWFE2ZHA1cGpJNnQwS3dlcVMyRTYxbnhtbGpkc1lsaUFJUmI5eU5XSHJvczJRUVd5WHJaQXpSbmtlNjNVMzFDVg?oc=5",
-   "summary": "Gold holds above $3,600 as Fed hike bets and strong USD cap gains &nbsp;&nbsp; FXStreet",
-   "published": "2026-12-29T10:45:52+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "IT",
-    "Aviation"
-   ],
-   "why": "Bets on a US rate hike and a stronger dollar can weaken the rupee, which hurts importers like airlines while helping IT exporters.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-29T10:50:46.873429+05:30",
-   "tries": 1
   }
  ],
  "options": {
   "nifty": {
-   "spot": 25384.2,
+   "spot": 25322.3,
    "expiry": "05-Jan-2027",
    "expiry_date": "2027-01-05",
    "days_to_expiry": 6,
@@ -3234,13 +3235,13 @@
     "02-Feb-2027",
     "23-Feb-2027"
    ],
-   "atm": 25400.0,
-   "straddle": 322.85,
+   "atm": 25300.0,
+   "straddle": 316.35,
    "expected_range": [
-    25061.0,
-    25707.0
+    25006.0,
+    25639.0
    ],
-   "atm_iv": 12.11,
+   "atm_iv": 12.14,
    "pcr": 0.71,
    "chg_pcr": 0.71,
    "max_pain": 25300.0,
@@ -3273,6 +3274,24 @@
     }
    ],
    "ladder": [
+    {
+     "k": 24800.0,
+     "ce": 2352.0,
+     "pe": 52003.0,
+     "ce_chg": 1316.0,
+     "pe_chg": 26948.0,
+     "ce_ltp": 521.8,
+     "pe_ltp": 23.25
+    },
+    {
+     "k": 24850.0,
+     "ce": 308.0,
+     "pe": 11718.0,
+     "ce_chg": 158.0,
+     "pe_chg": 6385.0,
+     "ce_ltp": 473.4,
+     "pe_ltp": 29.35
+    },
     {
      "k": 24900.0,
      "ce": 2644.0,
@@ -3443,87 +3462,69 @@
      "pe_chg": 2177.0,
      "ce_ltp": 19.1,
      "pe_ltp": 516.15
-    },
-    {
-     "k": 25850.0,
-     "ce": 14841.0,
-     "pe": 536.0,
-     "ce_chg": 9483.0,
-     "pe_chg": 150.0,
-     "ce_ltp": 14.75,
-     "pe_ltp": 565.8
-    },
-    {
-     "k": 25900.0,
-     "ce": 31630.0,
-     "pe": 2839.0,
-     "ce_chg": 8186.0,
-     "pe_chg": 1241.0,
-     "ce_ltp": 11.75,
-     "pe_ltp": 610.0
     }
    ],
    "read": [
     "Call writers are defending 27,000 (ceiling) and put writers 24,000 (floor).",
     "PCR 0.71: calls outweigh puts, a cautious tilt.",
-    "The ATM straddle costs 323, so options price in roughly 25,061 to 25,707 by expiry.",
+    "The ATM straddle costs 316, so options price in roughly 25,006 to 25,639 by expiry.",
     "Today's biggest additions: 26,500 CE (+45,075) and 25,200 PE (+49,259)."
    ],
    "seller_strikes": {
     "ce": [
      {
-      "k": 25750.0,
-      "ltp": 24.15,
-      "p_otm": 82.9,
-      "oi": 22250.0,
-      "dist": 366.0,
+      "k": 25650.0,
+      "ltp": 39.5,
+      "p_otm": 82.2,
+      "oi": 16263.0,
+      "dist": 328.0,
       "target": 80
+     },
+     {
+      "k": 25700.0,
+      "ltp": 31.2,
+      "p_otm": 85.4,
+      "oi": 52033.0,
+      "dist": 378.0,
+      "target": 85
      },
      {
       "k": 25800.0,
       "ltp": 19.1,
-      "p_otm": 85.7,
+      "p_otm": 90.5,
       "oi": 83000.0,
-      "dist": 416.0,
-      "target": 85
-     },
-     {
-      "k": 25900.0,
-      "ltp": 11.75,
-      "p_otm": 90.4,
-      "oi": 31630.0,
-      "dist": 516.0,
+      "dist": 478.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 25000.0,
-      "ltp": 53.6,
-      "p_otm": 82.5,
-      "oi": 58529.0,
-      "dist": 384.0,
+      "k": 24900.0,
+      "ltp": 35.2,
+      "p_otm": 83.0,
+      "oi": 46732.0,
+      "dist": 422.0,
       "target": 80
      },
      {
-      "k": 24950.0,
-      "ltp": 44.3,
-      "p_otm": 85.2,
-      "oi": 8992.0,
-      "dist": 434.0,
+      "k": 24850.0,
+      "ltp": 29.35,
+      "p_otm": 85.4,
+      "oi": 11718.0,
+      "dist": 472.0,
       "target": 85
      },
      {
-      "k": 24800.0,
-      "ltp": 23.25,
-      "p_otm": 91.7,
-      "oi": 52003.0,
-      "dist": 584.0,
+      "k": 24700.0,
+      "ltp": 15.0,
+      "p_otm": 91.6,
+      "oi": 59862.0,
+      "dist": 622.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-30T09:01:06.213250+05:30",
+   "as_of": "2026-12-30T09:10:53.020037+05:30",
    "pcr_today": [
     {
      "d": "2026-12-30",
@@ -3604,11 +3605,19 @@
      "spot": 25384.2,
      "straddle": 322.85,
      "atm": 25400.0
+    },
+    {
+     "d": "2026-12-30",
+     "t": "09:10",
+     "pcr": 0.71,
+     "spot": 25322.3,
+     "straddle": 316.35,
+     "atm": 25300.0
     }
    ]
   },
   "banknifty": {
-   "spot": 63218.6,
+   "spot": 63037.95,
    "expiry": "25-Jan-2027",
    "expiry_date": "2027-01-25",
    "days_to_expiry": 26,
@@ -3620,13 +3629,13 @@
     "28-Sep-2027",
     "28-Dec-2027"
    ],
-   "atm": 63200.0,
-   "straddle": 2090.0,
+   "atm": 63000.0,
+   "straddle": 2088.0,
    "expected_range": [
-    61129.0,
-    65309.0
+    60950.0,
+    65126.0
    ],
-   "atm_iv": 15.61,
+   "atm_iv": 15.44,
    "pcr": 0.92,
    "chg_pcr": 0.82,
    "max_pain": 63500.0,
@@ -3659,6 +3668,24 @@
     }
    ],
    "ladder": [
+    {
+     "k": 62000.0,
+     "ce": 5284.0,
+     "pe": 13505.0,
+     "ce_chg": 1311.0,
+     "pe_chg": 3088.0,
+     "ce_ltp": 1728.95,
+     "pe_ltp": 612.25
+    },
+    {
+     "k": 62100.0,
+     "ce": 137.0,
+     "pe": 610.0,
+     "ce_chg": -419.0,
+     "pe_chg": 318.0,
+     "ce_ltp": 1611.15,
+     "pe_ltp": 635.05
+    },
     {
      "k": 62200.0,
      "ce": 101.0,
@@ -3829,87 +3856,69 @@
      "pe_chg": 4255.0,
      "ce_ltp": 635.0,
      "pe_ltp": 1495.2
-    },
-    {
-     "k": 64100.0,
-     "ce": 614.0,
-     "pe": 283.0,
-     "ce_chg": 108.0,
-     "pe_chg": -10.0,
-     "ce_ltp": 599.0,
-     "pe_ltp": 1575.55
-    },
-    {
-     "k": 64200.0,
-     "ce": 807.0,
-     "pe": 1166.0,
-     "ce_chg": 64.0,
-     "pe_chg": 537.0,
-     "ce_ltp": 560.0,
-     "pe_ltp": 1676.25
     }
    ],
    "read": [
     "Call writers are defending 65,000 (ceiling) and put writers 63,000 (floor).",
     "PCR 0.92: calls outweigh puts, a cautious tilt.",
-    "The ATM straddle costs 2,090, so options price in roughly 61,129 to 65,309 by expiry.",
+    "The ATM straddle costs 2,088, so options price in roughly 60,950 to 65,126 by expiry.",
     "Today's biggest additions: 65,000 CE (+13,623) and 65,000 PE (+6,717)."
    ],
    "seller_strikes": {
     "ce": [
      {
-      "k": 65100.0,
-      "ltp": 299.75,
-      "p_otm": 81.2,
-      "oi": 682.0,
-      "dist": 1881.0,
+      "k": 65000.0,
+      "ltp": 325.0,
+      "p_otm": 80.8,
+      "oi": 33798.0,
+      "dist": 1962.0,
       "target": 80
      },
      {
       "k": 65500.0,
       "ltp": 228.6,
-      "p_otm": 85.3,
+      "p_otm": 85.9,
       "oi": 6490.0,
-      "dist": 2281.0,
+      "dist": 2462.0,
       "target": 85
      },
      {
       "k": 66100.0,
       "ltp": 147.45,
-      "p_otm": 90.1,
+      "p_otm": 90.5,
       "oi": 328.0,
-      "dist": 2881.0,
+      "dist": 3062.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 60700.0,
-      "ltp": 305.3,
-      "p_otm": 80.4,
-      "oi": 252.0,
-      "dist": 2519.0,
+      "k": 60400.0,
+      "ltp": 263.25,
+      "p_otm": 80.1,
+      "oi": 218.0,
+      "dist": 2638.0,
       "target": 80
      },
      {
       "k": 59800.0,
       "ltp": 183.3,
-      "p_otm": 85.5,
+      "p_otm": 85.0,
       "oi": 240.0,
-      "dist": 3419.0,
+      "dist": 3238.0,
       "target": 85
      },
      {
-      "k": 59000.0,
-      "ltp": 115.0,
+      "k": 58900.0,
+      "ltp": 110.75,
       "p_otm": 90.1,
-      "oi": 13022.0,
-      "dist": 4219.0,
+      "oi": 201.0,
+      "dist": 4138.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-30T09:01:06.213250+05:30",
+   "as_of": "2026-12-30T09:10:53.020037+05:30",
    "pcr_today": [
     {
      "d": "2026-12-30",
@@ -3990,6 +3999,14 @@
      "spot": 63218.6,
      "straddle": 2090.0,
      "atm": 63200.0
+    },
+    {
+     "d": "2026-12-30",
+     "t": "09:10",
+     "pcr": 0.92,
+     "spot": 63037.95,
+     "straddle": 2088.0,
+     "atm": 63000.0
     }
    ]
   }
@@ -5564,7 +5581,7 @@
    "source": "nse"
   }
  ],
- "brief": "The Nifty closed at 25,274.85, down 0.46%, and yesterday's bearish engulfing (a candle where sellers wiped out the prior day's gains) points to a weak, sideways-to-bearish mood. The biggest worry is Iran: tanker blasts near the Strait of Hormuz (a key oil shipping route) and talk of renewed US strikes could push crude up, which hurts India's oil importers and airlines. Foreign investors (FIIs) were net buyers of 4,731 in the cash market, while domestic institutions (DIIs) were net sellers of 2,094, but FII index futures positions are described as heavily short (betting on a fall), so a quick short covering (bets being bought back) could cause a sudden jump. Pivot (a reference price) is 25,282, with resistance at 25,422 and 25,569 and support at 25,135 and 24,995; the big call open interest (OI, open contracts) at 25,300 and 25,400 acts as a ceiling, the big put OI at 25,150 and 25,100 as a floor, and max pain (the strike where option writers lose least) is 25,200. Option buyers (people paying premium for a directional bet) need a break below 25,135 before puts look more useful, while option writers (people collecting premium and taking the risk) face the 25,300 to 25,400 call zone, and a close above 25,422 would cancel the bearish view. Watch today's Fed minutes (the US central bank's meeting notes) and the Nifty index rejig (changes to index constituents), and note that lock-in expiries for about 50 stocks arrive on January 1.",
+ "brief": "Nifty is sideways with a slight downward tilt, since yesterday's bearish engulfing (a red candle that fully swallows the previous green one) left it stuck below 25,422 (resistance, a level where price may struggle to rise). The biggest news is Iran and Strait of Hormuz tensions, which can push crude oil up and hurt oil marketing companies (OMCs, fuel retailers) and airlines, though Brent's 3.99% fall to 86.55 eases India's import bill. Foreign investors (FIIs) bought a net 4,731 in cash while domestic investors (DIIs) sold a net 2,094, and FIIs are heavily short index futures (bets on a fall), so a quick short covering (buying back to close those bets) could lift prices suddenly. On the downside, watch 25,135 (S1, first support) and 24,995 (S2), and on the upside, 25,422 (R1) and 25,569 (R2), with big put open interest (OI, number of open contracts) at 25,200 and 24,000 as support and big call OI at 25,500 and 26,000 as resistance. Today brings the Nifty index rejig (periodic stock changes, with selling expected in BSE, Hindalco and Adani Power) and Fed minutes (US central bank meeting notes), and about 50 stocks face lock-in expiries (when early investors can start selling) on 1 January. For option buyers, puts (PE) have the better chance only while Nifty stays below 25,422 and breaks 25,135, and for option sellers, calls (CE) above 25,422 are the safer side, while selling puts close to the market is best avoided.",
  "errors": [],
  "ai_enabled": true,
  "alerts_enabled": true,
@@ -6122,5 +6139,5 @@
    }
   ]
  },
- "brief_at": "2026-12-30T08:40:49.869825+05:30"
+ "brief_at": "2026-12-30T09:10:53.020037+05:30"
 }
