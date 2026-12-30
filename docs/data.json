@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-30T09:30:57.659939+05:30",
+ "updated_at": "2026-12-30T09:40:50.077375+05:30",
  "market_status": "open",
  "market_status_label": "Market open",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25430.25,
-   "change": 155.4,
-   "change_pct": 0.61,
+   "price": 25469.45,
+   "change": 194.6,
+   "change_pct": 0.77,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-29",
@@ -27,8 +27,8 @@
    "sma200": 24023.83,
    "rsi": 46.2,
    "atr": 294.44,
-   "hv10": 9.0,
-   "hv20": 9.0,
+   "hv10": 9.4,
+   "hv20": 9.2,
    "levels": {
     "R2": 25569.01,
     "R1": 25421.93,
@@ -302,9 +302,9 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 63220.85,
-   "change": 371.1,
-   "change_pct": 0.59,
+   "price": 63249.55,
+   "change": 399.8,
+   "change_pct": 0.64,
    "live_candle_forming": true,
    "candle": {
     "date": "2026-12-29",
@@ -323,8 +323,8 @@
    "sma200": 57157.11,
    "rsi": 50.6,
    "atr": 955.74,
-   "hv10": 13.3,
-   "hv20": 12.1,
+   "hv10": 13.4,
+   "hv20": 12.2,
    "levels": {
     "R2": 63952.78,
     "R1": 63401.27,
@@ -601,33 +601,33 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 12.6,
-   "change_pct": -3.85,
-   "week_pct": -5.87
+   "price": 12.68,
+   "change_pct": -3.23,
+   "week_pct": -5.25
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude",
    "why": "India buys most of its oil from abroad. Costlier oil hurts the rupee, raises prices, and hits oil companies (OMCs).",
-   "price": 86.44,
-   "change_pct": -4.12,
-   "week_pct": -4.6
+   "price": 86.3,
+   "change_pct": -3.44,
+   "week_pct": -8.09
   },
   {
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 93.7,
-   "change_pct": 0.22,
-   "week_pct": 1.44
+   "price": 93.66,
+   "change_pct": 0.17,
+   "week_pct": 1.39
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "Dollar index",
    "why": "A stronger US dollar pulls money out of countries like India.",
    "price": 106.84,
-   "change_pct": 0.41,
-   "week_pct": 0.64
+   "change_pct": 0.02,
+   "week_pct": 0.68
   },
   {
    "symbol": "^TNX",
@@ -649,9 +649,9 @@
    "symbol": "GC=F",
    "name": "Gold",
    "why": "People rush to gold when they're scared (safe haven), like during wars.",
-   "price": 3560.6,
-   "change_pct": -1.18,
-   "week_pct": -2.07
+   "price": 3559.0,
+   "change_pct": -0.15,
+   "week_pct": -1.34
   }
  ],
  "fii_dii": {
@@ -2276,6 +2276,25 @@
    "tries": 1
   },
   {
+   "id": "5135570b4ebf",
+   "title": "Iran criticises South Korea for expanding naval deployment near Strait of Hormuz",
+   "source": "TRT World",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JcnNFZk50d2N0U0JscUNxMUJJMDFpZ1oxRnFyVzRiQjNIUjVvdlpmNDFJQ3FEWFIyVWY0cldscF9SVFlaU054YThCMFpxMkpoQ29fVkV1REM?oc=5",
+   "summary": "Iran criticises South Korea for expanding naval deployment near Strait of Hormuz &nbsp;&nbsp; TRT World",
+   "published": "2026-12-30T07:45:28+05:30",
+   "impact": "medium",
+   "direction": "mixed",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Naval tension near Hormuz can push crude oil prices up, which raises costs for oil marketing companies (OMCs) and airlines.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-30T09:40:50.077375+05:30",
+   "tries": 1
+  },
+  {
    "id": "0ffb619545cc",
    "title": "Dollar perched near 22-month high ahead of Fed minutes",
    "source": "ET Markets",
@@ -3201,29 +3220,11 @@
    "rated_by": "claude",
    "first_seen": "2026-12-29T12:10:46.798254+05:30",
    "tries": 1
-  },
-  {
-   "id": "0bcb531b3fbe",
-   "title": "Alphabet Stock: Why Google parent shares are under pressure",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
-   "summary": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports, due from January 1, and year-end profit-booking amid geopolitical tensions added to the pressure on tec",
-   "published": "2026-12-29T11:35:12+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "IT"
-   ],
-   "why": "Doubts about Google's huge AI spending can weigh on global tech stocks and hurt sentiment toward Indian IT firms.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-29T12:30:57.754716+05:30",
-   "tries": 1
   }
  ],
  "options": {
   "nifty": {
-   "spot": 25423.7,
+   "spot": 25472.25,
    "expiry": "05-Jan-2027",
    "expiry_date": "2027-01-05",
    "days_to_expiry": 6,
@@ -3235,296 +3236,296 @@
     "02-Feb-2027",
     "23-Feb-2027"
    ],
-   "atm": 25400.0,
-   "straddle": 319.6,
+   "atm": 25450.0,
+   "straddle": 311.25,
    "expected_range": [
-    25104.0,
-    25743.0
+    25161.0,
+    25784.0
    ],
-   "atm_iv": 12.4,
-   "pcr": 0.96,
-   "chg_pcr": 3.39,
-   "max_pain": 25400.0,
+   "atm_iv": 12.0,
+   "pcr": 1.0,
+   "chg_pcr": 2.72,
+   "max_pain": 25450.0,
    "resistance": [
     {
      "k": 27000.0,
-     "v": 132522.0
+     "v": 139335.0
     },
     {
      "k": 25500.0,
-     "v": 116959.0
+     "v": 130741.0
     },
     {
      "k": 26000.0,
-     "v": 108880.0
+     "v": 125716.0
     }
    ],
    "support": [
     {
      "k": 25400.0,
-     "v": 137332.0
+     "v": 151356.0
     },
     {
      "k": 25300.0,
-     "v": 110806.0
+     "v": 122205.0
     },
     {
      "k": 25200.0,
-     "v": 108325.0
+     "v": 112223.0
     }
    ],
    "ladder": [
     {
-     "k": 24900.0,
-     "ce": 2596.0,
-     "pe": 51934.0,
-     "ce_chg": -48.0,
-     "pe_chg": 5202.0,
-     "ce_ltp": 611.8,
-     "pe_ltp": 17.0
-    },
-    {
      "k": 24950.0,
-     "ce": 463.0,
-     "pe": 19016.0,
-     "ce_chg": -157.0,
-     "pe_chg": 10024.0,
-     "ce_ltp": 569.0,
-     "pe_ltp": 20.7
+     "ce": 484.0,
+     "pe": 23436.0,
+     "ce_chg": -136.0,
+     "pe_chg": 14444.0,
+     "ce_ltp": 605.0,
+     "pe_ltp": 17.9
     },
     {
      "k": 25000.0,
-     "ce": 12830.0,
-     "pe": 75124.0,
-     "ce_chg": 37.0,
-     "pe_chg": 16595.0,
-     "ce_ltp": 519.9,
-     "pe_ltp": 25.3
+     "ce": 12999.0,
+     "pe": 84071.0,
+     "ce_chg": 206.0,
+     "pe_chg": 25542.0,
+     "ce_ltp": 556.2,
+     "pe_ltp": 21.65
     },
     {
      "k": 25050.0,
-     "ce": 925.0,
-     "pe": 16611.0,
-     "ce_chg": -142.0,
-     "pe_chg": 6182.0,
-     "ce_ltp": 476.35,
-     "pe_ltp": 30.55
+     "ce": 937.0,
+     "pe": 18429.0,
+     "ce_chg": -130.0,
+     "pe_chg": 8000.0,
+     "ce_ltp": 512.9,
+     "pe_ltp": 26.2
     },
     {
      "k": 25100.0,
-     "ce": 12149.0,
-     "pe": 64961.0,
-     "ce_chg": -498.0,
-     "pe_chg": 26143.0,
-     "ce_ltp": 430.15,
-     "pe_ltp": 37.55
+     "ce": 12065.0,
+     "pe": 64198.0,
+     "ce_chg": -582.0,
+     "pe_chg": 25380.0,
+     "ce_ltp": 468.7,
+     "pe_ltp": 31.65
     },
     {
      "k": 25150.0,
-     "ce": 4557.0,
-     "pe": 23992.0,
-     "ce_chg": -2101.0,
-     "pe_chg": 11055.0,
-     "ce_ltp": 389.15,
-     "pe_ltp": 45.2
+     "ce": 4456.0,
+     "pe": 26513.0,
+     "ce_chg": -2202.0,
+     "pe_chg": 13576.0,
+     "ce_ltp": 422.6,
+     "pe_ltp": 38.35
     },
     {
      "k": 25200.0,
-     "ce": 51213.0,
-     "pe": 108325.0,
-     "ce_chg": -4811.0,
-     "pe_chg": 34840.0,
-     "ce_ltp": 348.25,
-     "pe_ltp": 54.85
+     "ce": 50457.0,
+     "pe": 112223.0,
+     "ce_chg": -5567.0,
+     "pe_chg": 38738.0,
+     "ce_ltp": 381.0,
+     "pe_ltp": 46.15
     },
     {
      "k": 25250.0,
-     "ce": 14769.0,
-     "pe": 34222.0,
-     "ce_chg": -4601.0,
-     "pe_chg": 14122.0,
-     "ce_ltp": 310.55,
-     "pe_ltp": 65.7
+     "ce": 13782.0,
+     "pe": 39113.0,
+     "ce_chg": -5588.0,
+     "pe_chg": 19013.0,
+     "ce_ltp": 341.2,
+     "pe_ltp": 55.55
     },
     {
      "k": 25300.0,
-     "ce": 50104.0,
-     "pe": 110806.0,
-     "ce_chg": -15914.0,
-     "pe_chg": 61308.0,
-     "ce_ltp": 273.85,
-     "pe_ltp": 78.7
+     "ce": 47555.0,
+     "pe": 122205.0,
+     "ce_chg": -18463.0,
+     "pe_chg": 72707.0,
+     "ce_ltp": 302.35,
+     "pe_ltp": 66.7
     },
     {
      "k": 25350.0,
-     "ce": 20335.0,
-     "pe": 59373.0,
-     "ce_chg": -2129.0,
-     "pe_chg": 47845.0,
-     "ce_ltp": 239.3,
-     "pe_ltp": 94.35
+     "ce": 19137.0,
+     "pe": 66174.0,
+     "ce_chg": -3327.0,
+     "pe_chg": 54646.0,
+     "ce_ltp": 265.7,
+     "pe_ltp": 79.55
     },
     {
      "k": 25400.0,
-     "ce": 82173.0,
-     "pe": 137332.0,
-     "ce_chg": 10959.0,
-     "pe_chg": 101472.0,
-     "ce_ltp": 207.7,
-     "pe_ltp": 111.9
+     "ce": 80260.0,
+     "pe": 151356.0,
+     "ce_chg": 9046.0,
+     "pe_chg": 115496.0,
+     "ce_ltp": 231.3,
+     "pe_ltp": 95.1
     },
     {
      "k": 25450.0,
-     "ce": 57033.0,
-     "pe": 46783.0,
-     "ce_chg": 17317.0,
-     "pe_chg": 34129.0,
-     "ce_ltp": 176.2,
-     "pe_ltp": 132.65
+     "ce": 60872.0,
+     "pe": 60131.0,
+     "ce_chg": 21156.0,
+     "pe_chg": 47477.0,
+     "ce_ltp": 198.55,
+     "pe_ltp": 112.7
     },
     {
      "k": 25500.0,
-     "ce": 116959.0,
-     "pe": 97047.0,
-     "ce_chg": 21833.0,
-     "pe_chg": 53586.0,
-     "ce_ltp": 149.9,
-     "pe_ltp": 153.6
+     "ce": 130741.0,
+     "pe": 119207.0,
+     "ce_chg": 35615.0,
+     "pe_chg": 75746.0,
+     "ce_ltp": 169.25,
+     "pe_ltp": 132.45
     },
     {
      "k": 25550.0,
-     "ce": 31304.0,
-     "pe": 11211.0,
-     "ce_chg": 8762.0,
-     "pe_chg": 8432.0,
-     "ce_ltp": 124.2,
-     "pe_ltp": 179.15
+     "ce": 37821.0,
+     "pe": 14651.0,
+     "ce_chg": 15279.0,
+     "pe_chg": 11872.0,
+     "ce_ltp": 141.3,
+     "pe_ltp": 154.95
     },
     {
      "k": 25600.0,
-     "ce": 73532.0,
-     "pe": 24130.0,
-     "ce_chg": 10049.0,
-     "pe_chg": 10584.0,
-     "ce_ltp": 102.4,
-     "pe_ltp": 206.5
+     "ce": 76035.0,
+     "pe": 28906.0,
+     "ce_chg": 12552.0,
+     "pe_chg": 15360.0,
+     "ce_ltp": 116.8,
+     "pe_ltp": 179.7
     },
     {
      "k": 25650.0,
-     "ce": 23804.0,
-     "pe": 3300.0,
-     "ce_chg": 7541.0,
-     "pe_chg": 2279.0,
-     "ce_ltp": 82.85,
-     "pe_ltp": 237.15
+     "ce": 27999.0,
+     "pe": 4339.0,
+     "ce_chg": 11736.0,
+     "pe_chg": 3318.0,
+     "ce_ltp": 95.05,
+     "pe_ltp": 208.35
     },
     {
      "k": 25700.0,
-     "ce": 60727.0,
-     "pe": 10263.0,
-     "ce_chg": 8694.0,
-     "pe_chg": 3991.0,
-     "ce_ltp": 65.55,
-     "pe_ltp": 270.0
+     "ce": 67531.0,
+     "pe": 11706.0,
+     "ce_chg": 15498.0,
+     "pe_chg": 5434.0,
+     "ce_ltp": 76.05,
+     "pe_ltp": 239.55
     },
     {
      "k": 25750.0,
-     "ce": 28603.0,
-     "pe": 3145.0,
-     "ce_chg": 6353.0,
-     "pe_chg": 1877.0,
-     "ce_ltp": 51.4,
-     "pe_ltp": 305.1
+     "ce": 32128.0,
+     "pe": 3494.0,
+     "ce_chg": 9878.0,
+     "pe_chg": 2226.0,
+     "ce_ltp": 60.0,
+     "pe_ltp": 272.9
     },
     {
      "k": 25800.0,
-     "ce": 84826.0,
-     "pe": 16705.0,
-     "ce_chg": 1826.0,
-     "pe_chg": 519.0,
-     "ce_ltp": 39.25,
-     "pe_ltp": 344.0
+     "ce": 89418.0,
+     "pe": 16999.0,
+     "ce_chg": 6418.0,
+     "pe_chg": 813.0,
+     "ce_ltp": 46.75,
+     "pe_ltp": 308.9
     },
     {
      "k": 25850.0,
-     "ce": 26483.0,
-     "pe": 863.0,
-     "ce_chg": 11642.0,
-     "pe_chg": 327.0,
-     "ce_ltp": 30.0,
-     "pe_ltp": 377.55
+     "ce": 31029.0,
+     "pe": 1084.0,
+     "ce_chg": 16188.0,
+     "pe_chg": 548.0,
+     "ce_ltp": 35.6,
+     "pe_ltp": 346.0
     },
     {
      "k": 25900.0,
-     "ce": 50938.0,
-     "pe": 2984.0,
-     "ce_chg": 19308.0,
-     "pe_chg": 145.0,
-     "ce_ltp": 22.35,
-     "pe_ltp": 424.7
+     "ce": 57413.0,
+     "pe": 3110.0,
+     "ce_chg": 25783.0,
+     "pe_chg": 271.0,
+     "ce_ltp": 26.8,
+     "pe_ltp": 388.35
+    },
+    {
+     "k": 25950.0,
+     "ce": 24189.0,
+     "pe": 265.0,
+     "ce_chg": 9539.0,
+     "pe_chg": 68.0,
+     "ce_ltp": 20.0,
+     "pe_ltp": 428.5
     }
    ],
    "read": [
     "Call writers are defending 27,000 (ceiling) and put writers 25,400 (floor).",
-    "PCR 0.96: calls outweigh puts, a cautious tilt.",
-    "The ATM straddle costs 320, so options price in roughly 25,104 to 25,743 by expiry.",
-    "Today's biggest additions: 25,500 CE (+21,833) and 25,400 PE (+101,472)."
+    "PCR 1.00: calls outweigh puts, a cautious tilt.",
+    "The ATM straddle costs 311, so options price in roughly 25,161 to 25,784 by expiry.",
+    "Today's biggest additions: 25,500 CE (+35,615) and 25,400 PE (+115,496)."
    ],
    "seller_strikes": {
     "ce": [
      {
       "k": 25800.0,
-      "ltp": 39.25,
-      "p_otm": 83.1,
-      "oi": 84826.0,
-      "dist": 376.0,
+      "ltp": 46.75,
+      "p_otm": 80.3,
+      "oi": 89418.0,
+      "dist": 328.0,
       "target": 80
      },
      {
-      "k": 25850.0,
-      "ltp": 30.0,
-      "p_otm": 86.3,
-      "oi": 26483.0,
-      "dist": 426.0,
+      "k": 25900.0,
+      "ltp": 26.8,
+      "p_otm": 87.3,
+      "oi": 57413.0,
+      "dist": 428.0,
       "target": 85
      },
      {
       "k": 25950.0,
-      "ltp": 16.85,
-      "p_otm": 91.7,
-      "oi": 17539.0,
-      "dist": 526.0,
+      "ltp": 20.0,
+      "p_otm": 90.1,
+      "oi": 24189.0,
+      "dist": 478.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 25050.0,
-      "ltp": 30.55,
+      "k": 25100.0,
+      "ltp": 31.65,
       "p_otm": 82.9,
-      "oi": 16611.0,
-      "dist": 374.0,
+      "oi": 64198.0,
+      "dist": 372.0,
       "target": 80
      },
      {
-      "k": 25000.0,
-      "ltp": 25.3,
-      "p_otm": 85.5,
-      "oi": 75124.0,
-      "dist": 424.0,
+      "k": 25050.0,
+      "ltp": 26.2,
+      "p_otm": 85.4,
+      "oi": 18429.0,
+      "dist": 422.0,
       "target": 85
      },
      {
-      "k": 24850.0,
-      "ltp": 14.05,
-      "p_otm": 91.3,
-      "oi": 20746.0,
-      "dist": 574.0,
+      "k": 24900.0,
+      "ltp": 14.9,
+      "p_otm": 91.1,
+      "oi": 62024.0,
+      "dist": 572.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-30T09:30:57.659939+05:30",
+   "as_of": "2026-12-30T09:40:50.077375+05:30",
    "pcr_today": [
     {
      "d": "2026-12-30",
@@ -3629,11 +3630,19 @@
      "spot": 25423.7,
      "straddle": 319.6,
      "atm": 25400.0
+    },
+    {
+     "d": "2026-12-30",
+     "t": "09:40",
+     "pcr": 1.0,
+     "spot": 25472.25,
+     "straddle": 311.25,
+     "atm": 25450.0
     }
    ]
   },
   "banknifty": {
-   "spot": 63217.4,
+   "spot": 63237.35,
    "expiry": "25-Jan-2027",
    "expiry_date": "2027-01-25",
    "days_to_expiry": 26,
@@ -3646,295 +3655,295 @@
     "28-Dec-2027"
    ],
    "atm": 63200.0,
-   "straddle": 2036.65,
+   "straddle": 2036.3,
    "expected_range": [
-    61181.0,
-    65254.0
+    61201.0,
+    65274.0
    ],
-   "atm_iv": 15.09,
+   "atm_iv": 14.93,
    "pcr": 0.96,
-   "chg_pcr": 1.88,
+   "chg_pcr": 1.52,
    "max_pain": 63500.0,
    "resistance": [
     {
      "k": 65000.0,
-     "v": 34202.0
+     "v": 35775.0
     },
     {
      "k": 66000.0,
-     "v": 31799.0
+     "v": 31067.0
     },
     {
      "k": 64000.0,
-     "v": 20066.0
+     "v": 20190.0
     }
    ],
    "support": [
     {
      "k": 63000.0,
-     "v": 25174.0
+     "v": 24906.0
     },
     {
      "k": 60000.0,
-     "v": 16009.0
+     "v": 16424.0
     },
     {
      "k": 58000.0,
-     "v": 14480.0
+     "v": 14816.0
     }
    ],
    "ladder": [
     {
      "k": 62200.0,
-     "ce": 89.0,
-     "pe": 470.0,
-     "ce_chg": -12.0,
-     "pe_chg": 116.0,
+     "ce": 100.0,
+     "pe": 476.0,
+     "ce_chg": -1.0,
+     "pe_chg": 122.0,
      "ce_ltp": 1900.0,
-     "pe_ltp": 493.5
+     "pe_ltp": 486.2
     },
     {
      "k": 62300.0,
-     "ce": 50.0,
-     "pe": 685.0,
-     "ce_chg": -6.0,
-     "pe_chg": 273.0,
-     "ce_ltp": 1832.4,
-     "pe_ltp": 516.35
+     "ce": 45.0,
+     "pe": 620.0,
+     "ce_chg": -11.0,
+     "pe_chg": 208.0,
+     "ce_ltp": 1840.0,
+     "pe_ltp": 515.15
     },
     {
      "k": 62400.0,
-     "ce": 105.0,
-     "pe": 758.0,
-     "ce_chg": -37.0,
-     "pe_chg": 238.0,
-     "ce_ltp": 1750.35,
-     "pe_ltp": 542.95
+     "ce": 101.0,
+     "pe": 743.0,
+     "ce_chg": -41.0,
+     "pe_chg": 223.0,
+     "ce_ltp": 1730.0,
+     "pe_ltp": 541.4
     },
     {
      "k": 62500.0,
-     "ce": 3482.0,
-     "pe": 7966.0,
-     "ce_chg": -244.0,
-     "pe_chg": 67.0,
-     "ce_ltp": 1659.0,
-     "pe_ltp": 572.25
+     "ce": 3451.0,
+     "pe": 8138.0,
+     "ce_chg": -275.0,
+     "pe_chg": 239.0,
+     "ce_ltp": 1696.1,
+     "pe_ltp": 572.0
     },
     {
      "k": 62600.0,
-     "ce": 589.0,
-     "pe": 1012.0,
-     "ce_chg": -326.0,
-     "pe_chg": -71.0,
-     "ce_ltp": 1586.55,
-     "pe_ltp": 604.45
+     "ce": 472.0,
+     "pe": 1082.0,
+     "ce_chg": -443.0,
+     "pe_chg": -1.0,
+     "ce_ltp": 1600.0,
+     "pe_ltp": 601.55
     },
     {
      "k": 62700.0,
-     "ce": 632.0,
-     "pe": 1057.0,
-     "ce_chg": -424.0,
-     "pe_chg": 110.0,
-     "ce_ltp": 1513.65,
-     "pe_ltp": 640.3
+     "ce": 618.0,
+     "pe": 1144.0,
+     "ce_chg": -438.0,
+     "pe_chg": 197.0,
+     "ce_ltp": 1532.1,
+     "pe_ltp": 634.45
     },
     {
      "k": 62800.0,
-     "ce": 1168.0,
-     "pe": 1372.0,
-     "ce_chg": -601.0,
-     "pe_chg": 257.0,
-     "ce_ltp": 1447.65,
-     "pe_ltp": 672.0
+     "ce": 1128.0,
+     "pe": 1337.0,
+     "ce_chg": -641.0,
+     "pe_chg": 222.0,
+     "ce_ltp": 1465.0,
+     "pe_ltp": 668.3
     },
     {
      "k": 62900.0,
-     "ce": 618.0,
-     "pe": 850.0,
-     "ce_chg": -278.0,
-     "pe_chg": 228.0,
-     "ce_ltp": 1397.5,
-     "pe_ltp": 707.05
+     "ce": 596.0,
+     "pe": 928.0,
+     "ce_chg": -300.0,
+     "pe_chg": 306.0,
+     "ce_ltp": 1401.55,
+     "pe_ltp": 701.85
     },
     {
      "k": 63000.0,
-     "ce": 22520.0,
-     "pe": 25174.0,
-     "ce_chg": -158.0,
-     "pe_chg": 2907.0,
-     "ce_ltp": 1330.15,
-     "pe_ltp": 741.95
+     "ce": 22191.0,
+     "pe": 24906.0,
+     "ce_chg": -487.0,
+     "pe_chg": 2639.0,
+     "ce_ltp": 1337.25,
+     "pe_ltp": 739.25
     },
     {
      "k": 63100.0,
-     "ce": 1644.0,
-     "pe": 2010.0,
-     "ce_chg": -32.0,
-     "pe_chg": -4.0,
-     "ce_ltp": 1269.8,
-     "pe_ltp": 780.05
+     "ce": 1632.0,
+     "pe": 2003.0,
+     "ce_chg": -44.0,
+     "pe_chg": -11.0,
+     "ce_ltp": 1277.65,
+     "pe_ltp": 773.3
     },
     {
      "k": 63200.0,
-     "ce": 4237.0,
-     "pe": 3011.0,
-     "ce_chg": 2188.0,
-     "pe_chg": 2030.0,
-     "ce_ltp": 1214.35,
-     "pe_ltp": 822.3
+     "ce": 4474.0,
+     "pe": 3430.0,
+     "ce_chg": 2425.0,
+     "pe_chg": 2449.0,
+     "ce_ltp": 1221.7,
+     "pe_ltp": 814.6
     },
     {
      "k": 63300.0,
-     "ce": 3131.0,
-     "pe": 1838.0,
-     "ce_chg": 749.0,
-     "pe_chg": 955.0,
-     "ce_ltp": 1153.15,
-     "pe_ltp": 859.8
+     "ce": 3494.0,
+     "pe": 3258.0,
+     "ce_chg": 1112.0,
+     "pe_chg": 2375.0,
+     "ce_ltp": 1161.25,
+     "pe_ltp": 856.45
     },
     {
      "k": 63400.0,
-     "ce": 2228.0,
-     "pe": 1499.0,
-     "ce_chg": 599.0,
-     "pe_chg": 858.0,
-     "ce_ltp": 1095.55,
-     "pe_ltp": 905.1
+     "ce": 2260.0,
+     "pe": 1553.0,
+     "ce_chg": 631.0,
+     "pe_chg": 912.0,
+     "ce_ltp": 1102.85,
+     "pe_ltp": 899.0
     },
     {
      "k": 63500.0,
-     "ce": 14101.0,
-     "pe": 12443.0,
-     "ce_chg": 930.0,
-     "pe_chg": 1410.0,
-     "ce_ltp": 1039.85,
-     "pe_ltp": 950.55
+     "ce": 15159.0,
+     "pe": 12553.0,
+     "ce_chg": 1988.0,
+     "pe_chg": 1520.0,
+     "ce_ltp": 1044.35,
+     "pe_ltp": 941.35
     },
     {
      "k": 63600.0,
-     "ce": 1418.0,
-     "pe": 899.0,
-     "ce_chg": 456.0,
-     "pe_chg": 466.0,
-     "ce_ltp": 986.45,
-     "pe_ltp": 991.6
+     "ce": 1513.0,
+     "pe": 1059.0,
+     "ce_chg": 551.0,
+     "pe_chg": 626.0,
+     "ce_ltp": 993.7,
+     "pe_ltp": 988.8
     },
     {
      "k": 63700.0,
-     "ce": 1067.0,
-     "pe": 720.0,
-     "ce_chg": 369.0,
-     "pe_chg": 345.0,
-     "ce_ltp": 932.35,
-     "pe_ltp": 1042.85
+     "ce": 1219.0,
+     "pe": 1001.0,
+     "ce_chg": 521.0,
+     "pe_chg": 626.0,
+     "ce_ltp": 940.0,
+     "pe_ltp": 1033.4
     },
     {
      "k": 63800.0,
-     "ce": 1567.0,
-     "pe": 636.0,
-     "ce_chg": 496.0,
-     "pe_chg": 342.0,
-     "ce_ltp": 884.05,
-     "pe_ltp": 1095.2
+     "ce": 1574.0,
+     "pe": 687.0,
+     "ce_chg": 503.0,
+     "pe_chg": 393.0,
+     "ce_ltp": 886.95,
+     "pe_ltp": 1084.0
     },
     {
      "k": 63900.0,
-     "ce": 752.0,
-     "pe": 606.0,
-     "ce_chg": 151.0,
-     "pe_chg": 1.0,
-     "ce_ltp": 832.15,
-     "pe_ltp": 1151.9
+     "ce": 1360.0,
+     "pe": 755.0,
+     "ce_chg": 759.0,
+     "pe_chg": 150.0,
+     "ce_ltp": 836.5,
+     "pe_ltp": 1125.6
     },
     {
      "k": 64000.0,
-     "ce": 20066.0,
-     "pe": 10674.0,
-     "ce_chg": 332.0,
-     "pe_chg": 489.0,
-     "ce_ltp": 787.35,
-     "pe_ltp": 1193.5
+     "ce": 20190.0,
+     "pe": 10749.0,
+     "ce_chg": 456.0,
+     "pe_chg": 564.0,
+     "ce_ltp": 790.0,
+     "pe_ltp": 1185.1
     },
     {
      "k": 64100.0,
-     "ce": 658.0,
-     "pe": 291.0,
-     "ce_chg": 44.0,
-     "pe_chg": 8.0,
-     "ce_ltp": 741.65,
-     "pe_ltp": 1205.0
+     "ce": 686.0,
+     "pe": 294.0,
+     "ce_chg": 72.0,
+     "pe_chg": 11.0,
+     "ce_ltp": 744.8,
+     "pe_ltp": 1228.4
     },
     {
      "k": 64200.0,
-     "ce": 940.0,
-     "pe": 995.0,
-     "ce_chg": 133.0,
-     "pe_chg": -171.0,
-     "ce_ltp": 698.0,
-     "pe_ltp": 1305.55
+     "ce": 1001.0,
+     "pe": 977.0,
+     "ce_chg": 194.0,
+     "pe_chg": -189.0,
+     "ce_ltp": 702.4,
+     "pe_ltp": 1257.1
     }
    ],
    "read": [
     "Call writers are defending 65,000 (ceiling) and put writers 63,000 (floor).",
     "PCR 0.96: calls outweigh puts, a cautious tilt.",
-    "The ATM straddle costs 2,037, so options price in roughly 61,181 to 65,254 by expiry.",
-    "Today's biggest additions: 63,200 CE (+2,188) and 63,000 PE (+2,907)."
+    "The ATM straddle costs 2,036, so options price in roughly 61,201 to 65,274 by expiry.",
+    "Today's biggest additions: 63,200 CE (+2,425) and 63,000 PE (+2,639)."
    ],
    "seller_strikes": {
     "ce": [
      {
       "k": 65300.0,
-      "ltp": 330.6,
-      "p_otm": 80.8,
-      "oi": 854.0,
-      "dist": 2083.0,
+      "ltp": 331.25,
+      "p_otm": 81.1,
+      "oi": 897.0,
+      "dist": 2063.0,
       "target": 80
      },
      {
       "k": 65700.0,
-      "ltp": 246.0,
-      "p_otm": 85.0,
-      "oi": 467.0,
-      "dist": 2483.0,
+      "ltp": 252.0,
+      "p_otm": 85.3,
+      "oi": 479.0,
+      "dist": 2463.0,
       "target": 85
      },
      {
       "k": 66300.0,
-      "ltp": 154.4,
-      "p_otm": 90.1,
-      "oi": 612.0,
-      "dist": 3083.0,
+      "ltp": 154.65,
+      "p_otm": 90.3,
+      "oi": 767.0,
+      "dist": 3063.0,
       "target": 90
      }
     ],
     "pe": [
      {
-      "k": 60800.0,
-      "ltp": 223.0,
-      "p_otm": 80.8,
-      "oi": 360.0,
-      "dist": 2417.0,
+      "k": 60900.0,
+      "ltp": 232.45,
+      "p_otm": 80.0,
+      "oi": 409.0,
+      "dist": 2337.0,
       "target": 80
      },
      {
-      "k": 60200.0,
-      "ltp": 157.1,
-      "p_otm": 85.7,
-      "oi": 317.0,
-      "dist": 3017.0,
+      "k": 60300.0,
+      "ltp": 163.0,
+      "p_otm": 85.0,
+      "oi": 693.0,
+      "dist": 2937.0,
       "target": 85
      },
      {
       "k": 59500.0,
-      "ltp": 103.9,
+      "ltp": 102.0,
       "p_otm": 90.0,
-      "oi": 5872.0,
-      "dist": 3717.0,
+      "oi": 6141.0,
+      "dist": 3737.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-30T09:30:57.659939+05:30",
+   "as_of": "2026-12-30T09:40:50.077375+05:30",
    "pcr_today": [
     {
      "d": "2026-12-30",
@@ -4039,6 +4048,14 @@
      "spot": 63217.4,
      "straddle": 2036.65,
      "atm": 63200.0
+    },
+    {
+     "d": "2026-12-30",
+     "t": "09:40",
+     "pcr": 0.96,
+     "spot": 63237.35,
+     "straddle": 2036.3,
+     "atm": 63200.0
     }
    ]
   }
@@ -4047,28 +4064,28 @@
   "nifty": {
    "name": "Nifty 50",
    "session": "2026-12-30",
-   "last_bar": "09:30",
-   "price": 25430.25,
+   "last_bar": "09:40",
+   "price": 25470.6,
    "prev_close": 25223.3,
-   "change": 206.95,
-   "change_pct": 0.82,
-   "day_high": 25468.4,
+   "change": 247.3,
+   "change_pct": 0.98,
+   "day_high": 25484.3,
    "day_low": 25285.8,
    "or_high": 25468.4,
    "or_low": 25285.8,
-   "supertrend": 25335.42,
-   "rsi": 81.2,
+   "supertrend": 25365.64,
+   "rsi": 84.0,
    "bias": "bullish",
-   "score": 2,
+   "score": 3,
    "lines": [
     "It opened 99 points higher than yesterday's close (gap up).",
-    "It is still stuck between the high and low of the first 15 minutes (25,286 to 25,468). Nobody has won yet.",
+    "It has climbed above the high of the first 15 minutes (25,468, opening range breakout). Buyers are in control.",
     "Price is above its short-term average line (21 EMA) and the line is rising. Small trend is up.",
-    "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 25,335.",
-    "It has run up too fast in the short term (5-min RSI 81, overbought). A small dip often comes."
+    "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 25,366.",
+    "It has run up too fast in the short term (5-min RSI 84, overbought). A small dip often comes."
    ],
-   "seller_note": "Today's move so far is 183 pts (62% of a normal day). Fine for sellers, but stay alert.",
-   "buyer_note": "Some direction, but not strong. If you buy, buy small and in the direction of the move, and exit fast if it reverses.",
+   "seller_note": "Price is trending up. If you sold calls (CE) near the market, watch them closely. The other side is safer today.",
+   "buyer_note": "Clear direction today, which is what option buyers need. Calls (CE) have the better chance. Keep a stop-loss: if price falls below 25,366, the move is likely over.",
    "bars": [
     {
      "t": "09:15",
@@ -4097,27 +4114,43 @@
     {
      "t": "09:30",
      "o": 25433.65,
-     "h": 25435.6,
+     "h": 25475.25,
      "l": 25420.15,
-     "c": 25430.25,
-     "e": 25265.53
+     "c": 25472.25,
+     "e": 25269.35
+    },
+    {
+     "t": "09:35",
+     "o": 25476.2,
+     "h": 25484.3,
+     "l": 25459.5,
+     "c": 25472.1,
+     "e": 25287.78
+    },
+    {
+     "t": "09:40",
+     "o": 25470.6,
+     "h": 25470.6,
+     "l": 25470.6,
+     "c": 25470.6,
+     "e": 25304.4
     }
    ]
   },
   "banknifty": {
    "name": "Bank Nifty",
    "session": "2026-12-30",
-   "last_bar": "09:30",
-   "price": 63220.85,
+   "last_bar": "09:40",
+   "price": 63249.55,
    "prev_close": 62803.4,
-   "change": 417.45,
-   "change_pct": 0.66,
+   "change": 446.15,
+   "change_pct": 0.71,
    "day_high": 63365.2,
    "day_low": 62892.9,
    "or_high": 63365.2,
    "or_low": 62892.9,
    "supertrend": 62962.87,
-   "rsi": 76.4,
+   "rsi": 73.7,
    "bias": "bullish",
    "score": 2,
    "lines": [
@@ -4125,7 +4158,7 @@
     "It is still stuck between the high and low of the first 15 minutes (62,893 to 63,365). Nobody has won yet.",
     "Price is above its short-term average line (21 EMA) and the line is rising. Small trend is up.",
     "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 62,963.",
-    "It has run up too fast in the short term (5-min RSI 76, overbought). A small dip often comes."
+    "It has run up too fast in the short term (5-min RSI 74, overbought). A small dip often comes."
    ],
    "seller_note": "Today's move so far is 472 pts (49% of a normal day). Fine for sellers, but stay alert.",
    "buyer_note": "Some direction, but not strong. If you buy, buy small and in the direction of the move, and exit fast if it reverses.",
@@ -4157,10 +4190,26 @@
     {
      "t": "09:30",
      "o": 63227.05,
-     "h": 63227.05,
+     "h": 63314.3,
      "l": 63179.95,
-     "c": 63220.85,
-     "e": 62869.33
+     "c": 63308.4,
+     "e": 62877.29
+    },
+    {
+     "t": "09:35",
+     "o": 63307.4,
+     "h": 63314.25,
+     "l": 63223.85,
+     "c": 63245.7,
+     "e": 62910.78
+    },
+    {
+     "t": "09:40",
+     "o": 63249.55,
+     "h": 63249.55,
+     "l": 63249.55,
+     "c": 63249.55,
+     "e": 62941.58
     }
    ]
   }
@@ -4328,8 +4377,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 12.6,
-  "percentile_1y": 27,
+  "vix": 12.68,
+  "percentile_1y": 29,
   "low_1y": 9.45,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
