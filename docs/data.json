@@ -1,68 +1,62 @@
 {
- "updated_at": "2026-12-31T08:00:54.522422+05:30",
+ "updated_at": "2026-12-31T08:10:49.400916+05:30",
  "market_status": "pre",
  "market_status_label": "Pre-open session",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25274.85,
-   "change": -115.8,
-   "change_pct": -0.46,
+   "price": 25078.65,
+   "change": -196.2,
+   "change_pct": -0.78,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-29",
-    "open": 25401.3,
-    "high": 25428.95,
-    "low": 25141.8,
-    "close": 25274.85,
-    "pattern": "Bearish engulfing",
-    "meaning": "Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward.",
-    "close_location_pct": 46.0
+    "date": "2026-12-30",
+    "open": 25322.3,
+    "high": 25496.3,
+    "low": 25027.25,
+    "close": 25078.65,
+    "pattern": "Outside bar (red)",
+    "meaning": "It went above and below the previous day, then closed lower (outside bar). Sellers won a wild day.",
+    "close_location_pct": 11.0
    },
    "trend": "sideways",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 25517.13,
-   "ema50": 25035.3,
-   "sma200": 24023.83,
-   "rsi": 46.2,
-   "atr": 294.44,
-   "hv10": 7.9,
-   "hv20": 9.2,
+   "ema20": 25475.37,
+   "ema50": 25037.0,
+   "sma200": 24026.97,
+   "rsi": 41.9,
+   "atr": 306.91,
+   "hv10": 8.2,
+   "hv20": 8.9,
    "levels": {
-    "R2": 25569.01,
-    "R1": 25421.93,
-    "P": 25281.87,
-    "S1": 25134.78,
-    "S2": 24994.72,
+    "R2": 25669.78,
+    "R1": 25374.22,
+    "P": 25200.73,
+    "S1": 24905.17,
+    "S2": 24731.68,
     "swing_high_20d": 26142.05,
-    "swing_low_20d": 25141.8
+    "swing_low_20d": 25027.25
    },
    "expected_range": [
-    24980.41,
-    25569.28
+    24771.74,
+    25385.56
    ],
    "next": {
     "bias": "bearish",
     "strength": "weak",
     "score": -2.0,
-    "plan": "More likely to go down while it stays below 25,422 (resistance). If it breaks 25,135, the next stop is around 24,995. If it closes above 25,422, forget this view.",
-    "invalidation": 25421.93,
+    "plan": "More likely to go down while it stays below 25,374 (resistance). If it breaks 24,905, the next stop is around 24,732. If it closes above 25,374, forget this view.",
+    "invalidation": 25374.22,
     "reasons": [
      "No clear bigger direction (trend: sideways). Price is tangled around its 20-day and 50-day averages.",
-     "Yesterday's candle shape: Bearish engulfing. Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward."
+     "Yesterday's candle shape: Outside bar (red). It went above and below the previous day, then closed lower (outside bar). Sellers won a wild day.",
+     "It closed near the bottom of the day. Sellers were winning right till the end."
     ],
-    "buyer": "Buyers: puts (PE) have the better chance tomorrow if price stays below 25,422. Wait for it to break yesterday's low before buying.",
-    "seller": "Sellers: calls (CE) above 25,422 are the safer side to sell. Avoid selling puts (PE) close to the market."
+    "buyer": "Buyers: puts (PE) have the better chance tomorrow if price stays below 25,374. Wait for it to break yesterday's low before buying.",
+    "seller": "Sellers: calls (CE) above 25,374 are the safer side to sell. Avoid selling puts (PE) close to the market."
    },
    "candles": [
-    {
-     "d": "2026-11-16",
-     "o": 25206.15,
-     "h": 25337.6,
-     "l": 25172.1,
-     "c": 25291.1
-    },
     {
      "d": "2026-11-17",
      "o": 25277.3,
@@ -265,25 +259,32 @@
      "h": 25428.95,
      "l": 25141.8,
      "c": 25274.85
+    },
+    {
+     "d": "2026-12-30",
+     "o": 25322.3,
+     "h": 25496.3,
+     "l": 25027.25,
+     "c": 25078.65
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-19",
-    "to": "2026-12-29",
+    "from": "2025-12-22",
+    "to": "2026-12-30",
     "up_days_pct": 50,
     "direction_calls": 110,
     "direction_pct": 46,
     "by_bias": {
      "bullish": {
-      "calls": 50,
-      "right": 24,
-      "pct": 48
+      "calls": 49,
+      "right": 23,
+      "pct": 47
      },
      "bearish": {
-      "calls": 60,
-      "right": 27,
-      "pct": 45
+      "calls": 61,
+      "right": 28,
+      "pct": 46
      },
      "neutral": {
       "calls": 140,
@@ -291,9 +292,9 @@
       "pct": 37
      },
      "strong": {
-      "calls": 47,
-      "right": 22,
-      "pct": 47
+      "calls": 46,
+      "right": 21,
+      "pct": 46
      }
     },
     "rules_match_live": true
@@ -302,63 +303,56 @@
   "banknifty": {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "price": 62849.75,
-   "change": -542.0,
-   "change_pct": -0.86,
+   "price": 62653.45,
+   "change": -196.3,
+   "change_pct": -0.31,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-29",
-    "open": 63490.3,
-    "high": 63522.9,
-    "low": 62541.5,
-    "close": 62849.75,
-    "pattern": "Bearish engulfing",
-    "meaning": "Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward.",
-    "close_location_pct": 31.0
+    "date": "2026-12-30",
+    "open": 63037.95,
+    "high": 63366.25,
+    "low": 62397.25,
+    "close": 62653.45,
+    "pattern": "Red candle",
+    "meaning": "A normal down day.",
+    "close_location_pct": 26.0
    },
    "trend": "sideways",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 63137.82,
-   "ema50": 61419.59,
-   "sma200": 57157.11,
-   "rsi": 50.6,
-   "atr": 955.74,
+   "ema20": 63091.69,
+   "ema50": 61467.98,
+   "sma200": 57181.46,
+   "rsi": 49.1,
+   "atr": 956.69,
    "hv10": 12.7,
-   "hv20": 12.3,
+   "hv20": 11.9,
    "levels": {
-    "R2": 63952.78,
-    "R1": 63401.27,
-    "P": 62971.38,
-    "S1": 62419.87,
-    "S2": 61989.98,
+    "R2": 63774.65,
+    "R1": 63214.05,
+    "P": 62805.65,
+    "S1": 62245.05,
+    "S2": 61836.65,
     "swing_high_20d": 64843.45,
     "swing_low_20d": 61822.9
    },
    "expected_range": [
-    61894.01,
-    63805.49
+    61696.76,
+    63610.14
    ],
    "next": {
-    "bias": "bearish",
-    "strength": "weak",
-    "score": -2.0,
-    "plan": "More likely to go down while it stays below 63,401 (resistance). If it breaks 62,420, the next stop is around 61,990. If it closes above 63,401, forget this view.",
-    "invalidation": 63401.27,
+    "bias": "neutral",
+    "strength": "none",
+    "score": -1.0,
+    "plan": "No side is winning. Expect it to move between 62,245 (support) and 63,214 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "invalidation": null,
     "reasons": [
      "No clear bigger direction (trend: sideways). Price is tangled around its 20-day and 50-day averages.",
-     "Yesterday's candle shape: Bearish engulfing. Sellers completely swallowed the previous green day (bearish engulfing). Often a sign of a turn downward."
+     "Yesterday's candle shape: Red candle. A normal down day."
     ],
-    "buyer": "Buyers: puts (PE) have the better chance tomorrow if price stays below 63,401. Wait for it to break yesterday's low before buying.",
-    "seller": "Sellers: calls (CE) above 63,401 are the safer side to sell. Avoid selling puts (PE) close to the market."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 62,245 to 63,214.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 62,245 to 63,214 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
-    {
-     "d": "2026-11-16",
-     "o": 61225.65,
-     "h": 61712.8,
-     "l": 61213.2,
-     "c": 61575.9
-    },
     {
      "d": "2026-11-17",
      "o": 61559.95,
@@ -561,14 +555,21 @@
      "h": 63522.9,
      "l": 62541.5,
      "c": 62849.75
+    },
+    {
+     "d": "2026-12-30",
+     "o": 63037.95,
+     "h": 63366.25,
+     "l": 62397.25,
+     "c": 62653.45
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-19",
-    "to": "2026-12-29",
-    "up_days_pct": 50,
-    "direction_calls": 105,
+    "from": "2025-12-22",
+    "to": "2026-12-30",
+    "up_days_pct": 49,
+    "direction_calls": 106,
     "direction_pct": 47,
     "by_bias": {
      "bullish": {
@@ -577,12 +578,12 @@
       "pct": 45
      },
      "bearish": {
-      "calls": 47,
-      "right": 23,
-      "pct": 49
+      "calls": 48,
+      "right": 24,
+      "pct": 50
      },
      "neutral": {
-      "calls": 145,
+      "calls": 144,
       "right": 59,
       "pct": 41
      },
@@ -601,9 +602,9 @@
    "symbol": "^INDIAVIX",
    "name": "India VIX",
    "why": "The market's fear meter. Higher means bigger swings and costlier options.",
-   "price": 13.1,
-   "change_pct": 1.16,
-   "week_pct": -3.82
+   "price": 13.39,
+   "change_pct": 2.21,
+   "week_pct": 0.07
   },
   {
    "symbol": "BZ=F",
@@ -617,9 +618,9 @@
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 93.57,
-   "change_pct": 0.08,
-   "week_pct": 1.29
+   "price": 93.68,
+   "change_pct": 0.11,
+   "week_pct": 1.0
   },
   {
    "symbol": "DX-Y.NYB",
@@ -1903,26 +1904,6 @@
    "tries": 1
   },
   {
-   "id": "04e9352d5ff8",
-   "title": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5",
-   "summary": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk &nbsp;&nbsp; Bloomberg.com",
-   "published": "2026-12-29T08:08:31+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Escalating Iran war and Gulf rifts threaten oil supply, so costlier crude hurts India's import-heavy economy and margins.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-29T11:01:09.354762+05:30",
-   "tries": 1
-  },
-  {
    "id": "4e04e3e9b3f1",
    "title": "Trump reportedly mulling new attacks on Iran",
    "source": "The Guardian",
@@ -2062,6 +2043,25 @@
    "tries": 1
   },
   {
+   "id": "ec89127731cb",
+   "title": "RBI governor Sanjay Malhotra flags key risks to financial stability",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWhPQlVESnFNdURISXAzLVYtcGZmNndSRmlUWmhvZ2Z3bEhudWxRREs4eEJkMnZUUzFpOGxxM0xmYmItNUM3RDRXS0s5cnhTZ1A5T0FkbmlSMENBVDBWbUd1RWtVRUJnQjNxWXN5ZHl1a3pVeGd6bHFMeUNsaVdzcV9Pc3BJMkVMSlV4eHJTYnhFODN1eDd4R1lqVXNBLVVIUDhZX3NzN3d2SlgyVkFGaml5YUhhQ3NrQ2tnYkFNSUxSekRPR3RIZzhSVU45emFZaHE0aC1nTEfSAd4BQVVfeXFMUEpGUHpqYktYdUF2d2YtWFdWbUtxeXYxQlNrc0lRMG8tREZFQVFNeU5zQjh6WEtTUGxrVkliWVFsVGNRM00tNUlCcjRnV2VfeEZpWkdqRWk0Z3FHNVhuaC1UVUJpNV9EZzdZeThmcnhlX2NLVXRXcVRpbTVrejNCQW9qc3ZsRkJhWEpxdndacVpTRjUtOVMxMEVTYjZ3LTRlTVJTaEttM2hDX0FGV2t4dFhCLWxpSU54dElxSGpXZ29uVE9YLU5sUFkwLVRYSjQ2NldJRHNrUVhNRXJOY1lR?oc=5",
+   "summary": "RBI governor Sanjay Malhotra flags key risks to financial stability &nbsp;&nbsp; The Economic Times",
+   "published": "2026-12-31T05:30:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks",
+    "NBFCs"
+   ],
+   "why": "The RBI governor's warnings on financial risks can make investors cautious about lenders, though no policy action is announced.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-31T08:10:49.400916+05:30",
+   "tries": 1
+  },
+  {
    "id": "e4dd6958d887",
    "title": "Gaps in public sector banks cyber resilience: RBI",
    "source": "The Times of India",
@@ -2097,6 +2097,25 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2026-12-31T08:00:54.522422+05:30",
+   "tries": 1
+  },
+  {
+   "id": "384970e5a3fc",
+   "title": "SEBI approves launch of beta version of T+0 settlement on optional basis",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSV9wSU9HdmU3WFNCUHJYSWRTLVI2R0VhbWRYMmpBeXFuaHFGYXhYWHI2ckJJOW11QUtncFBmT1AwSG1lSHYwdFJKbEJWbXA5Z21CQndfUjItMXYtbUxaeWtiN1ZxYU16Q3A1bVN5dGRQNTB6endnamRhQVRPYkFkN29BX19nMzlKbHdpSXRBcGtuUFRVLUJyNmxyMnQ?oc=5",
+   "summary": "SEBI approves launch of beta version of T+0 settlement on optional basis &nbsp;&nbsp; News On AIR",
+   "published": "2026-12-31T04:38:07+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [
+    "Brokerages",
+    "Exchanges"
+   ],
+   "why": "Faster share settlement (T+0, meaning trades settle the same day) changes trading operations for brokers and exchanges, but it is only an optional beta trial.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2026-12-31T08:10:49.400916+05:30",
    "tries": 1
   },
   {
@@ -3174,25 +3193,6 @@
    "rated_by": "claude",
    "first_seen": "2026-12-30T12:20:50.851376+05:30",
    "tries": 1
-  },
-  {
-   "id": "0e67f13c5358",
-   "title": "\"Shortsighted decision\": Iran warns Seoul over Cheonghae Unit expansion near Strait of Hormuz",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYWhoTVdxcEtPakhvOXlaMVpQYVJBUzhYOVY4NlBmNG1SQzdjOW04emtDcS1LRFBOaFdaVnM4ZU52Zl8tTVlyYUtpaXJkYWUtS21mM3ZYX0RVVVdFTDdmUWlCaXk5SENjVGt6UmtDOTJ6RDZBeURjNW82MGpxM2dPUmFZMi13WWZOWW5jMm1CSVR4TmZ3OUVUVElNRXZKWkRwLTFQSEZHaU1ocW92R3VfS0kza3VSUy1yTmYycnpPeE5RVmRtdFZrZG1vaGdwSGtSRmttV2UyQmc0VkpkZ1VoOXVjNXVGQQ?oc=5",
-   "summary": "\"Shortsighted decision\": Iran warns Seoul over Cheonghae Unit expansion near Strait of Hormuz &nbsp;&nbsp; ANI News",
-   "published": "2026-12-30T11:09:00+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Iran's warning near the Strait of Hormuz raises oil-supply worries, and costlier crude hurts India, though this is only rhetoric.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-30T11:20:43.836321+05:30",
-   "tries": 1
   }
  ],
  "options": {
@@ -3215,7 +3215,7 @@
     24772.0,
     25385.0
    ],
-   "atm_iv": 11.96,
+   "atm_iv": 13.1,
    "pcr": 0.53,
    "chg_pcr": 0.32,
    "max_pain": 25250.0,
@@ -3447,27 +3447,27 @@
    "seller_strikes": {
     "ce": [
      {
-      "k": 25400.0,
-      "ltp": 57.7,
-      "p_otm": 80.6,
-      "oi": 140684.0,
-      "dist": 321.0,
+      "k": 25450.0,
+      "ltp": 47.3,
+      "p_otm": 81.6,
+      "oi": 81750.0,
+      "dist": 371.0,
       "target": 80
      },
      {
-      "k": 25500.0,
-      "ltp": 39.05,
-      "p_otm": 86.7,
-      "oi": 197903.0,
-      "dist": 421.0,
+      "k": 25550.0,
+      "ltp": 31.7,
+      "p_otm": 86.9,
+      "oi": 50805.0,
+      "dist": 471.0,
       "target": 85
      },
      {
-      "k": 25600.0,
-      "ltp": 26.5,
-      "p_otm": 91.1,
-      "oi": 122339.0,
-      "dist": 521.0,
+      "k": 25650.0,
+      "ltp": 21.7,
+      "p_otm": 90.7,
+      "oi": 44997.0,
+      "dist": 571.0,
       "target": 90
      }
     ],
@@ -3475,30 +3475,30 @@
      {
       "k": 24750.0,
       "ltp": 35.1,
-      "p_otm": 82.7,
+      "p_otm": 80.7,
       "oi": 20699.0,
       "dist": 329.0,
       "target": 80
      },
      {
-      "k": 24700.0,
-      "ltp": 28.15,
-      "p_otm": 85.9,
-      "oi": 71998.0,
-      "dist": 379.0,
+      "k": 24650.0,
+      "ltp": 22.25,
+      "p_otm": 86.7,
+      "oi": 21685.0,
+      "dist": 429.0,
       "target": 85
      },
      {
-      "k": 24600.0,
-      "ltp": 17.3,
-      "p_otm": 91.0,
-      "oi": 76218.0,
-      "dist": 479.0,
+      "k": 24550.0,
+      "ltp": 13.65,
+      "p_otm": 91.1,
+      "oi": 23755.0,
+      "dist": 529.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-31T08:00:54.522422+05:30",
+   "as_of": "2026-12-31T08:10:49.400916+05:30",
    "pcr_today": [
     {
      "d": "2026-12-31",
@@ -3531,6 +3531,14 @@
      "spot": 25078.65,
      "straddle": 306.7,
      "atm": 25100.0
+    },
+    {
+     "d": "2026-12-31",
+     "t": "08:10",
+     "pcr": 0.53,
+     "spot": 25078.65,
+     "straddle": 306.7,
+     "atm": 25100.0
     }
    ]
   },
@@ -3553,7 +3561,7 @@
     60595.0,
     64712.0
    ],
-   "atm_iv": 15.38,
+   "atm_iv": 15.68,
    "pcr": 0.89,
    "chg_pcr": 0.79,
    "max_pain": 63500.0,
@@ -3787,23 +3795,23 @@
      {
       "k": 64700.0,
       "ltp": 353.85,
-      "p_otm": 80.6,
+      "p_otm": 80.1,
       "oi": 811.0,
       "dist": 2047.0,
       "target": 80
      },
      {
-      "k": 65100.0,
-      "ltp": 262.8,
-      "p_otm": 85.0,
-      "oi": 1096.0,
-      "dist": 2447.0,
+      "k": 65200.0,
+      "ltp": 247.1,
+      "p_otm": 85.3,
+      "oi": 1152.0,
+      "dist": 2547.0,
       "target": 85
      },
      {
       "k": 65800.0,
       "ltp": 159.9,
-      "p_otm": 90.5,
+      "p_otm": 90.0,
       "oi": 666.0,
       "dist": 3147.0,
       "target": 90
@@ -3813,7 +3821,7 @@
      {
       "k": 60200.0,
       "ltp": 242.0,
-      "p_otm": 80.6,
+      "p_otm": 80.2,
       "oi": 864.0,
       "dist": 2453.0,
       "target": 80
@@ -3821,22 +3829,22 @@
      {
       "k": 59600.0,
       "ltp": 173.9,
-      "p_otm": 85.4,
+      "p_otm": 85.0,
       "oi": 195.0,
       "dist": 3053.0,
       "target": 85
      },
      {
-      "k": 58800.0,
-      "ltp": 110.0,
+      "k": 58700.0,
+      "ltp": 105.0,
       "p_otm": 90.2,
-      "oi": 178.0,
-      "dist": 3853.0,
+      "oi": 116.0,
+      "dist": 3953.0,
       "target": 90
      }
     ]
    },
-   "as_of": "2026-12-31T08:00:54.522422+05:30",
+   "as_of": "2026-12-31T08:10:49.400916+05:30",
    "pcr_today": [
     {
      "d": "2026-12-31",
@@ -3869,6 +3877,14 @@
      "spot": 62653.45,
      "straddle": 2058.45,
      "atm": 62700.0
+    },
+    {
+     "d": "2026-12-31",
+     "t": "08:10",
+     "pcr": 0.89,
+     "spot": 62653.45,
+     "straddle": 2058.45,
+     "atm": 62700.0
     }
    ]
   }
@@ -3896,7 +3912,7 @@
     "Price keeps crossing its short-term average line (21 EMA). It is moving up and down without direction (choppy).",
     "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 25,048."
    ],
-   "seller_note": "Today's move (469 pts) is already bigger than a normal day (294 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
+   "seller_note": "Today's move (469 pts) is already bigger than a normal day (307 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
    "buyer_note": "Bad day to buy options so far. When the market goes nowhere, bought options lose value every hour (time decay, theta). Better to wait for a clear breakout. It's late in the day: bought options lose value fastest now, especially near expiry.",
    "bars": [
     {
@@ -4523,7 +4539,7 @@
     "Price is above its short-term average line (21 EMA) and the line is rising. Small trend is up.",
     "The trend-follower indicator (Supertrend) says up. It turns to down if price falls below 62,421."
    ],
-   "seller_note": "Today's move (967 pts) is already bigger than a normal day (956 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
+   "seller_note": "Today's move (967 pts) is already bigger than a normal day (957 pts). This is a trending day: dangerous for sold straddles and strangles. Keep stop-losses tight or hedge.",
    "buyer_note": "Bad day to buy options so far. When the market goes nowhere, bought options lose value every hour (time decay, theta). Better to wait for a clear breakout. It's late in the day: bought options lose value fastest now, especially near expiry.",
    "bars": [
     {
@@ -5292,8 +5308,8 @@
   "banknifty": 30
  },
  "vix": {
-  "vix": 13.1,
-  "percentile_1y": 34,
+  "vix": 13.39,
+  "percentile_1y": 40,
   "low_1y": 9.45,
   "high_1y": 27.89,
   "read": "Fear is at a normal level for the past year. Options are fairly priced."
