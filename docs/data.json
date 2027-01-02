@@ -1,69 +1,61 @@
 {
- "updated_at": "2027-01-02T05:32:17.147438+05:30",
+ "updated_at": "2027-01-02T12:29:14.660485+05:30",
  "market_status": "closed",
  "market_status_label": "Weekend",
  "indices": {
   "nifty": {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "price": 25309.9,
-   "change": 231.25,
-   "change_pct": 0.92,
+   "price": 25275.5,
+   "change": -34.4,
+   "change_pct": -0.14,
    "live_candle_forming": false,
    "candle": {
-    "date": "2026-12-31",
-    "open": 25113.45,
-    "high": 25309.9,
-    "low": 25045.1,
-    "close": 25309.9,
-    "pattern": "Inside bar",
-    "meaning": "The whole day stayed inside the previous day's range (inside bar). The market is coiling; a bigger move usually follows.",
-    "close_location_pct": 100.0
+    "date": "2027-01-01",
+    "open": 25206.3,
+    "high": 25339.95,
+    "low": 25138.8,
+    "close": 25275.5,
+    "pattern": "Spinning top",
+    "meaning": "Small body with long tails both sides (spinning top). The move is losing steam.",
+    "close_location_pct": 68.0
    },
    "trend": "sideways",
    "regime": "above 200-day average (long-term uptrend)",
-   "ema20": 25459.61,
-   "ema50": 25047.7,
-   "sma200": 24033.38,
-   "rsi": 48.0,
-   "atr": 303.9,
+   "ema20": 25442.08,
+   "ema50": 25056.63,
+   "sma200": 24038.45,
+   "rsi": 47.2,
+   "atr": 296.56,
    "hv10": 9.6,
    "hv20": 9.3,
    "levels": {
-    "R2": 25486.43,
-    "R1": 25398.17,
-    "P": 25221.63,
-    "S1": 25133.37,
-    "S2": 24956.83,
+    "R2": 25452.57,
+    "R1": 25364.03,
+    "P": 25251.42,
+    "S1": 25162.88,
+    "S2": 25050.27,
     "swing_high_20d": 26142.05,
     "swing_low_20d": 25027.25
    },
    "expected_range": [
-    25006.0,
-    25613.8
+    24978.94,
+    25572.06
    ],
    "next": {
     "bias": "neutral",
     "strength": "none",
-    "score": 1.0,
-    "plan": "No side is winning. Expect it to move between 25,133 (support) and 25,398 (resistance). Whichever side it closes outside of will likely decide the next move.",
+    "score": 0.0,
+    "plan": "No side is winning. Expect it to move between 25,163 (support) and 25,364 (resistance). Whichever side it closes outside of will likely decide the next move.",
     "invalidation": null,
     "reasons": [
      "No clear bigger direction (trend: sideways). Price is tangled around its 20-day and 50-day averages.",
-     "Yesterday's candle shape: Inside bar. The whole day stayed inside the previous day's range (inside bar). The market is coiling; a bigger move usually follows.",
-     "It closed near the top of the day. Buyers were winning right till the end."
+     "Yesterday's candle shape: Spinning top. Small body with long tails both sides (spinning top). The move is losing steam."
     ],
-    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,133 to 25,398.",
-    "seller": "Sellers: a range day suits you. Selling both sides outside 25,133 to 25,398 (strangle) can work, with a stop-loss if price breaks out."
+    "buyer": "Buyers: no clear direction, so bought options can lose value just waiting (time decay). Buy only if price breaks out of 25,163 to 25,364.",
+    "seller": "Sellers: a range day suits you. Selling both sides outside 25,163 to 25,364 (strangle) can work, with a stop-loss if price breaks out."
    },
    "candles": [
-    {
-     "d": "2026-11-18",
-     "o": 25323.15,
-     "h": 25390.8,
-     "l": 25141.8,
-     "c": 25227.95
-    },
     {
      "d": "2026-11-19",
      "o": 25186.8,
@@ -266,12 +258,19 @@
      "h": 25309.9,
      "l": 25045.1,
      "c": 25309.9
+    },
+    {
+     "d": "2027-01-01",
+     "o": 25206.3,
+     "h": 25339.95,
+     "l": 25138.8,
+     "c": 25275.5
     }
    ],
    "backtest": {
     "days": 250,
-    "from": "2025-12-23",
-    "to": "2026-12-31",
+    "from": "2025-12-24",
+    "to": "2027-01-01",
     "up_days_pct": 50,
     "direction_calls": 110,
     "direction_pct": 45,
@@ -619,9 +618,9 @@
    "symbol": "INR=X",
    "name": "USD/INR",
    "why": "When the rupee gets weaker (this number rises), foreign investors (FIIs) tend to sell Indian stocks.",
-   "price": 93.68,
-   "change_pct": 0.12,
-   "week_pct": 1.01
+   "price": 93.55,
+   "change_pct": -0.14,
+   "week_pct": 0.75
   },
   {
    "symbol": "DX-Y.NYB",
@@ -861,6 +860,104 @@
   "note": "Big investors don't publish how much cash they're holding. Their daily buying and selling, plus their futures bets, are the best public clues to what they're thinking."
  },
  "news": [
+  {
+   "id": "efc62321ba0c",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "source": "ET Markets",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+   "summary": "Oil traders are bracing for Monday’s reopening after US and Israeli airstrikes on Iran drove weekend West Texas Intermediate futures up nearly 8%, IG data indicated. The wider conflict threatens a region critical to global energy flows. Brent and US crude have risen in 2026 as fighting damages facil",
+   "published": "2027-01-02T12:00:06+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "Renewed strikes on Iran push crude oil higher, and since India imports most of its oil, costlier fuel squeezes oil marketing companies (OMCs) and raises costs for airlines and paint makers.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "449109ec02a4",
+   "title": "Iran claims it destroyed Israel’s Defence Ministry, hits US bases across Gulf as war widens",
+   "source": "Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGtodHlsYjhmUnJyVTNZeGFnY1JJSDcxRmc5V2Z0N2xsWXBtTHRZR3c0c2hjY04xYVlQVFFxc2x6NTQ4Uk8yRWR3OTV4Z044bGZaQi1HWXNrREZtLVFlMTkyc09IRlZfUWIwQ0NldWtXa0lYSmxPVVpsYVlQa09oZU5pQ2FDTFlHQ29Ga3pIZXZ6bXNEQndrV01hYXh1X1Q3VnZsdUFBd2ZWd2Z1WG9aWEI1YnhoUGw5T2R6Nzc0WlU?oc=5",
+   "summary": "Iran claims it destroyed Israel’s Defence Ministry, hits US bases across Gulf as war widens &nbsp;&nbsp; Open Magazine",
+   "published": "2027-01-02T11:12:34+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Banks"
+   ],
+   "why": "A wider Gulf war can push crude oil prices up, and India imports most of its oil, so costs rise and markets may fall.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "eac56fbcb649",
+   "title": "SEBI scraps additional disclosure framework for FPIs, grants compliance relief to foreign investors",
+   "source": "cfo.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNOEwyNGFkT3poMm4xWWZqTTBhT3RKSlo4WFZrTC1GM0dxSTljV0RGeldZcl9uRFBaMWNwWVlodDl0aHhBNzB3b3Z1djhFOEtlSEtyZjB2QnVmdExHTGhfd0s0SjVPV1FweTFvOWJUUUkwUm1xaUVHR3hiWXNvVWxuVWZPVW5ERWdUTHpfSUJ2NW53ZWR6cUQ3eFB3SkpubTJmcXdIVVRPTmRLX25BS3Z4bUx1VXZuUE9PUklSOHVkQndOWFd3eURIc3puZXhZWHcwRjBwdm1FOXJLZE9kMlBsUFVZZHE4YVo1VVVXcW5wcUVjdnBRLUVKYkEtRmhNeUpSZi1UMVJXcFJ1b1Ffc3fSAZMCQVVfeXFMUDdzZThNendWMHNDYkczU01hX3RvWTRmU1BKcTk5RG9oR2txTkJKTEhJWHl5aC1aVlRia1pYYVM2clQ2d05OWllkVUJ0RWRIblVhbW84OFhDTllnMjkyd0V1VTFXNy1IR1NWdTBmdzRTUWR2NHJ1ZUNDZHFPRDBrbW5Ed2RiR0JsSUloMHhwMS00UHFyWFhRekNJZ3BGcUVCREdtYXExU0RsQmRRSkYxY2RPMTRSMndLcEhzekdSUWRKcjZSOEIzUFpGVDFWQV96WVc3VGkwYXkxT0hJYnp4TTY1UjlxZGNBNmRNdU93Rkw4OUlFWkw1dlROQ0R6WUUzd1FJU3M2YnpyTW83VzM5SjlvSjQ?oc=5",
+   "summary": "SEBI scraps additional disclosure framework for FPIs, grants compliance relief to foreign investors &nbsp;&nbsp; cfo.economictimes.indiatimes.com",
+   "published": "2027-01-02T10:33:45+05:30",
+   "impact": "high",
+   "direction": "bullish",
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "why": "Easier SEBI rules for foreign investors may encourage more foreign fund inflows into Indian stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "b2ce52285d28",
+   "title": "US-Israel strikes Iran: 4 countries close airspace; Emirates, Air India, IndiGo issue advisories",
+   "source": "Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRW5uUVZsSmN0b1BzSmJaSldkSzFTdjBsWjBBN21hYUpULVJoX0RlOGtleDhnRnZqUFc4dC0yY0JOWXdPNjlkb3Bxd1ljOEtNT29NaTZGY0dnSlBLU2pmcW9pLXhDNHk1a28yR2RZX0Z0Vy1KZlFQb3NhdWpTUjdKb2ZCZmVOMy1ub1MzQXNlTzdQZFZEV3VnY2wwV05aN1NWQkQwTzJYZzQyRGhRbkpZY1NsYmc5VkQwOVRaMHRkZlFrQWFpVUZGT0hKSVJuSHhOQWM3MFdNZy1kUFhHeTZMbkFwOHdud9IB6wFBVV95cUxNcEl0OWxRc3ZwWlNVYmVETFFwcGY1N3k0X1E5bVFrTmwxeHJuUVVsSVVtUURSUW5SZXYzZGplbkhNSURBd1NCdEpFWnltdVdPTDRpX05wQlFQc3pDVUF5VXFQRG9LTGNHRzNQc2c3VzV0M3Rna0ZOX2cwVnNHTTY2LW1qQV9NekhBRGFCMlRUTDE0ZnFYaDhrRDVrRmNzWnQ2TGZNcU9YQkJreEJJVzdOV3o2T29BY1lLZ284M0lFZjIwRlYxZGR1eFUtdHhvMXBMUWU2ZXZLQXRwNmMzY25COEoyTF94MWZPWEJv?oc=5",
+   "summary": "US-Israel strikes Iran: 4 countries close airspace; Emirates, Air India, IndiGo issue advisories &nbsp;&nbsp; Business Today",
+   "published": "2027-01-02T08:57:25+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation",
+    "OMCs"
+   ],
+   "why": "Airspace closures and flight warnings hit airlines like IndiGo and Air India, and costlier fuel hurts oil marketing companies (OMCs).",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "cc968ed71c6c",
+   "title": "US and Israel launch missile and drone strikes in Iran, Trump says",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWXNIWVJuQXpxWGlkb013WFJBdnBxREpRR3VnQXI0UWRhNU5HVHBnc1hwLU9GaG5sM25KN29XRUs0UkNRa1VRek92c2w1Ty1KNnpXNkZNVzRES3lWR2ZVUW1pel9mY0VacENIMndfRWcwLU8temFqa1lNcHBLeEhGdFBqcFpUdHN5eWdSeTAzRUZWMGI1eUhWWGQzTWhuT2pjODctOUxOTk5KOFJLb29oTGpVOUxRbWtQM05PTm1mNEpjalp2N3diUjhBN3Jrd1p1X3fSAdIBQVVfeXFMUFlzSFlSbkF6cVhpZG9Nd1hSQXZwcURKUUd1Z0FyNFFkYTVOR1RwZ3NYcC1PRmhubDNuSjdvV0VLNFJDUWtVUXpPdnNsNU8tSjZ6VzZGTVc0REt5VkdmVVFtaXpfZmNFWnBDSDJ3X0VnMC1PLXphamtZTXBwS3hIRnRQanBaVHRzeXlnUnkwM0VGVjBiNXlIVlhkM01obk9qYzg3LTlMTk5OSjhSS29vaExqVTlMUW1rUDNOT05tZjRKY2padjd3YlI4QTdya3dadV93?oc=5",
+   "summary": "US and Israel launch missile and drone strikes in Iran, Trump says &nbsp;&nbsp; The Economic Times",
+   "published": "2027-01-02T06:12:00+05:30",
+   "impact": "high",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation",
+    "Paints"
+   ],
+   "why": "A new US-Israel strike on Iran can lift crude oil prices, which raises costs for India, an oil importer, and hurts stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
   {
    "id": "e3b4c4a76afd",
    "title": "U.S. and Israel resume strikes on Iran, Trump says",
@@ -2164,462 +2261,478 @@
    "tries": 1
   },
   {
-   "id": "4be7a2d694d9",
-   "title": "7 oil tankers catch fire after striking naval mines in Strait of Hormuz, Iran says",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWWNudkZaRlZSYVNCbTRaaDA0cFZmWkF2N1lpTnBNazdYSWpscGR4UWp2SndsYnV2TFl1YVBMQ21GbzZQanlmWkJzaWhkOVdfZ2s0bURaWUpZWncxRHd0ZDRodjlyZGxlSG42QnZqUmhkMi00VldSdmVrUDlPUmdoVWthWkV0S09MM0sxc3JNaHpTUUVZTm93UVUzOVpNYVNUY1BsNnlJNUxNWWJnUDR3UU5yYjJJVmpwQmNUdHp0X0Jaamlf?oc=5",
-   "summary": "7 oil tankers catch fire after striking naval mines in Strait of Hormuz, Iran says &nbsp;&nbsp; Anadolu Ajansı",
-   "published": "2026-12-31T12:21:32+05:30",
-   "impact": "high",
+   "id": "92e13b147a2f",
+   "title": "Us strikes iran's fars province kill 13 as iran retaliates with drone attacks in gulf - India Today",
+   "source": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUd4enl2OWtNd3FIZ1k0Q1NGcDBTclV4X1laZGVoZ2tMY2ZWRjRnZ01STDhYUlU4ZE9udmVLdVZ3M0xtN1Z0cEhPU1hGYXBicTh1R3F0aEtrQ3hFWkJhOTZzdmtNUTJWNTdSWFotNURTdldIbUdrQ1ZzMFkzUi0tR09sUkRTcVdZR28wZzBfSzBINjZ4MmZ2UTdGQ2NOb1k2UHNsTURxLW44TU5UakdDZW94Qm9SdVBocHZHYTlWTnBPS18wUVFB0gHHAUFVX3lxTE51R3h6eXY5a013cUhnWTRDU0ZwMFNyVXhfWVpkZWhna0xjZlZGNGdnTVJMOFhSVThkT252ZUt1VnczTG03VnRwSE9TWEZhcGJxOHVHcXRoS2tDeEVaQmE5NnN2a01RMlY1N1JYWi01RFN2V0htR2tDVnMwWTNSLS1HT2xSRFNxV1lHbzBnMF9LMEg2NngyZnZRN0ZDY05vWTZQc2xNRHEtbjhNTlRqR0Nlb3hCb1J1UGhwdkdhOVZOcE9LXzBRUUE?oc=5",
+   "summary": "Us strikes iran's fars province kill 13 as iran retaliates with drone attacks in gulf - India Today &nbsp;&nbsp; India Today",
+   "published": "2027-01-02T12:24:58+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "OMCs",
-    "Aviation",
-    "Paints"
+    "Aviation"
    ],
-   "why": "Attacks on oil tankers in the Strait of Hormuz can push crude prices up, which raises costs for India, an oil importer, and hurts the broader market (Nifty).",
+   "why": "Iranian drone attacks in the Gulf threaten oil shipping and flights, raising fuel costs and travel disruption for India.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-31T12:40:46.879684+05:30",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "2a43de233b21",
-   "title": "Trump weighs renewed strikes on Iran as diplomacy stalls",
-   "source": "PRESS Insider",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xY1JLYTJycmJKRk1JR3RlWlJaVVVwVGt2OHYxNkJjbWJ1T2lxX3pfaVc4ZEpFTTJ2dEhuVmxUMUswWTlxTXFoY2pyTDBZWU9WMkFhSThPSmk1QWV4U2dZYzVjM1NYSkxPdFN4cWVJYmtkVFNP?oc=5",
-   "summary": "Trump weighs renewed strikes on Iran as diplomacy stalls &nbsp;&nbsp; PRESS Insider",
-   "published": "2026-12-31T12:10:00+05:30",
-   "impact": "high",
+   "id": "7d1775f4d5ce",
+   "title": "Us military air strikes on iranian bases escalate tensions with operation epic fury amid information warfare - India Today",
+   "source": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0VoTS1qZDV2cXNpRzM2cHNPbWVUVnZ1d1I5VXVxemVTbGIyaWRFVU5tSWUtZ1lldk1CbXM3VmkxdGJqV0NRUFVjNjItdUtFbElGbkdQQ0wwRVBwR0JUa3NGcHN4QmIySTg1d211ZWxHRVBTWnlCc29HajlreVpoOHZKdTNaZTdSNkRzMmVEUVFkOUdjVHlBUDBnNGZCZl9zVzNYWlJJYXRuT25jVEFTUmRFdTAweFlJcnZwYmNhWk1PRXdZblVLZnI0LUjSAcwBQVVfeXFMTU9FaE0tamQ1dnFzaUczNnBzT21lVFZ2dXdSOVV1cXplU2xiMmlkRVVObUllLWdZZXZNQm1zN1ZpMXRialdDUVBVYzYyLXVLRWxJRm5HUENMMEVQcEdCVGtzRnBzeEJiMkk4NXdtdWVsR0VQU1p5QnNvR2o5a3laaDh2SnUzWmU3UjZEczJlRFFRZDlHY1R5QVAwZzRmQmZfc1czWFpSSWF0bk9uY1RBU1JkRXUwMHhZSXJ2cGJjYVpNT0V3WW5VS2ZyNC1I?oc=5",
+   "summary": "Us military air strikes on iranian bases escalate tensions with operation epic fury amid information warfare - India Today &nbsp;&nbsp; India Today",
+   "published": "2027-01-02T12:19:24+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation",
+    "OMCs"
+   ],
+   "why": "Fresh US air strikes on Iran raise the risk of oil supply disruption, which pressures India's fuel-importing sectors.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "3c9132f786f0",
+   "title": "Fresh US-Israel joint strikes on Iran: Full-scale war equations and global risks in the Middle East",
+   "source": "Bangladesh Sangbad Sangstha (BSS)",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sd0x4LTlDY05XbEs3RHRBSkItYlhfa2VVbUlMTjFXVGdfbGtRQUdFTWpldlR1UUVLN0czeTJvbS1iLUlHZkpralpUWQ?oc=5",
+   "summary": "Fresh US-Israel joint strikes on Iran: Full-scale war equations and global risks in the Middle East &nbsp;&nbsp; Bangladesh Sangbad Sangstha (BSS)",
+   "published": "2027-01-02T12:13:08+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "OMCs",
-    "Aviation",
-    "Paints"
+    "Aviation"
    ],
-   "why": "Renewed strikes on Iran could spike crude oil, and India imports most of its oil, so costs rise and markets may fall.",
+   "why": "A full-scale war risk in the Middle East could push crude higher, which is costly for India since it imports most of its oil.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-31T12:20:43.827630+05:30",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "f466f358d409",
-   "title": "Trump holds security talks on fresh Iran strikes",
-   "source": "MorungExpress",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0Z2VWgzVENJZy1oY3BFUGxQNmdDbVhfNmpUY3FmRjF3M2hKQ29feGFrZVQzZ1VES3VLMUhYNEVIRVlQMlM0V1FtTXFmaW5zRUNnMVlKczhQNy1pUnl1LXNIOU9MZ2pPNHdSX2UzMllia3QwLV9LQ004YzJTZDlGSzNrQzE?oc=5",
-   "summary": "Trump holds security talks on fresh Iran strikes &nbsp;&nbsp; MorungExpress",
-   "published": "2026-12-31T11:29:34+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Fresh US talk of Iran strikes raises oil price risk, and costlier crude hurts India's import-heavy economy and markets.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T11:40:45.086509+05:30",
-   "tries": 1
-  },
-  {
-   "id": "c2cf84981d37",
-   "title": "India bonds buckle on last day of worst year in four",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-   "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Trad",
-   "published": "2026-12-31T11:14:38+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "NBFCs"
-   ],
-   "why": "Higher US rate expectations pull money out of India and push up local bond yields, which can weigh on stock prices.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T11:31:02.090178+05:30",
-   "tries": 1
-  },
-  {
-   "id": "5df05c9e0d22",
-   "title": "11:11 | Fed rate hike signals, US copper tariffs, delimitation commission and more",
-   "source": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEc5eFRQdmtxYzBzQUVEb1J6cFloOWhETnhFS2QzMHNLNzFYUktBczlQZkZmRmJvckRvQ0kzd2VsQXM2M09INm9iVThnSmdIMWk5bXVDVjI5enNYM2NXUTV1YTRfSC1famRxdllldVFWM0JuX2NDQUg1ajJQaXV3Q0tqWXMzd2o4MlNhN0YwdjFrVVp3SHNkb2VRbWlvTFE3b0xxYzdFU1A?oc=5",
-   "summary": "11:11 | Fed rate hike signals, US copper tariffs, delimitation commission and more &nbsp;&nbsp; LinkedIn",
-   "published": "2026-12-31T11:00:02+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "Banks",
-    "IT",
-    "Metals"
-   ],
-   "why": "Signals of a US Fed rate hike can pull global money out of India, pressuring Nifty and the rupee.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T11:11:04.245507+05:30",
-   "tries": 1
-  },
-  {
-   "id": "ba5b4265a782",
-   "title": "India's RBI likely tapped $5 bln of FX swaps to ease cash crunch and hedging costs, bankers say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXdqTUxZLVAyYlpVMTNaaUt2TnVaVUdNMVhMNm9qQ2N2bmJoM2pRUzdIWXFKcnU3eFhRSE5haWdhTko3WjJGcTNQb2ljcHJqYUlOeFlVU0hhWHd2S0V2cnlmYWg2aVJXQ0twNkRDRjhnc2ZvTlhrd3lseFg4NVlaazRLcl9zTGJ0VEdJWmZqRTI5QzVxZkozZmk1OXgxS0FIRVJyU01OV1ZIQnhuQVBOSUZMdnQwdnVic1czd00wV19WVjBk?oc=5",
-   "summary": "India's RBI likely tapped $5 bln of FX swaps to ease cash crunch and hedging costs, bankers say &nbsp;&nbsp; Reuters",
-   "published": "2026-12-31T10:40:45+05:30",
-   "impact": "high",
-   "direction": "bullish",
-   "sectors": [
-    "Banks",
-    "NBFCs",
-    "Forex"
-   ],
-   "why": "Central bank dollar injections ease banks' cash strain and help steady the rupee, which supports financial stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T11:00:50.185802+05:30",
-   "tries": 1
-  },
-  {
-   "id": "68ceeac312aa",
-   "title": "Oil rises on fears of fresh Iran attack",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5",
-   "summary": "Oil rises on fears of fresh Iran attack &nbsp;&nbsp; Financial Times",
-   "published": "2026-12-31T10:19:02+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Fears of a fresh Iran attack can push crude oil higher, which raises India's import costs and can hurt the Nifty.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T10:50:40.676223+05:30",
-   "tries": 1
-  },
-  {
-   "id": "6bd1a559facd",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5",
-   "summary": "Oil rises as Trump considers new strikes on Iran &nbsp;&nbsp; Financial Times",
-   "published": "2026-12-31T10:17:44+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible new US strikes on Iran could push oil higher, and costlier crude hurts India, which imports most of its oil.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T14:50:40.003912+05:30",
-   "tries": 1
-  },
-  {
-   "id": "4e9f3ff90156",
-   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "summary": "Oil prices up nearly 4% following report that US is weighing new Iran strikes &nbsp;&nbsp; Reuters",
-   "published": "2026-12-31T10:05:12+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Costlier oil from possible US strikes on Iran raises India's import bill, hurting oil marketing companies (OMCs) and airlines.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T13:20:44.774096+05:30",
-   "tries": 1
-  },
-  {
-   "id": "c5112c054d65",
-   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3NoaGlHMDRTeEdFdnVVSDY5ZnlwYjVYUW1PeU1CN3k3WkRWNGNkOXI2NFotcS1iUGRrWWV1ZTlOS2NqanQyOW45OWdtTHdaenVLcHU2S1A3TFNKWFA5bHpGM3h5cWxKMjRRUzNuelJEbzVHVzU2czQwS0RvSDhDazBmeTZmMDQ3SGFTaTFVc0RTTVdLc09PTkpFdFloWG5RQ1E?oc=5",
-   "summary": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes &nbsp;&nbsp; WSJ",
-   "published": "2026-12-31T09:37:00+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible US strikes on Iran would raise oil prices, and costlier crude hurts India since it imports most of its oil.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T09:40:52.616363+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e80729e6a859",
-   "title": "Trump convenes top officials, weighs in fresh strikes on Iran",
-   "source": "Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkhFQXUwWkpWLTYxSzh3dmZRdVBmVjc2MHFCUXUySk9sVFdVLUlidmE3Yjd2ejVmSF9rcVdjOVpRcW9Ic2ZrZlcwNUtDaW1ZVTJDSUJ0NU5XeTA1ODdRMDdoN2R0OXphWjdqdFFGZldNOVhtNF90Y25qV3FBcFVKMm5xRUV5SmNDckhxdldWeEVrSHhLUG5RQklSb3BXX1FwNnR6Q3pvZnZ5RjlYNzZoX2cwYlBEbVdYcjR5ZUhCVmNma1l4bGd1UVNBM3loLVp2TWZrQ0FEdC1NcXQx?oc=5",
-   "summary": "Trump convenes top officials, weighs in fresh strikes on Iran &nbsp;&nbsp; Rediff.com",
-   "published": "2026-12-31T09:07:15+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "New strikes on Iran could raise crude oil prices, and costlier oil hurts oil marketing companies (OMCs) and India's import bill.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T09:10:42.577278+05:30",
-   "tries": 1
-  },
-  {
-   "id": "48abdeaa5db4",
-   "title": "Trump weighs fresh major strikes on Iran amid tensions in Strait of Hormuz",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkJWMWlpc3ozNjRpeUNEQXJhYmxRbDJOaFlvTFpoall2WTk1R3kzbDVtRDdSb05PMkhvaUdBY0FjWDF4NmJzVEJxcjNMZ3pfYVJ0UnA0RWxIakNMSTE2QWVwcjQ1ZzBFXzU5alB4ZFIwQmZZbXlxZXBJb1E2d2trUHJUWWRMd1FiTEhfbHZQd3hQTmZmX0VPamZEZzN0RC13YndNM1BMOXdYaXB3c1HSAbQBQVVfeXFMT2p5MnQwRGpUUlJlN1NYTXJRem9LcUlySGNOSzh2ZklFZExNQWZGZkd5Slk2cjhhYm5kVDZGT1lhOXJaV29nY2hWajN3RVl1YWQ4bF9OTk9KaTY3NDVMbFpLTUlJMWZxOUE1emwtZk9kWXQ5RjNEZWNxeFdqdWFXbmRJSlh1YUdtRVF0LU9oSFEtMGluV1N1ZHoxVmZuRGJleW1qXzhKQllSYlMwVTVKNHZDTFdw?oc=5",
-   "summary": "Trump weighs fresh major strikes on Iran amid tensions in Strait of Hormuz &nbsp;&nbsp; The Indian Express",
-   "published": "2026-12-31T09:05:55+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible new strikes on Iran threaten Hormuz oil shipments, so costlier crude hurts India's oil marketing companies (OMCs) and airlines.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T09:20:48.886400+05:30",
-   "tries": 1
-  },
-  {
-   "id": "f022d9dd065b",
-   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
-   "published": "2026-12-31T08:59:00+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Rising Brent crude on an Iran report makes India's oil imports costlier, pressuring oil marketing companies (OMCs) and the broader market.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T10:01:18.562305+05:30",
-   "tries": 1
-  },
-  {
-   "id": "dd0d6b7105da",
-   "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LSTVHajFQb2M0Qm9oRzcxdXAyeVQxeDllQzl1R3NmMHZSc2xXTHNFa0k3SVNUUmtYRHpPYkl0MjNmU3ozTGJTMUtLVkM4OFo5RUE?oc=5",
-   "summary": "Trump weighs renewed strikes on Iran, Israel puts military on high alert &nbsp;&nbsp; Iran International",
-   "published": "2026-12-31T08:54:37+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible new strikes on Iran could spike crude oil, raising costs for India, which imports most of its oil, and hurting oil marketing companies (OMCs).",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T10:31:01.144093+05:30",
-   "tries": 1
-  },
-  {
-   "id": "cde7a3a156c9",
-   "title": "Trump weighs fresh military strikes on Iran as US national security team reviews options",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdGlaT09LN1hCOGxfZ1l0SFc5Rlp5OTNYOXhBT1J1b1NCTThZMnNSRTBGWmdrT0RFQUxGazBMaW9jek43ZlU0OG1Ra3k4ZDhhUUJrVE1nNDBhTGM1OG9jd25jUzlYaVpHOS1yUUZ3ZDlxMnBIdTljX2RSNTZkVURPVVZjV0x3XzZXdEY5ZUZyTzB2VmMzXzJCVGtWZXdvRkFXSFV1NEhuQTM4aVRvZDhBZTc0YjhqajVsNGRsVXNuV0lFWHVRS29TWHplNU1ITlpxeGJZR0NoMGlRbGFhSHJEc1k2T2tNeHBPVW5nSlNzaEtuQdIB-AFBVV95cUxNQVl0SF8wMDYxbXRCdENFa1E2TV9yZkxWWks1Uk54WTJMNGJybXd6QUlRZzlkUnRBc1JuNjRhS091clpIa09rY2JlVDNGZWpEdFA5ZzZHNzVUN21UVklGWm5qYV9vblRhdzR1LTNTRlBTbDJRbmUtbDZFam9XaWtBalU2aW1JOGI0T3NnWEpYUTJTZ2ZUZmExUmJSWnFveHRCcWtNTFppcG1nUFVLMXpsVzR0YVBoR1N0TkplaEhOUXQta2d6elRoXzdGZktVVE5ibWtMRktMMkU3LUVoUkdXMGgtT1ZMVjN6eFMtX0Zjbm5uc0czMGNkbQ?oc=5",
-   "summary": "Trump weighs fresh military strikes on Iran as US national security team reviews options &nbsp;&nbsp; BusinessLine",
-   "published": "2026-12-31T08:51:47+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible new US strikes on Iran could spike crude oil, raising costs for India, which imports most of its oil.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T09:00:56.463881+05:30",
-   "tries": 1
-  },
-  {
-   "id": "5877e459822a",
-   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+   "id": "73d4e865ab25",
+   "title": "U.S. and Israel launch major strikes against Iran",
    "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "summary": "Trump meets with national security team to weigh fresh strikes on Iran &nbsp;&nbsp; Axios",
-   "published": "2026-12-31T08:41:59+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Possible new strikes on Iran could lift crude oil prices, and costlier oil hurts oil marketing companies (OMCs) and airlines.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T09:31:03.455729+05:30",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+   "summary": "U.S. and Israel launch major strikes against Iran &nbsp;&nbsp; Axios",
+   "published": "2027-01-02T11:58:03+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "06fd30f445ba",
-   "title": "Trump, cabinet officials gather to discuss next steps on Iran: Report",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0tkVnBxVnJVTmc2Y2xCM19BWlZnVlhpd0N5cVRkNUhGVnJYY2x4MlZ4WUFwRF9vMy02ckJjd2RVMnU4Z3paY01uTmgtd3VrTWVWWmVqT3JoaVJLVVc1aTJsanNRVWx4clNvYUNvRzEzckJTMDRrZnhBV2VCZEZtVnJHNWJJZUlCQ2tMNjQ5dkhOb1ppck81SWJwN3o3cFdrZlBROXpsUHE?oc=5",
-   "summary": "Trump, cabinet officials gather to discuss next steps on Iran: Report &nbsp;&nbsp; Anadolu Ajansı",
-   "published": "2026-12-31T08:24:34+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Any new US move on Iran can raise crude prices, which hurts oil marketing companies (OMCs) and airlines and lifts risk-off selling in Indian stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T08:30:58.435425+05:30",
+   "id": "388a7e0163a3",
+   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+   "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond &nbsp;&nbsp; Reuters",
+   "published": "2027-01-02T11:46:43+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "e151f18ef9d1",
-   "title": "Trump weighing whether to resume major combat operations against Iran: Report | Hindustan Times",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDc5YmphSEQyQmsxNHVMNUFEUnU5ZFlUSjhmVlQ3YjcySlFudlFmd3NMdFJQSDVEcEN3Qkl1RjhvdXVKM0dKeGVZTzNaQnNIZ2pfdUNVeVF3QmJYaGRTTHZlZG52VGNfcm9kYkQ5eWZZazdmd05aUTQyVm9xRWtyZks4bWM0UmZWajE4UlAtelQ0YmZyYm9aeXlaNnFVd2lyaDBKTXhJaDMyTTA3Y01PeXpvWWdWSDJDME1VQ3d6ZUctajJLZFhpN0VFM28zUkJEblllV3BDYU85N2ZITkJENdIB5gFBVV95cUxQU3BkeVpJZ0JtNlhDZHVTa2lRRFQ1WTE4S25QOFdGRGhjQ0pJWldneWwxSEc0LUt6LVlLZDVSSUh6VzBPQVU1RXJHRncyZFF1Q1BIZFF1bXNiUjkyb3BYbmFjMDhTNEZCZjFBODBNRnBmVnllcVNuQ0ZFM0s1SGpJUnd4UWE2WlRWMnI0al8tMkFHcHpqbkZBYWxYWTRrUDMwNzhGSkdFWWJMYmRGZ2Yza0VTVU5XYlF1V0hRWXRreWs1UGJtSVMwd2REOXloV2Rkak8xWHhrN291UzlfeE50d245UnMzQQ?oc=5",
-   "summary": "Trump weighing whether to resume major combat operations against Iran: Report | Hindustan Times &nbsp;&nbsp; Hindustan Times",
-   "published": "2026-12-31T08:17:01+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Renewed war with Iran could spike crude oil, which India imports heavily, raising costs and hurting the market.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T08:50:45.372930+05:30",
-   "tries": 1
-  },
-  {
-   "id": "60eeb38f0534",
-   "title": "Crude oil rises 3% to $87, on course for biggest gain in 5 years after fresh attacks on Riyadh. What’s in",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOVWt0b011YzRYOUt4VFJralUtM05YcG5ObWpwUFFjNHNfb0dhdTMwTTlzZDB2bUhabEIwUVNvOGIycHlCSEd0QnljcjNmVnAxZHBIc1dOai0zcGNZczZwOWl2am9NcGJfQUNYcUttTklWUE1NNU1EcmFmWkVkRXJ3enRyaFVVMFRvQjM0eEZocG01N0g5YmpIWWwyUWc3SkxCYnZENnVtXy1fLXFyZUpkQkZkT2JYTEpQUlp1Y2FZWXhYaGNPc0NYVFZnT1BfdVZDeF92Z09nTmN3OV9uSUdPWGdxNDh0V2QyeFBDR3ZsX0RqX25zczVPLXB5TXhJRzZYbnZNd2haOUR5SmNlbXlreW50a3Z2MjZqWGtyZWFtTdIBpAJBVV95cUxQZHk4a1R2cndCRnc4WmZZTUx3TTdtczBkZVlGQzBKUmc1MGtoQ1RiN3dYbTZkV0R6NXp5cUZkNWNweHdqeVdnRE1XM3c5YTdDTjZjOE5HRFQxRFJrVGVaWVlmZFcxNFRQeFM1YXhCVEU3QmkxVExha3h2bDNENFF1UVRsOXNaSVpDXzdnN2N1U2VVcDktRmpjMVZzV0hmUkFrc1Y0eDlXaGlpam9ac3UzandjcUxwellRam96RUEtTzJxb3dIejJtUGU3bXRVVm82cnBkaGRnNGxjaUpoN1d2QzJ6b1dsMnBiTEcwVkJ4VU83RzhlTHFHckplNW1YdzZ6aW81YmhzTXlONGhhbnhBRzVBak9vdWFVa19KY3l2Z1FKWWds?oc=5",
-   "summary": "Crude oil rises 3% to $87, on course for biggest gain in 5 years after fresh attacks on Riyadh. What’s in &nbsp;&nbsp; The Economic Times",
-   "published": "2026-12-31T07:42:12+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Fresh attacks on Riyadh sharply raise crude oil prices, and India imports most of its oil, so costs and inflation rise.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T08:20:43.493392+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e166c0e6b1a6",
-   "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "source": "ET Markets",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
-   "summary": "Oil prices rebounded after Houthi attacks triggered an alert in Riyadh, which ended minutes later. Brent and US futures climbed 2.4%, recovering after both benchmarks dropped 3% on Wednesday. The attacks come amid the US-Israeli war on Iran, which has disrupted shipping routes. Houthis claimed strik",
-   "published": "2026-12-31T07:31:25+05:30",
-   "impact": "high",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Fresh Gulf attacks push crude oil higher, and costlier oil raises India's import bill and fuel costs for companies.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2026-12-31T08:00:54.522422+05:30",
-   "tries": 1
-  },
-  {
-   "id": "a91d89c6fbff",
-   "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
-   "summary": "The US Fed's December 2026 meeting minutes signal further rate hikes in 2027 as inflation remains elevated. Policymakers flagged persistent price pressures, strong economic growth, and a stable labour market, while emphasising that future rate decisions will depend on incoming economic data.",
-   "published": "2026-12-31T07:19:31+05:30",
-   "impact": "high",
+   "id": "31fae9e401d8",
+   "title": "Sensex Vs S&P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates?",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGdSZktmckg5UUFLRVo5R0wtaDJ4M1JaaUViNzl1RWJGenNpTGNGUHNMOVNoOHRNNnpoeU10bGRrSFVkMHF6bFo1aEdXZ0o5UGpidmlzeXpCN0ZsYkhVZU8yay1yS0lVck9IYmNGYklmSU1rNGs4dFZWODJlSjVzekJhc2ROZG44NjdNcNIBlAFBVV95cUxOaTJqQm9WQ196QzR4dUMySTRFS1loVXhxd2IzWDFyZUt5YmNCT29wZnlHVnNqTlhsZll0YXQzOTJod0pySURsaG54VmVDQUotUzVfVWs2WmxjYWpablRnN0JodWI2VVJOTDVXb051OExLTkpQWE9vSzRiR1BIclY5T1NaSFRtT2ZMQ2ZwUzlPdmJvajVo?oc=5",
+   "summary": "Sensex Vs S&amp;P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates? &nbsp;&nbsp; NDTV Profit",
+   "published": "2027-01-02T11:42:50+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "Banks",
-    "IT",
-    "Metals"
+    "OMCs",
+    "Aviation"
    ],
-   "why": "The Fed signalling more US rate hikes in 2027 can pull foreign investors away from India, pressuring the Nifty.",
+   "why": "Escalation of the US-Iran war could spike oil prices, which hurts India's import-heavy economy and oil marketing companies (OMCs).",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-31T08:00:54.522422+05:30",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "12c9b561bf14",
-   "title": "Trump Considers New Strikes on Iran",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelozd1BBOXhHZElqMEhzU09ld0JRTjFOZnNZeUVCS0lDYWRtTmFKN1pxMmMxR054Y3RRSTBLM1R6eUxYVmllakE1STQ1aUhoa3k1UVRUWVF2NE83SnZEQklWV1hoUkJtR1FGeFpEelpoQ19VelNYMVU2OEltbmFoYkxOZ090LUk?oc=5",
-   "summary": "Trump Considers New Strikes on Iran &nbsp;&nbsp; WSJ",
-   "published": "2026-12-31T07:01:00+05:30",
-   "impact": "high",
+   "id": "7c50842f74a8",
+   "title": "Trump cites declassified intelligence to renew war with Iran. What does it reveal, including about India?",
+   "source": "The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU2ZDdlpCdTBhUlBXb2tnS3NmUTNaN3RORXoxcjhjN2k5RmdPTkJNbE1vSkFvUHpiQXZVVS1CTmNaalV5a2Yzc0dCckJwZU9DNFBjR1c2bGVSZl9TaUxMTmpVTkQ4V01KcGtPT0RTQXNfenFpN3ZJWGlCOWRmWmJ0enhuRVBzWC13WlI3ZF8tNktlOWp5OE10Mnh2WkZxZ1RCOHBUb211WUV0QkhnQnRpUXBZSENhVEt5eGdHMW16SnpoR3ZhVXhDVmxB0gHQAUFVX3lxTE9xSWl5OW9xbHU1T09BdmdZenNBLTNBbGhMRHRiTDRLQVNBNjdmS3RsU18tQTNXUEVhUWlTQTBEMzM5c3I5NzF6VzBFaV8wYWVkQ1VnWHlwOGFONmdIV1ZUT3drRWxHX1RUWmhWTXlGbDZTWjFVbFJPZ3I5WWVxOWVIQU11eVhsZUYtWUVKMXpOdHdnbFpQbVlKb3lXSTVPUkVILTctNUg2aGJIUHI2S1I2OWRQMEg2TUdhTEh1TEZUUDdsbDY0YzJGSVhLT1BlY0w?oc=5",
+   "summary": "Trump cites declassified intelligence to renew war with Iran. What does it reveal, including about India? &nbsp;&nbsp; The Indian Express",
+   "published": "2027-01-02T11:28:36+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "15b260381724",
+   "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGRqeG9OQlNySXZDX2FuLURpdDFjb1NmMDhxc3hIZE11YnlsQ2JucnBEMVlSUzBfRGxmQUJxVU1mS0p0YW5FamZlUEZlMGE4UmFuay1BVUhTYWp3dTNQU2tFTjB0aGFPdmc4R2FoVlRDWG82UVl5ekl6aWtVb0tvR2lNcWV3ZllESmlPV3F5ME51NHhLTEIyUnZMY1JjYlluaXY3TEtsLXNtLXVEcWJXS2VPMnEyY1ZMdkZnOGIwVGs0eUkzaDItbVFFS0zSAdQBQVVfeXFMTWVQUXBuUnc2SnJpUDRlcnJ6eHN5cllVQjV0NTJ3ZVFLbHJWZi1TRkh2SmVmdzJYZkNuNzVKR2xYZ1NWWS1pVHo1NXM0YlhZZVg0ZVdFXy1qaUQ0R3M2a1ZYRFlWM2VnakVWYUE3Qk9lQ2pxMzdfYmdvd2hrZ2JFNm9sclpQS3pxeHk3MUdtblJDYzNkWXpRbm9OWG9tTTU0NkVablkxa0U3U1hqeVE3cjVlcDlYaHY3NXBDdU1MZnZxRGozM2J4VXd0Zk1kWUxKd2thZ1E?oc=5",
+   "summary": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes &nbsp;&nbsp; NDTV",
+   "published": "2027-01-02T11:26:46+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation"
+   ],
+   "why": "Cancelled Middle East flights hurt airline earnings, and airline stocks like IndiGo may fall.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "199b65bce6b5",
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "summary": "US, Israel strike Iran in major escalation of 10-month-old war &nbsp;&nbsp; Reuters",
+   "published": "2027-01-02T11:24:38+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "27c8ebc2bdc6",
+   "title": "Iran launches 'Operation Manifest Triumph' following US-Israel strikes, declares \"cross-border war\"",
+   "source": "ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHVqUllzVHUyaGxYdC1GUDhyZnlXdEZfN3daMW5uRzhZamktdVU4bDVJelFYSW5ZdGRJSVRwZnR4T3REZmp2RmkwSThPQmxRaVpDWWlGbVRlSjkyMHJsMFFPd09EU2VmTnUxaGtLc0NaNUIwUDRxc2VzOVRILU1ybHN0UEptck1UQjZrckdob1NlZ0ExTmVMRm9ISjB0ZkhabFVBQUZkMTdXRzcyX0lYWlJtUUpzaGhkeGNtRUhMVnp2YmZ2dFZzY3p5WnhnNXk4aVZEQVNmc0VCbEt1SzdXM1RyYmVHRXFQYWJB?oc=5",
+   "summary": "Iran launches 'Operation Manifest Triumph' following US-Israel strikes, declares \"cross-border war\" &nbsp;&nbsp; ANI News",
+   "published": "2027-01-02T11:14:00+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "e24711a42811",
+   "title": "FII DII Activity Turns Negative on Day One of 2027 as Both Investor Groups Sell ₹1,899 Crore in Indian Equities",
+   "source": "Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZFlCdnowdkZ1SUxfSHpKYXhhWUdtRkEwc2pPZ3ZoNnlpSXcyeXlBVjlGM01CYklONGxSbFp5TjN4NnJZOHdza2FpSEFWQXZ3WVQycWVuMm9uVENXN1EwSnVuclpocm5ZeTlXLU1vZ2syVC1GVFM3WTJiU2U0LWpwZTczZTNUZG85NGROUVdsZE9waTE4eWh6dXVVUDR1NVp6RWkzeUZIX1NlNWtvTzh1UjVBYzUyM1JNZFhYUHozdF9ScVEteWc0T3dabEhkcE4tUTdzWmRVVkxZTjlGTUxGeG03dXU5dw?oc=5",
+   "summary": "FII DII Activity Turns Negative on Day One of 2027 as Both Investor Groups Sell ₹1,899 Crore in Indian Equities &nbsp;&nbsp; Kotak Neo",
+   "published": "2027-01-02T10:43:00+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Banks"
+   ],
+   "why": "Both foreign and domestic investors sold ₹1,899 crore, which adds mild selling pressure on the Nifty.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "87231a552b72",
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+   "summary": "Iran fires missiles after new joint US-Israeli attack &nbsp;&nbsp; Al Jazeera",
+   "published": "2027-01-02T10:31:23+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Iranian missile fire raises the risk of wider conflict, which can push oil prices and market fear up.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "d973f0d41681",
+   "title": "Oil prices jump 8% as US-Israel strikes on Iran raise supply concerns",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/commodities/oil-prices-jump-8-as-us-israel-strikes-on-iran-raise-supply-concerns-127010200160_1.html",
+   "summary": "West Texas Intermediate futures climbed nearly 8 per cent in weekend trading, with markets watching for possible Iranian attacks on regional energy infrastructure ahead of Monday's opening",
+   "published": "2027-01-02T10:28:25+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "OMCs",
     "Aviation",
     "Paints"
    ],
-   "why": "New US strikes on Iran could spike crude oil, and since India imports most of its oil, that raises costs and weighs on stocks.",
+   "why": "A sharp jump in oil prices on supply worries raises fuel import costs for India, which hurts fuel-dependent sectors.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-31T08:00:54.522422+05:30",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
-   "id": "5b802c0b4c42",
-   "title": "Trump Weighing New Round of Major Strikes Against Iran",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-   "summary": "Trump Weighing New Round of Major Strikes Against Iran &nbsp;&nbsp; The New York Times",
-   "published": "2026-12-31T05:58:42+05:30",
-   "impact": "high",
+   "id": "617dfc4cdb32",
+   "title": "Dubai and Middle East flight disruption: Gulf countries face attacks as US resumes strikes on Iran",
+   "source": "Condé Nast Traveller Middle East",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQmhkRnZFNU9wdHUyQVVkbzNuLURpNzNnQjlKb2h1NVAxUmRJQ2huYjNqeldxQjFEenFWNDE5a0tGT2IwdlE1cUYtQlppLWlTRU5GSXA5cldzaGU4RG5KRFdRam5qRHFfUjBDcUxNcHVfYVpXaDBCR1RQZmZLS1pUWWFtUURsWkFuTmhDQmRDTnBlQ0lRcVotOC12dzllNjI4LVo3a2o2dWZIQjA3NEZaWm04UVgtUWhSVUgxZnlIM3JrWHhCMHd5X05DYWxpQQ?oc=5",
+   "summary": "Dubai and Middle East flight disruption: Gulf countries face attacks as US resumes strikes on Iran &nbsp;&nbsp; Condé Nast Traveller Middle East",
+   "published": "2027-01-02T10:10:26+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation"
+   ],
+   "why": "Attacks on Gulf countries disrupt flights to Dubai, hurting Indian airlines and travel-linked stocks.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "5c49d13111c9",
+   "title": "What we know so far about the renewed Iran war",
+   "source": "The National",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBHTHhLYXp0Zk1pTFhpNGdzeEdCSFFyTHpEWHIycDEtMmtUR2czM0l5RVVQaFFuMjlCVkZYU19takpwckU0ZnY5WDR3X3VjM2cwRmZUU3ZsZU9VNGl6UTd4cC1CS2RCRW95LTVXT1dzR1VhZ09MYTRzbUZhS05vUUdIZDN1WGxFSnhJRkEtU1N5c2NhdlU2a1hJV3FuNjBHbnc?oc=5",
+   "summary": "What we know so far about the renewed Iran war &nbsp;&nbsp; The National",
+   "published": "2027-01-02T09:57:18+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "21ac19a0d820",
+   "title": "Emirates suspends Dubai check-in, Air India and IndiGo warn of flight disruptions amid rising Middle East tensions | World News",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNa1R3M28tOXMzRlJLNU9vNUNxUDJqZFFuRmN3dF9BQ1ZVdmRhNmI0YmZXcnNza1BqWEM0d00ycjJZcEpOM2pfaklUeFZiaVE3NmdFOGRRMS1FZkpzLU13SzZwN3N5STZ3TXFBUl82ckJBbW9UMmpqaExaZzdBaTNVYlY3aDZmdjgxeWVtS2Vud2dGbXVnTGk1T1o4VlRicTFJYXNCQ1p0V1k5LXRfM1QwUGltMnZBZTVibkF0YmZuRVNOaGNXeW9wa2V5VnZpUWtwQ1UtUkg0OUNkTnZWOFdtRUdwVnM1NFVsN08zanBNOE83clJqQ2dmYU5WZjNOS01GV1pEQ09Za9IBjAJBVV95cUxQRXlWYTNSSkl2dGcxNkEtTml3ZW1EcDQwQWxYNURleEFmRldBTE4wUnI1VzR5a2NUdnN6akFzNmFPQ29nYjl0QXFvR2YzYnFkY01JNmJJX2t5N0JzVDEyeEdBMzdfRXAwSG82a3QxVjZjTXJJYm9vczI3TENtUjNid1RqdWhheHg1bnlQUkdMbUlDU3RyYjNsazBoSm9NZk11NkNkc2NKUFdTZk1HYlp4alVNOWx0SHFNOGZ3LW9YS0JuTl91aVZvNUhyVU9GbWhFbUhPcHVqMGh0QVB1eEJUbng1ZEZsVEdHVU5WZlZjcl9LZEF5VmgyOENXU3V6V05CTDV3aVMwT1U3aC1T?oc=5",
+   "summary": "Emirates suspends Dubai check-in, Air India and IndiGo warn of flight disruptions amid rising Middle East tensions | World News &nbsp;&nbsp; Hindustan Times",
+   "published": "2027-01-02T09:52:55+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "Aviation",
+    "OMCs"
+   ],
+   "why": "Flight disruptions in the Gulf hurt Indian airlines, and rising Middle East tension can push up crude costs.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "ef1fdb0bab34",
+   "title": "Israel says Iran assault will take time",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+   "summary": "Israel says Iran assault will take time &nbsp;&nbsp; Reuters",
+   "published": "2027-01-02T09:41:11+05:30",
+   "impact": "medium",
    "direction": "bearish",
    "sectors": [
     "OMCs",
-    "Aviation",
-    "Paints"
+    "Aviation"
    ],
-   "why": "Possible new US strikes on Iran could spike crude oil, and costlier oil hurts India's oil importers and fuel-heavy sectors.",
+   "why": "A longer campaign suggests the war may last, keeping oil prices and market uncertainty high for India.",
    "event": null,
    "rated_by": "claude",
-   "first_seen": "2026-12-31T08:40:53.905923+05:30",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "aee8f96125f2",
+   "title": "Iran fires missiles at Saudi Arabia, Kuwait, Israel; Dubai detects aerial threat",
+   "source": "The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcU9uMS1tQ2I1ZmFiSHU1cFBHc3R1aGdvUUh5SURjX1BlRnJPMS1pY1hZd2VCODYzUUtZYmhGNklFUU9WV3NKLWVPMk9tUEdvMDlUQXVCbWpfT0FmalRZcVJmRWdfZTBXNklQdGdDMnp1eXd5LWltVXRyN2s4Qk41SzFvMno5Y0FjOGNWUko3TTlpdElYTUJFdXB5MFl3VXZ4dGRJYVVra0NEdGw3bmVVaVFsQzREb19mbnhsYnJlX1cxTThhTXZqVGU4UDHSAdMBQVVfeXFMUEF3c1pfSmUyQk5leTd5bjg1bG5BYVdBaWIzVzY4QkpXLUthNXpoSndwTXAzMlBDcWhzempVM0c4MW1zbU1wVW5UWnFhNjdFNWJ3QmlxVUhXU1c3VUw5ZDhaOGhJS3hQcW1Pb1BHVG5faUJLNkd1cEdKNkVyNU5iTHFHUW5hUy1Uc3c3UjM3bmd6MUJoNGpYU3ctZUx3WUFmaFY4SWUwZC1iel9YWm5Cakp5TkZSbU1fRDRzYnl1VExpazAwTUpZYUhoUXBmQkdXYzlHMA?oc=5",
+   "summary": "Iran fires missiles at Saudi Arabia, Kuwait, Israel; Dubai detects aerial threat &nbsp;&nbsp; The Indian Express",
+   "published": "2027-01-02T09:38:40+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "cad4dad95ea6",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0VjdGtuZ2FQcXVQc3dmS0tYY3hybXhXM2cxS29HQjI0VkdQVWowWTZyS0JDRGR3ZzUxXzZ2Ym02UFRNS0tfc1RWOWFDUGVZUGFVUDJMcW9yOFZYNjg0a25NdVpQRGV3bVJaT1drcktyZ0V3VlhBZHJxbmFYa2hkWm4xVE5zbFJWa3B4NnRfWGcycU9MaFFqV3Zoa2J6b3FkaTZha1RxOWhRQTFiSnpKdE9xRdIBuAFBVV95cUxPZXJ6NUpVN3FXMThCRmd0MUF3MVgzNzZIeE1hSUJsbFVicEJCa2R2RFJDSXdkOHB5S1hWNXVuZVp3X3RTTmNIbEx0QTM5cl9aQ3dBLXNJVE1BenhjY1dhRENWNzhWbS1CXzZ1V0RmN1VrMUJUT3ZmYWw0U05IY2gtSjROZ3lTM2xkV0JHZEVXdnoxTndZcmNFMWRoSVdqRDBPY3RvZVJEWDM3UlZpSTkyWE9MQ1hZNWhV?oc=5",
+   "summary": "US-Israel strikes target Iran’s supreme leader and other officials &nbsp;&nbsp; Al Jazeera",
+   "published": "2027-01-02T09:28:28+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "7fd48dd7bacd",
+   "title": "Saeed Jalili Killed in Reported US-Israeli Attack on Iran",
+   "source": "Sahi",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmkwdXFQelE2RmVkX0FSMlJ5ZzNNVWlTTG82dURIb2VZTS1jVEppdWQwci1wX3dXTUtCQkt6R3dRSHJod3R1QWZTd0tkT0NwcTFUamZUWTBMWXUwT1dzM29SS2ItQnJEeG9IZlBYZHExemRkRGx4U05nNWpOUFRfcE9jWElvRFpRelNr?oc=5",
+   "summary": "Saeed Jalili Killed in Reported US-Israeli Attack on Iran &nbsp;&nbsp; Sahi",
+   "published": "2027-01-02T09:16:10+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "A reported killing of a senior Iranian leader adds to Gulf tension, which can push oil higher and weigh on Indian markets.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "d4887be32046",
+   "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5",
+   "summary": "US and Israel launch joint attack on Iran: what we know so far about latest strikes &nbsp;&nbsp; The Guardian",
+   "published": "2027-01-02T09:06:00+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "3292f26bd133",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nc1NnVVR1VnYzaEhQck5aYzkzams4bEdZc0R6a21iYXBVR1hOcWFubkF4MUMyaFAzNHEzbDJ2eHVLZ1hEd3EzTVpPbUJkdXRyMGNBNUFTVFVoYWc?oc=5",
+   "summary": "Analysis: Trump reignites Iran war and readies for fight with Congress &nbsp;&nbsp; BBC",
+   "published": "2027-01-02T08:58:53+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "24b28275fb4e",
+   "title": "Trump Takes Another Shot at Iran",
+   "source": "The Atlantic",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTdKcUcxbTdsSDFMX1JVM1p1U3FEUEQyVkFrbXhsMkZFa3QxWEpkV3NKUktselItTkhyRTJPY0I3dW1WbUg5VFhiTV93bmcxTmVzMGhBUFNTYWNBNDZzZndlQnJwXzFyV0djVllibS04T3YxSjE2WEZpTEk4YUdYQ2JGMW9XVzFwZ2RkWWhmdHQ?oc=5",
+   "summary": "Trump Takes Another Shot at Iran &nbsp;&nbsp; The Atlantic",
+   "published": "2027-01-02T08:17:00+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "b75f5289e2ab",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRVMm9qdjMzWTRDZGNlWGRJUlZhWW9PZmEtc2gyM1l6c2dQNi1Qd2VwUG1UbVFkSW9wYzQ5UHlRWkhJWVhsQmhwWnRwWXp1Z1RFX3J3VUk5enJ6WXlINS1ES0M5d25rNXVrM0RrQmJvdVhyRi1yZmNuSEZJU1FYNkdNdVdPaUJoWHQ5R1FjZEI2V2RoQ2J6ZU5wcU4wWVo5Qjh4aGd6YUlPcW9FZkpqSi14Y0p2aVXSAbwBQVVfeXFMUFBQdWpqYXdjeS1QUTZ1bFRjSU5uYTg3cWE4WW1rYm9MRmN4aTlPRm9sczNDMnA4djZJUlhGTTZ3X1lGS19HSFVTdVEwb2hNaUxkN21HZnBlMjRMVS1mOVN1dmVVdnJUNjd3c1N1d2sweU5ILUp0enhRbTVTT290NGZiVDdjMnZvOEp5QU53eGpWMjJWdTg3Q0pMUjFUbnBnbDZsenVSa0hhZEdlU2FxVk5FOWN6ampmTnBiU1Q?oc=5",
+   "summary": "Iran fires missiles at Israel in retaliation to US-Israeli strikes &nbsp;&nbsp; Al Jazeera",
+   "published": "2027-01-02T08:01:45+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "3a83e3b79eb6",
+   "title": "The Iran war reignites. Markets face a rocky start to 2027.",
+   "source": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+   "summary": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+   "published": "2027-01-02T07:30:44+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Renewed Iran hostilities are likely to push oil prices up and make Indian markets start 2027 on a shaky note.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "63561e2dad71",
+   "title": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report",
+   "source": "The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGYzbDg4alFLOWtZOVFkQlRGVkNLMFRtNDJYZWV4YklWM25xVUhxUTI5QlNKVjBGVEYzUzR0dFJWdmVDNTlnaTU0NG9qb1JVcUNzNFhYT1o2Y2NCRzF4LVVYRGY3amVsRWRuRVZLNkh2Si1yYV94QVhaN2ZqdTBrOVUzWFFTUmNrUzdlbWlzQzFjb1pJSFFPOTh3eHJQV1BDZnRxR1dCY2JZNkhIS1F5NElaaGN3aUFyM3Y5MWJ0aERYbW91MHMwR0V30gHQAUFVX3lxTE5VU3MtX3RhOXZGMGlQLUVRYjBZLUUza3F5WnBjMXFBOEdaQkdMNF8xVDNUNDhQRGhsWGlMZ3JoRWJDTU9JVUJnYTVRSGVlRjdhazdVbENmNGhhZmIwenY3M3M0LWRYZVl4NUY0RlozMlJMdWhhcjFqZWZaRTkya1NrYzktVnJLcnJYcHExc0t6RTk4cnVWclBWZWpiM3ZjZ245dDNGaHF1SWdQRDQ0akNmc3NsNE5qVWlSOTVXOThISG1pd2FtcC0wZkpUUDBsanE?oc=5",
+   "summary": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report &nbsp;&nbsp; The Indian Express",
+   "published": "2027-01-02T07:17:25+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "ea2f2a64fb33",
+   "title": "\"Time To Create New Reality\": Israel PM On Renewed Strikes On Iran",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDRucjI0WTJSU194MGZVb3RxQWZVaWp5dWRTM0FNWlRvQlc2ejFBRU9EcnJ0QVE2UnVCMjk5VUxjTGF2bEU2S3RVSVVweGQwaXRkd2ZHbUtRempCOHMxRGd5ZU1GX0F0b0VUd1hBT0NxR1dUSTd1WGtpRmdFNEVGdFJiT2FLWlVrOHZKemE4YjRBSFZUQ3NDandHWGxWLW1CUllZZ29pbTNOZ3JaU3NkUVJmdExjbDZyUUtCU0VfaWpMUVFSeGQzeUJ6VDAwd9IB1gFBVV95cUxOWHZIbzM4QVBtTllIV0RMUnNUY0ZWUWs4UzRIM0lpWHhTQXJOaUZIWXlIUmRFOVlyaUV6RFlUbHpfMTYyMFV4ajhXYUZVRWNFSkZVNVA5VFN3b0VRSHR3bjJVMWpVODY3MWNQbnhuc0hFQmRISm9NUkhoOFJfN28xTjkzRHY5NTkzVmdEWWRoanVGejdMYlN3TXJvaEE2ZW9mR1VMSmMwcXFva2VTcGh4eEVTcDVMeDZ4TVNITG9qVjF4Z3RaSkxzVWhHMk1tVEN3TXNyRXl3?oc=5",
+   "summary": "\"Time To Create New Reality\": Israel PM On Renewed Strikes On Iran &nbsp;&nbsp; NDTV",
+   "published": "2027-01-02T06:46:20+05:30",
+   "impact": "medium",
+   "direction": "bearish",
+   "sectors": [
+    "OMCs",
+    "Aviation"
+   ],
+   "why": "Renewed strikes raise oil prices, which cost India more and squeeze oil marketing companies (OMCs) and airlines.",
+   "event": null,
+   "rated_by": "claude",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
+   "tries": 1
+  },
+  {
+   "id": "6be45f38e097",
+   "title": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOazlVaUhEbTlXckQ2WHJKZ0pvUGs4RFc5T3h2Y2VtREItSVN0OUcwY1hEcHdmdVJvYWxtZ1JBQkJTcFE3NWZWNEtyUWNZejRKWjRndURQWml3cVNfb1RlenMyRTNfSG1XczRpa3l3RElSTEM3OUpfbno4UER6YVBMWFBJZ1g1b0tDMXZmMllVVGJSdTIwRFNSdjRENGs4RGJyWUgyR1RxNkFCQmhYWWpNTkpPUkhnNTZfdUpPcmtR0gHGAUFVX3lxTE1GbHZWTmRXMUdhNzdRTnBQRWM1bWZmS3k0R1B6REtBOTlRalZsVmNvc3dtdFVydUFLampsTGdoWTJ6MWFFVGFyWjdyV2pjY0ZlTF9sUHNsbE9tczJ0ZWxYWXpkWUdTYk91OWNKc0ZYVmtPYnY1a09rSTJSRjNndU1zQ3lBb2hteE5qeDkxZ1lTVEg2QUhwWGExVTVKRzlhNmdYMEpDajRhNGpJYTZac0s5bDE5ZVc5QTZXQm1OVkFPaU9NN0pBdw?oc=5",
+   "summary": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead &nbsp;&nbsp; NDTV",
+   "published": "2027-01-02T06:38:46+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
@@ -2773,6 +2886,21 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2027-01-02T05:32:17.147438+05:30",
+   "tries": 1
+  },
+  {
+   "id": "b3345283a15f",
+   "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+   "source": "The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHA0MjNrTzVGejY3TkZpd3ZrNnNILXhsRGJsZUQ0dUlaOENJQzR1UEp3Mk9nZ0lOMzB0cTktcktrbnZKYjhSdWg3RE5tamtGS3ZxdVJ1Mks3cUhuU2FhU1QtMjh1eHpfVVI2Q3dXN1czOFZtRGZwUV90Y3JUOHpjb2pnR3dsSXlGRFZHWFhZSW5jLTdjMHhfemZiZ1BVT2hSdXRiNHNWNmZoX3NlOVdpbDBfWEhLcUpl0gG_AUFVX3lxTE9rczd1QV9FM0NqWnpoYmdveFB4eVY1S3o4MnREUmJ6SGs5LV8zM0NfUGt5RjVyQWg4LXU3YnlpaHBRTTc5WHZPWmFiVU9JTHlzdDBSUUFDb1dBakMyaG4tcGtXR2hYSU5xb1VWTVRsRnpiY2VydkdlSlhMWjU2SHZjNVFYMXpkb0ZnS3JQS1MxUnVFVm5LMVlZREVRS1lmYm9VU2I4dldSblZBOXk3R19mNmplSTQxVmF1X056TEJ3?oc=5",
+   "summary": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew &nbsp;&nbsp; The Hindu",
+   "published": "2027-01-02T04:34:43+05:30",
+   "impact": "medium",
+   "direction": "neutral",
+   "sectors": [],
+   "why": "",
+   "rated_by": "keywords",
+   "first_seen": "2027-01-02T12:29:14.660485+05:30",
    "tries": 1
   },
   {
@@ -3021,216 +3149,6 @@
    "event": null,
    "rated_by": "claude",
    "first_seen": "2027-01-01T23:10:35.346309+05:30",
-   "tries": 1
-  },
-  {
-   "id": "73b8acc5e5b7",
-   "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
-   "source": "CNN",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5",
-   "summary": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’ &nbsp;&nbsp; CNN",
-   "published": "2027-01-01T21:32:00+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Trump ruling out imminent strikes eases oil fears, but his warning keeps risk alive for crude-sensitive stocks.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T23:10:35.346309+05:30",
-   "tries": 1
-  },
-  {
-   "id": "75f8f1d574d8",
-   "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks US President Donald Trump says the United States had no immediate plans to launch new strikes against Iran. Full story: https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFRyekt6S1NuSkdQZTJsLTR2NExsWWRHNFdFcDF6VG9uNzExcEdKMnNxb3YyQUFDOHBzUHZYMlVEMVpCVHlHbnQyY2dSVjJabGRMUjkzODE0MEwyZ2RHUHNQQ3dHdHJWZm0wdTRBNXVJd1BvN0RSTVl0MnNlZ0doaWpXVVZTRFU5SFJRdVdJTGJpZndjeEx2eGI2VDFaWDRweGVWYVN4OGRkaFBjNE5JRGk1eXdoNTlBUGFaZ0UzN0Uxa0FjWlRPRGpNRzBtN0pXV3ViUVhFbkRtaUVs?oc=5",
-   "summary": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks US President Donald Trump says the United States had no immediate plans to launch new strikes against Iran. Full story: https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/ &nbsp;&nbsp; Fa",
-   "published": "2027-01-01T21:22:44+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Trump's 'nothing imminent' comment lowers near-term oil risk, but the situation could change quickly.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T23:10:35.346309+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e863798da60d",
-   "title": "Commerce dept, textile ministry understood to be working on new RoDTEP framework for exporters: Sources",
-   "source": "ET Economy",
-   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/commerce-dept-textile-ministry-understood-to-be-working-on-new-rodtep-framework-for-exporters-sources/articleshow/137228357.cms",
-   "summary": "India's commerce and textiles ministries are preparing RoDTEP rates, procedures and e-scrip trading for exporters. RoDTEP and RoSCTL expired on December 31, 2026, and exporters have urged a five-year extension. RoDTEP refunds taxes unrecovered through GST, drawback or other channels, rather than act",
-   "published": "2027-01-01T21:03:53+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Textiles",
-    "Exporters"
-   ],
-   "why": "A new export incentive framework after RoDTEP expired would help exporters regain lost tax rebates and stay competitive abroad.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T23:10:35.346309+05:30",
-   "tries": 1
-  },
-  {
-   "id": "9d569af06150",
-   "title": "New RBI rules on cyber fraud, loan recovery and customer protection take effect",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BlMW5RdkxOYS1WRmJiMHp6Y1NQVVhxZ2tUSTI3anZSUlU1ZFNWNjJTZDNXeHJrZW5mQ1F3cDNvUlE3VWVKMVZ3RElzUlNjQ00tWmM3V1FsbUcwRlJSTDZrMHl1U1V6bms4TjhCYmhiV2VPc3RoRkc0Y0xjVGJ2ZjlwMXlId0Y4elliTDJ2Q3psZk9GYkdDemI2UjR1M3A1d2loaUROOA?oc=5",
-   "summary": "New RBI rules on cyber fraud, loan recovery and customer protection take effect &nbsp;&nbsp; News On AIR",
-   "published": "2027-01-01T19:54:48+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "Banks",
-    "NBFCs"
-   ],
-   "why": "New bank rules on fraud and loan recovery can raise compliance costs for lenders, though they also protect customers.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:00:47.446831+05:30",
-   "tries": 1
-  },
-  {
-   "id": "76bba78b62f0",
-   "title": "RBI reports $166.88 billion forex inflows under special swap facility",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0cxNjl0UTBtLU1EeC0tWXpGUHNzLUpzX09sWWFuOWJkYlJVc2p1NU5VX0JJcU96ejg1VllFSmFnUzFFRkd5UlNKd0daNlRBUkFMLUs2MzZWQzk1ZHJjRU5YcEZqbVBPclNROGhGcE9LS1FoR0stLVlfWWRlQ3NzN1hvUUhTYkRIRXZ0emIxVTktQ2YyT0g5bVV3?oc=5",
-   "summary": "RBI reports $166.88 billion forex inflows under special swap facility &nbsp;&nbsp; News On AIR",
-   "published": "2027-01-01T19:44:46+05:30",
-   "impact": "medium",
-   "direction": "bullish",
-   "sectors": [
-    "Banks"
-   ],
-   "why": "Large dollar inflows strengthen the rupee and reserves, which helps calm markets and importers.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:00:47.446831+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e5020029a09e",
-   "title": "Eisenkot vows calculated decisions as tensions with Iran mount",
-   "source": "Ynetnews",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42c2VWcDJZaWJyN0tmUVhmcDJRQW1nc3dZRUNsYm5weU1OcGpJYzMzSmE0cWh0d1prd1dQbEJ5dl9oNGRiaWRjcnhwVnBLZ004dUJPTFFB?oc=5",
-   "summary": "Eisenkot vows calculated decisions as tensions with Iran mount &nbsp;&nbsp; Ynetnews",
-   "published": "2027-01-01T18:55:34+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Rising Iran tensions raise fears of oil supply disruption, which can weigh on Indian stocks that depend on cheap fuel.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:30:52.691948+05:30",
-   "tries": 1
-  },
-  {
-   "id": "0900e5a7ed21",
-   "title": "Israel braces for possible renewed war with Iran as Eisenkot vows ‘carefully considered decisions’",
-   "source": "Ynetnews",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42c2VWcDJZaWJyN0tmUVhmcDJRQW1nc3dZRUNsYm5weU1OcGpJYzMzSmE0cWh0d1prd1dQbEJ5dl9oNGRiaWRjcnhwVnBLZ004dUJPTFFB?oc=5",
-   "summary": "Israel braces for possible renewed war with Iran as Eisenkot vows ‘carefully considered decisions’ &nbsp;&nbsp; Ynetnews",
-   "published": "2027-01-01T18:55:00+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Aviation"
-   ],
-   "why": "Israeli preparations for renewed war with Iran add to oil-supply fears, which hurt India's fuel-dependent companies.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:40:43.431349+05:30",
-   "tries": 1
-  },
-  {
-   "id": "3b2da38b5b93",
-   "title": "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
-   "source": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
-   "summary": "Indian equities fell for a third straight week as West Asia tensions pushed crude oil above $90 a barrel, offsetting renewed foreign investor buying. Auto stocks led gains, while capital goods lagged.&amp;nbsp;",
-   "published": "2027-01-01T18:52:49+05:30",
-   "impact": "medium",
-   "direction": "bearish",
-   "sectors": [
-    "OMCs",
-    "Auto",
-    "Aviation"
-   ],
-   "why": "Oil above $90 raises costs for fuel sellers and airlines, weighing on Indian stocks despite some foreign buying.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:00:47.446831+05:30",
-   "tries": 1
-  },
-  {
-   "id": "f2c5ece8db6c",
-   "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5",
-   "summary": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes &nbsp;&nbsp; Bloomberg.com",
-   "published": "2027-01-01T17:51:30+05:30",
-   "impact": "medium",
-   "direction": "mixed",
-   "sectors": [
-    "OMCs",
-    "Aviation",
-    "Paints"
-   ],
-   "why": "Trump saying no Iran strike is imminent eases fears of an oil spike, but the risk of new attacks remains.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T20:00:47.446831+05:30",
-   "tries": 1
-  },
-  {
-   "id": "e87b1f485edb",
-   "title": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNFeG4yVzBrcGs2eGxxaWpoOTRZNWhwbVd3X0xycDhDYUxSMVNqVWJjOWIwWHo0RVZRa0pIYWs2T3hWcTJTUEZYR0x1c3ZCa2dMQTFzcE1DRmRGaW5WdjlWRUVuREtYUTU2NGo1cHl5dE0xYXZaRHhqQ0Z0NjZrTXJjY1paSEE3XzNzZmtqY3NaV290UEdDamYzQWt0WW50ZE53QU5Ga0V4eFI4X1hRcEVwVkxSQm0zeXdKTnJOZXhEdW14YmVGSFhfZVZ5RTg1YjBVcUcyQW5RUHdnRTBkaDM5eXpta0ZyYjgzTWMyeElWWjBI0gH6AUFVX3lxTE9mRTl3em9vUXBWY05wSThJbEtJZy1Da3BYdG5kVHljd050Rm5xR0lXSzUzOWlRS2dMTWxuM1pqakNEZVZXczhBcVpjYWoyZy1wQ2stV2FwZnpKQk55SVQ0U3VYa0dFcWg3Z2M5Y2hyQ2UwVFdCNEZqTnptYktJSTlZNWtzVzVDLXpRTmRPSmZzX1BvZFRxdmFCX09NSlJ2SFFwQ2dWRUN4SHA1NUpmQ20wRXhOdDRDaWlhNlNfWGJYMXpreDlMWlA0QkJUU3FwMFNIalB5aU8tQ2stNDEtUXJ1eWRzWmM3eTNvS3J4S3NfMUk2OGU5SzNhU3c?oc=5",
-   "summary": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales &nbsp;&nbsp; Livemint",
-   "published": "2027-01-01T17:14:15+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Banks",
-    "Insurance"
-   ],
-   "why": "New RBI rules on fraud and insurance sales change how banks operate, which can affect bank and insurer earnings.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T18:00:50.601050+05:30",
-   "tries": 1
-  },
-  {
-   "id": "474856e260d9",
-   "title": "FCNR(B) deposit repayments manageable given economic strength: RBI Guv",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lUbEQzRmw5c3hEQkEzVkxxMTJNd3k4c3JfQVE2MkR6NGtNMW5qLXVhcXhyMUd6U3J4a0ozM0xFbzJuT0dwbmtyUFR6UTM4ZzhMdU9lNjVxV2xwRGcyeVJKNmJBc2Y1WDUzcGx2UGZhRWRaMGJELTNKMUV1UllQa29McGFxNTlyZXNqV1B0ZUllempVOEFRejlkVTVkcE9PNWRmYzk1LUFydmFIU3VlR2ZRcms4R3BQMFZWX1VldjN1azloc1Y4bW1CbHk4Rm150gHWAUFVX3lxTE8xc3p3MGYwaXgxMXoyVUFxUThzSm05N0gwOU1sM3Z5eC1aSnJJbVRvTXpJQ2l2R1R4VWN3VEc3NkNjdkRURU00SE05bVV3X2FwcWxxR0I5MG12dTdxY0VZNzNMVVhYWmVITmRIeHhzcUV1Vkl6UzdYZkdDcVlELVY2QWNHUjVRZjVIMHNzanJfZTJhaTVFdURYUkdBR2NZYUc1NzBrcmgxT0VDaDdVelUyOHlDeGhienZpZDUtOG5HTjBEdWFVMmhFdXNSM20zLVVrWmRrSEE?oc=5",
-   "summary": "FCNR(B) deposit repayments manageable given economic strength: RBI Guv &nbsp;&nbsp; Business Standard",
-   "published": "2027-01-01T17:04:53+05:30",
-   "impact": "medium",
-   "direction": "neutral",
-   "sectors": [
-    "Banks"
-   ],
-   "why": "The RBI governor's comment on manageable FCNR deposit outflows reassures banks and rupee stability, but its effect is limited.",
-   "event": null,
-   "rated_by": "claude",
-   "first_seen": "2027-01-01T18:00:50.601050+05:30",
    "tries": 1
   }
  ],
@@ -3537,7 +3455,7 @@
      }
     ]
    },
-   "as_of": "2027-01-02T05:32:17.147438+05:30",
+   "as_of": "2027-01-02T12:29:14.660485+05:30",
    "pcr_today": [
     {
      "d": "2027-01-02",
@@ -3558,6 +3476,14 @@
     {
      "d": "2027-01-02",
      "t": "05:32",
+     "pcr": 0.79,
+     "spot": 25275.5,
+     "straddle": 210.5,
+     "atm": 25300.0
+    },
+    {
+     "d": "2027-01-02",
+     "t": "12:29",
      "pcr": 0.79,
      "spot": 25275.5,
      "straddle": 210.5,
@@ -3867,7 +3793,7 @@
      }
     ]
    },
-   "as_of": "2027-01-02T05:32:17.147438+05:30",
+   "as_of": "2027-01-02T12:29:14.660485+05:30",
    "pcr_today": [
     {
      "d": "2027-01-02",
@@ -3888,6 +3814,14 @@
     {
      "d": "2027-01-02",
      "t": "05:32",
+     "pcr": 0.89,
+     "spot": 62838.0,
+     "straddle": 1901.1,
+     "atm": 62800.0
+    },
+    {
+     "d": "2027-01-02",
+     "t": "12:29",
      "pcr": 0.89,
      "spot": 62838.0,
      "straddle": 1901.1,
@@ -5410,8 +5344,10 @@
    "source": "nse"
   }
  ],
- "brief": "The market is moving sideways: Nifty closed at 25,309.9, up 0.92%, after an inside bar (a day that stayed within the previous day's range), which usually means it is coiling (building up pressure) before a bigger move. The biggest worry is the renewed US and Israeli strikes on Iran, which could push crude oil higher (Brent is at 90.33, up 3.79%) and raise costs for India, a big oil importer, while the main positive is Sebi dropping extra disclosure rules for foreign investors (FPIs). Foreign investors (FIIs) net sold 683.65 and domestic institutions (DIIs) net sold 1,215.61 in cash, and FIIs are heavily short index futures (betting on a fall), so a sudden short covering (sellers buying back) could lift the market fast. Watch the pivot levels of support at 25,133 and 24,957 and resistance at 25,398 and 25,486, along with big option open interest (OI, money still sitting in open contracts) at 25,000 on the put side and 25,600 and 26,000 on the call side, with max pain (the strike where most options expire worthless) at 25,300, and the Nifty expiry on 5 January is three days away. For option buyers, the market has no clear direction yet, so options can lose value while waiting, and buying only makes sense if Nifty breaks out of 25,133 to 25,398. For option sellers, a range-bound day suits strangles (selling both a call and a put), but they need a stop-loss in case the price breaks out.",
- "errors": [],
+ "brief": "Nifty is sideways, slipping 0.14% to 25,275.5, and yesterday's spinning top candle (a small body with long tails on both sides) shows the move losing steam. The biggest news is renewed US-Israel strikes on Iran, which pushed Brent crude (the global oil benchmark) up 3.79% to 90.33, and since India imports most of its oil, costlier fuel squeezes oil marketing companies (OMCs) and airlines. A smaller positive is SEBI easing rules for foreign investors (FPIs), which could bring in more foreign money later. FIIs (foreign institutional investors) and DIIs (domestic institutions) were both net sellers in cash on 1 January, and FIIs are heavily short index futures (betting on a fall), so a sudden short covering (buying back to close those bets) could cause a sharp jump. Watch support at 25,163 and 25,000, where large put open interest (OI, the number of open contracts) sits, and resistance at 25,364 and 25,600, where large call OI sits, with max pain (the strike where most options expire worthless) at 25,300. Option buyers face no clear direction, so time decay (options losing value each day) works against them until price breaks out of 25,163 to 25,364. Option sellers (people who sell options) can benefit from a range-bound day but need stop-losses in case price breaks out, and the Nifty expiry (the day these contracts settle) on 5 January is in 3 days, which can make moves sharper.",
+ "errors": [
+  "Claude news rating: Expecting ':' delimiter: line 1 column 211 (char 210) (stop: end_turn)"
+ ],
  "ai_enabled": true,
  "alerts_enabled": true,
  "push_enabled": true,
@@ -5968,5 +5904,5 @@
    }
   ]
  },
- "brief_at": "2027-01-02T05:32:17.147438+05:30"
+ "brief_at": "2027-01-02T12:29:14.660485+05:30"
 }
